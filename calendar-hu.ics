@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Hungary
+X-WR-CALDESC:Art and design degree shows in Hungary from https://posterday
+ .com/
+X-WR-TIMEZONE:Europe/Budapest
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mome-diploma-exhibition-2026-06-13@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260621
+SUMMARY:MOME Diploma Exhibition
+DESCRIPTION:Moholy-Nagy University of Art and Design (MOME)\n\nCourses: Tw
+ elve MA programmes: design\, fashion\, media and visual communication\n\n
+ Official page: https://mome.hu/en/diploma\n\nCheck the official page befo
+ re you travel. Listed on Posterday: https://posterday.com/
+LOCATION:MOME Campus\, Zugligeti út 9\, Budapest
+URL:https://mome.hu/en/diploma
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MOME Diploma Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

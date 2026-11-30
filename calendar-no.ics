@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Norway
+X-WR-CALDESC:Art and design degree shows in Norway from https://posterday.
+ com/
+X-WR-TIMEZONE:Europe/Oslo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:khio-mfa-degree-show-2026-06-05@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260803
+SUMMARY:KHiO MFA Degree Show
+DESCRIPTION:Oslo National Academy of the Arts (KHiO)\n\nCourses: MFA Fine 
+ Art\n\nOfficial page: https://kunstnerneshus.no/en/program/exhibitions/mf
+ a-degree-show-2026\n\nCheck the official page before you travel. Listed o
+ n Posterday: https://posterday.com/
+LOCATION:Kunstnernes Hus\, Wergelandsveien 17\, Oslo
+URL:https://kunstnerneshus.no/en/program/exhibitions/mfa-degree-show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KHiO MFA Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

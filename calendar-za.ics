@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in South Africa
+X-WR-CALDESC:Art and design degree shows in South Africa from https://post
+ erday.com/
+X-WR-TIMEZONE:Africa/Johannesburg
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:michaelis-grad-show-2026-12-04@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261213
+SUMMARY:Michaelis Grad Show
+DESCRIPTION:Michaelis School of Fine Art\, University of Cape Town\n\nCour
+ ses: BFA and postgraduate Fine Art: painting\, sculpture\, new media\, pr
+ int and photography\n\nOfficial page: https://humanities.uct.ac.za/michae
+ lis/events/michaelis-grad-show-2026\n\nCheck the official page before you
+  travel. Listed on Posterday: https://posterday.com/
+LOCATION:Hiddingh Campus\, Orange Street\, Cape Town
+URL:https://humanities.uct.ac.za/michaelis/events/michaelis-grad-show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Michaelis Grad Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wits-newwork-graduate-exhibition-2025-12-04@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20251204
+DTEND;VALUE=DATE:20260208
+SUMMARY:Wits Newwork Graduate Exhibition
+DESCRIPTION:Wits School of Arts\, University of the Witwatersrand\n\nCours
+ es: BA Fine Art final year\, 56 artists\n\nOfficial page: https://whatson
+ injoburg.com/event/newwork25-graduate-exhibition/\n\nCheck the official p
+ age before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Wits Art Museum\, Jorissen and Bertha Street\, Johannesburg
+URL:https://whatsoninjoburg.com/event/newwork25-graduate-exhibition/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wits Newwork Graduate Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

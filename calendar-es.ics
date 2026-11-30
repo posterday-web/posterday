@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Spain
+X-WR-CALDESC:Art and design degree shows in Spain from https://posterday.c
+ om/
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ied-madrid-graduation-shows-2026-06-25@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260627
+SUMMARY:IED Madrid Graduation Shows
+DESCRIPTION:IED Istituto Europeo di Design Madrid\n\nCourses: Product\, In
+ terior\, Graphic and Fashion Design\n\nOfficial page: https://www.ied.edu
+ /news/times-new-ied-madrid-s-2026-graduation-shows-explore-new-ways-of-de
+ signing-the-future\n\nCheck the official page before you travel. Listed o
+ n Posterday: https://posterday.com/
+LOCATION:IED Madrid Design District and Gran Vía\, Madrid
+URL:https://www.ied.edu/news/times-new-ied-madrid-s-2026-graduation-shows-
+ explore-new-ways-of-designing-the-future
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IED Madrid Graduation Shows opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ied-kunsthal-bilbao-degree-show-2026-07-02@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260703
+SUMMARY:IED Kunsthal Bilbao Degree Show
+DESCRIPTION:IED Kunsthal Bilbao\n\nCourses: Fashion\, Product\, Interior a
+ nd Graphic Design\n\nOfficial page: https://www.ied.edu/events/degree-sho
+ w-2026-ied-kunsthal-bilbao\n\nCheck the official page before you travel. 
+ Listed on Posterday: https://posterday.com/
+LOCATION:Edificio Papelera\, Ribera de Deusto 17\, Zorrozaurre\, Bilbao
+URL:https://www.ied.edu/events/degree-show-2026-ied-kunsthal-bilbao
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IED Kunsthal Bilbao Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Italy
+X-WR-CALDESC:Art and design degree shows in Italy from https://posterday.c
+ om/
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:naba-fashion-graduate-italia-2026-10-27@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261030
+SUMMARY:NABA Fashion Graduate Italia
+DESCRIPTION:NABA\, Nuova Accademia di Belle Arti\n\nCourses: MA Fashion De
+ sign and Textile Design collections\n\nOfficial page: https://fashionunit
+ ed.com/education/news/naba-highlights-technical-craft-and-manufacturing-l
+ inks-at-fashion-graduate-italia-2026/2026110375535\n\nCheck the official 
+ page before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:BASE Milano\, Milan
+URL:https://fashionunited.com/education/news/naba-highlights-technical-cra
+ ft-and-manufacturing-links-at-fashion-graduate-italia-2026/2026110375535
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NABA Fashion Graduate Italia opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

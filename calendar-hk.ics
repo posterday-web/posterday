@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Hong Kong
+X-WR-CALDESC:Art and design degree shows in Hong Kong from https://posterd
+ ay.com/
+X-WR-TIMEZONE:Asia/Hong_Kong
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:polyu-design-show-2026-06-05@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260808
+SUMMARY:PolyU Design Show
+DESCRIPTION:The Hong Kong Polytechnic University School of Design\n\nCours
+ es: Product\, Interior\, Environment\, Interaction\, Advertising\, Inform
+ ation and Social Design\, Digital Media\n\nOfficial page: https://2026.po
+ lyudesignshow.com/\n\nCheck the official page before you travel. Listed o
+ n Posterday: https://posterday.com/
+LOCATION:Jockey Club Innovation Tower\, Hung Hom\, Kowloon\, Hong Kong
+URL:https://2026.polyudesignshow.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PolyU Design Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

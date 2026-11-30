@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Austria
+X-WR-CALDESC:Art and design degree shows in Austria from https://posterday
+ .com/
+X-WR-TIMEZONE:Europe/Vienna
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:angewandte-festival-2026-07-01@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260705
+SUMMARY:Angewandte Festival
+DESCRIPTION:University of Applied Arts Vienna\n\nCourses: Graduation proje
+ cts from every department: design\, fashion\, architecture\, fine art\, a
+ nimation\, film\n\nOfficial page: https://www.e-flux.com/announcements/67
+ 84375/angewandte-festival-2026\n\nCheck the official page before you trav
+ el. Listed on Posterday: https://posterday.com/
+LOCATION:Oskar-Kokoschka-Platz 2 and other sites\, Vienna
+URL:https://www.e-flux.com/announcements/6784375/angewandte-festival-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Angewandte Festival opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

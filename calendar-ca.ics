@@ -50,4 +50,44 @@ DESCRIPTION:The Show opens tomorrow
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:concordia-artefacts-2026-04-15@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260418
+SUMMARY:Concordia Artefacts
+DESCRIPTION:Concordia University\, Faculty of Fine Arts\n\nCourses: Design
+  and Computation Arts undergraduate show\, with MDes\, ceramics\, fibres 
+ and film shows through April and May\n\nOfficial page: https://www.concor
+ dia.ca/finearts/events/spring-shows-2026.html\n\nCheck the official page 
+ before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:EV Building\, 1515 Ste-Catherine Street West\, Montreal\, QC
+URL:https://www.concordia.ca/finearts/events/spring-shows-2026.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concordia Artefacts opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nscad-graduation-exhibition-2026-05-01@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260512
+SUMMARY:NSCAD Graduation Exhibition
+DESCRIPTION:NSCAD University\n\nCourses: 60+ graduating artists\, designer
+ s and craftspeople\n\nOfficial page: https://theanna.nscad.ca/exhibitions
+ /2026-nscad-graduation-exhibition-here-after\n\nCheck the official page b
+ efore you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Anna Leonowens Gallery\, 1891 Granville Street\, Halifax\, NS
+URL:https://theanna.nscad.ca/exhibitions/2026-nscad-graduation-exhibition-
+ here-after
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NSCAD Graduation Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

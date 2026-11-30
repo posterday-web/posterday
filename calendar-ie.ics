@@ -30,4 +30,26 @@ DESCRIPTION:GradX opens tomorrow
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:crawford-graduate-exhibition-2026-06-05@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260612
+SUMMARY:Crawford Graduate Exhibition
+DESCRIPTION:MTU Crawford College of Art & Design\n\nCourses: Fine Art and 
+ Contemporary Applied Art (ceramics\, glass\, textiles)\n\nOfficial page: 
+ https://crawford.mtu.ie/news/second-hand-smoke-fine-art---contemporary-ap
+ plied-art-graduate-exhibition-2026-june-5th-to--11th-june-2026/\n\nCheck 
+ the official page before you travel. Listed on Posterday: https://posterd
+ ay.com/
+LOCATION:Sharman Crawford Street Campus\, Cork
+URL:https://crawford.mtu.ie/news/second-hand-smoke-fine-art---contemporary
+ -applied-art-graduate-exhibition-2026-june-5th-to--11th-june-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Crawford Graduate Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

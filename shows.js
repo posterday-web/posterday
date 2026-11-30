@@ -28,7 +28,24 @@ window.COUNTRIES = {
   AU: {name:"Australia", where:"Australia", tz:"Australia/"},
   NZ: {name:"New Zealand", where:"New Zealand", tz:"Pacific/Auckland Pacific/Chatham NZ"},
   JP: {name:"Japan", where:"Japan", tz:"Asia/Tokyo Japan"},
-  IL: {name:"Israel", where:"Israel", tz:"Asia/Jerusalem Asia/Tel_Aviv Israel"}
+  IL: {name:"Israel", where:"Israel", tz:"Asia/Jerusalem Asia/Tel_Aviv Israel"},
+  ES: {name:"Spain", where:"Spain", tz:"Europe/Madrid Africa/Ceuta Atlantic/Canary"},
+  IT: {name:"Italy", where:"Italy", tz:"Europe/Rome"},
+  AT: {name:"Austria", where:"Austria", tz:"Europe/Vienna"},
+  CZ: {name:"Czechia", where:"Czechia", tz:"Europe/Prague"},
+  HU: {name:"Hungary", where:"Hungary", tz:"Europe/Budapest"},
+  NO: {name:"Norway", where:"Norway", tz:"Europe/Oslo"},
+  IS: {name:"Iceland", where:"Iceland", tz:"Atlantic/Reykjavik Iceland"},
+  EE: {name:"Estonia", where:"Estonia", tz:"Europe/Tallinn"},
+  LV: {name:"Latvia", where:"Latvia", tz:"Europe/Riga"},
+  LT: {name:"Lithuania", where:"Lithuania", tz:"Europe/Vilnius"},
+  HK: {name:"Hong Kong", where:"Hong Kong", tz:"Asia/Hong_Kong Hongkong"},
+  SG: {name:"Singapore", where:"Singapore", tz:"Asia/Singapore Singapore"},
+  KR: {name:"South Korea", where:"South Korea", tz:"Asia/Seoul ROK"},
+  CN: {name:"China", where:"China", tz:"Asia/Shanghai Asia/Urumqi Asia/Chongqing Asia/Harbin PRC"},
+  TW: {name:"Taiwan", where:"Taiwan", tz:"Asia/Taipei ROC"},
+  IN: {name:"India", where:"India", tz:"Asia/Kolkata Asia/Calcutta"},
+  ZA: {name:"South Africa", where:"South Africa", tz:"Africa/Johannesburg"}
 };
 
 window.SHOWS = [
@@ -555,6 +572,128 @@ window.SHOWS = [
   {name:"Joint Graduation Exhibition of 5 Art Universities", inst:"Five Tokyo art universities", type:"national", country:"JP", city:"The National Art Center, 7-22-2 Roppongi, Tokyo",
    start:"2026-02-20", end:"2026-03-01", subjects:["fineart","craft","media"], courses:"Painting, sculpture, Nihonga, prints, craft, photography and video",
    next:"Late February", url:"https://www.tokyoartbeat.com/en/events/-/2025-49th-Joint-Graduation-Exhibition-of-5-Art-Universities-in-Tokyo/62826-D7-D/2026-02-20"},
+
+  {name:"Yale School of Art MFA Thesis Exhibitions", inst:"Yale School of Art", type:"degree", country:"US", city:"Green Hall Gallery, 1156 Chapel Street, New Haven, CT",
+   start:"2026-01-17", end:"2026-05-19", dates:"17 Jan – 19 May 2026, six shows in turn", subjects:["graphics","fineart","media"], courses:"MFA Painting/Printmaking, Sculpture, Graphic Design and Photography, each with its own show",
+   next:"January to May. Graphic Design in April, Photography in May", url:"https://www.e-flux.com/announcements/6785417/2026-mfa-thesis-exhibitions"},
+  {name:"Cooper Union End of Year Show", inst:"The Cooper Union", type:"degree", country:"US", city:"Foundation Building, 7 East 7th Street, Manhattan, New York", lat:40.7291, lng:-73.9905,
+   start:"2026-05-27", end:"2026-06-14", subjects:["graphics","fineart","interiors"], courses:"Art, Architecture and Engineering, across the whole campus",
+   next:"Late May to mid June", url:"https://cooper.edu/gallery/2026-end-year-show-photos-opening-night"},
+  {name:"SCAD FASHION", inst:"Savannah College of Art and Design", type:"degree", country:"US", city:"SCAD Museum of Art, Savannah, GA",
+   start:null, end:null, dates:"May 2026", subjects:["fashion","craft"], courses:"Fashion, Accessory Design, Fibers, Jewelry, Sneaker Design. 60+ designers",
+   next:"Mid to late May", url:"https://fashionunited.com/education/schools/scad-fashion-2026-showcases-largest-graduating-class-in-school-history/2026052772598"},
+  {name:"Concordia Artefacts", inst:"Concordia University, Faculty of Fine Arts", type:"degree", country:"CA", city:"EV Building, 1515 Ste-Catherine Street West, Montreal, QC",
+   start:"2026-04-15", end:"2026-04-17", subjects:["graphics","product","media"], courses:"Design and Computation Arts undergraduate show, with MDes, ceramics, fibres and film shows through April and May",
+   next:"Mid April, with other Fine Arts shows into May", url:"https://www.concordia.ca/finearts/events/spring-shows-2026.html"},
+  {name:"NSCAD Graduation Exhibition", inst:"NSCAD University", type:"degree", country:"CA", city:"Anna Leonowens Gallery, 1891 Granville Street, Halifax, NS",
+   start:"2026-05-01", end:"2026-05-11", subjects:["fineart","craft","graphics"], courses:"60+ graduating artists, designers and craftspeople",
+   next:"Early to mid May", url:"https://theanna.nscad.ca/exhibitions/2026-nscad-graduation-exhibition-here-after"},
+  {name:"Crawford Graduate Exhibition", inst:"MTU Crawford College of Art & Design", type:"degree", country:"IE", city:"Sharman Crawford Street Campus, Cork",
+   start:"2026-06-05", end:"2026-06-11", subjects:["fineart","craft"], courses:"Fine Art and Contemporary Applied Art (ceramics, glass, textiles)",
+   next:"Early June", url:"https://crawford.mtu.ie/news/second-hand-smoke-fine-art---contemporary-applied-art-graduate-exhibition-2026-june-5th-to--11th-june-2026/"},
+  {name:"Kunstakademie Münster Rundgang", inst:"Kunstakademie Münster", type:"degree", country:"DE", city:"Leonardo-Campus, Münster",
+   start:"2026-01-28", end:"2026-02-01", subjects:["fineart","media"], courses:"Painting, Sculpture, Film, Performance, Photography, Printmaking. 13 classes",
+   next:"Late January to early February", url:"https://www.kunstakademie-muenster.de/fileadmin/media/Website_2018/Verwaltung/SPKM/Rundgang/26_Rundgang/Programmheft_Rundgang_2026_web.pdf"},
+  {name:"ABK Stuttgart Rundgang", inst:"Stuttgart State Academy of Art and Design", type:"degree", country:"DE", city:"Campus Weißenhof, Am Weißenhof 1, Stuttgart",
+   start:"2026-07-17", end:"2026-07-19", subjects:["product","graphics","fineart","interiors"], courses:"Industrial Design, Communication Design, Textile Design, Fine Art, Architecture",
+   next:"A weekend in mid July", url:"https://www.e-flux.com/announcements/6787665/rundgang-2026"},
+  {name:"Elam Artists Graduate Show", inst:"Elam School of Fine Arts, University of Auckland", type:"degree", country:"NZ", city:"Elam Fine Arts Studios, 20 Whitaker Place, Grafton, Auckland",
+   start:null, end:null, dates:"Dates TBC", subjects:["fineart","media"], courses:"BFA and MFA graduates",
+   next:"Late November (2024 show ran 22–24 Nov)", url:"https://auckland.ac.nz/en/creative/news-and-events/events1/creative-futures-exhibitions/elam-artists-graduate-show.html"},
+  {name:"AUT Art and Design Student Exhibition", inst:"Auckland University of Technology", type:"degree", country:"NZ", city:"AUT City Campus, WM and WE Buildings, Auckland",
+   start:"2026-11-05", end:"2026-11-05", subjects:["graphics","fashion","product","fineart","media"], courses:"Graduating Art and Design students",
+   next:"Early November, one evening", url:"https://www.aut.ac.nz/events/art-and-design-student-exhibition"},
+  {name:"UTAS Art Grad Show", inst:"University of Tasmania School of Creative and Performing Arts", type:"degree", country:"AU", city:"Hobart and Launceston, Tasmania",
+   start:null, end:null, dates:"Dates TBC", subjects:["fineart"], courses:"Third-year studio practice and Honours",
+   next:"Late in the year. Check the UTAS page", url:"https://www.utas.edu.au/about/events/art-grad-show-2026"},
+
+  // ---------- Spain ----------
+  {name:"IED Madrid Graduation Shows", inst:"IED Istituto Europeo di Design Madrid", type:"degree", country:"ES", city:"IED Madrid Design District and Gran Vía, Madrid",
+   start:"2026-06-25", end:"2026-06-26", subjects:["product","interiors","graphics","fashion"], courses:"Product, Interior, Graphic and Fashion Design",
+   next:"Late June, over two evenings", url:"https://www.ied.edu/news/times-new-ied-madrid-s-2026-graduation-shows-explore-new-ways-of-designing-the-future"},
+  {name:"IED Kunsthal Bilbao Degree Show", inst:"IED Kunsthal Bilbao", type:"degree", country:"ES", city:"Edificio Papelera, Ribera de Deusto 17, Zorrozaurre, Bilbao",
+   start:"2026-07-02", end:"2026-07-02", subjects:["product","interiors","graphics","fashion"], courses:"Fashion, Product, Interior and Graphic Design",
+   next:"Early July, one day", url:"https://www.ied.edu/events/degree-show-2026-ied-kunsthal-bilbao"},
+
+  // ---------- Italy ----------
+  {name:"NABA Fashion Graduate Italia", inst:"NABA, Nuova Accademia di Belle Arti", type:"degree", country:"IT", city:"BASE Milano, Milan",
+   start:"2026-10-27", end:"2026-10-29", subjects:["fashion"], courses:"MA Fashion Design and Textile Design collections",
+   next:"Late October, at Fashion Graduate Italia", url:"https://fashionunited.com/education/news/naba-highlights-technical-craft-and-manufacturing-links-at-fashion-graduate-italia-2026/2026110375535"},
+
+  // ---------- Austria ----------
+  {name:"Angewandte Festival", inst:"University of Applied Arts Vienna", type:"degree", country:"AT", city:"Oskar-Kokoschka-Platz 2 and other sites, Vienna",
+   start:"2026-07-01", end:"2026-07-04", subjects:["product","graphics","fashion","fineart","media","interiors"], courses:"Graduation projects from every department: design, fashion, architecture, fine art, animation, film",
+   next:"Early July", url:"https://www.e-flux.com/announcements/6784375/angewandte-festival-2026"},
+
+  // ---------- Czechia ----------
+  {name:"UMPRUM Diplomas and Bachelor's Works", inst:"UMPRUM Academy of Arts, Architecture and Design in Prague", type:"degree", country:"CZ", city:"Mikulandská 134/5 and Kasárna Karlín, Prague",
+   start:"2026-06-24", end:"2026-06-30", subjects:["product","graphics","fashion","fineart","craft","interiors"], courses:"120+ works: Design, Graphic Design, Applied Arts, Fine Arts, Architecture",
+   next:"Late June", url:"https://www.umprum.cz/en/web/diplomas-and-bachelor-s-works-2026"},
+
+  // ---------- Hungary ----------
+  {name:"MOME Diploma Exhibition", inst:"Moholy-Nagy University of Art and Design (MOME)", type:"degree", country:"HU", city:"MOME Campus, Zugligeti út 9, Budapest",
+   start:"2026-06-13", end:"2026-06-20", subjects:["product","graphics","fashion","media"], courses:"Twelve MA programmes: design, fashion, media and visual communication",
+   next:"Mid to late June", url:"https://mome.hu/en/diploma"},
+
+  // ---------- Norway ----------
+  {name:"KHiO MFA Degree Show", inst:"Oslo National Academy of the Arts (KHiO)", type:"degree", country:"NO", city:"Kunstnernes Hus, Wergelandsveien 17, Oslo",
+   start:"2026-06-05", end:"2026-08-02", subjects:["fineart"], courses:"MFA Fine Art",
+   next:"Early June to August", url:"https://kunstnerneshus.no/en/program/exhibitions/mfa-degree-show-2026"},
+
+  // ---------- Iceland ----------
+  {name:"IUA Graduation Festival", inst:"Iceland University of the Arts", type:"degree", country:"IS", city:"Reykjavík Art Museum, Reykjavík",
+   start:null, end:null, dates:"Spring 2026", subjects:["product","graphics","fashion","fineart","interiors"], courses:"80+ BA students in Architecture, Product, Graphic and Fashion Design, and Fine Art",
+   next:"Spring, at Reykjavík Art Museum", url:"https://listasafnreykjavikur.is/en/syningar/iua-graduation-festival-2026"},
+
+  // ---------- Estonia, Latvia, Lithuania ----------
+  {name:"EKA Grad Show TASE", inst:"Estonian Academy of Arts", type:"degree", country:"EE", city:"Põhja puiestee 7, Kalamaja, Tallinn",
+   start:"2026-05-28", end:"2026-06-19", subjects:["product","graphics","fashion","fineart","craft","interiors"], courses:"Design, Architecture, Art Culture and Fine Arts",
+   next:"Late May to mid June", url:"https://www.artun.ee/en/calendar/eka-grad-show-tase-26/"},
+  {name:"Art Academy of Latvia Graduate Exhibition", inst:"Art Academy of Latvia", type:"degree", country:"LV", city:"Kalpaka bulvāris 13, Riga",
+   start:"2026-06-13", end:"2026-06-28", subjects:["product","graphics","fineart","media","craft"], courses:"Artists, designers and audiovisual artists, plus Design Days with 40+ design projects",
+   next:"Mid to late June", url:"https://www.liveriga.com/en/14700-art-academy-of-latvia-graduate-exhibition-definition"},
+  {name:"VDA Graduation Show", inst:"Vilnius Academy of Arts", type:"degree", country:"LT", city:"Titanikas and venues across Vilnius",
+   start:"2026-06-02", end:"2026-06-13", subjects:["product","graphics","fashion","fineart","craft","interiors","performance"], courses:"400+ graduates: design, architecture, textile and fashion, jewellery, graphic art, painting, scenography",
+   next:"Early to mid June, in Vilnius, Kaunas, Klaipėda and Telšiai", url:"https://www.vda.lt/en/news/graduation-show-2026-june-2-13"},
+
+  // ---------- Hong Kong ----------
+  {name:"PolyU Design Show", inst:"The Hong Kong Polytechnic University School of Design", type:"degree", country:"HK", city:"Jockey Club Innovation Tower, Hung Hom, Kowloon, Hong Kong",
+   start:"2026-06-05", end:"2026-08-07", subjects:["product","interiors","graphics","media"], courses:"Product, Interior, Environment, Interaction, Advertising, Information and Social Design, Digital Media",
+   next:"June to early August", url:"https://2026.polyudesignshow.com/"},
+
+  // ---------- Singapore ----------
+  {name:"The LASALLE Show", inst:"LASALLE College of the Arts", type:"degree", country:"SG", city:"LASALLE McNally Campus, Singapore",
+   start:"2026-05-22", end:"2026-06-03", subjects:["product","interiors","graphics","fashion","fineart","media"], courses:"600+ works from diploma, BA and MA design, fine art, fashion, film and animation",
+   next:"Late May to early June", url:"https://www.lasalle.edu.sg/events/the-lasalle-show-exhibition-2026/"},
+
+  // ---------- South Korea ----------
+  {name:"Hongik Industrial Design Degree Show", inst:"Hongik University", type:"degree", country:"KR", city:"Hongik University, Seoul",
+   start:null, end:null, dates:"Dates TBC", subjects:["product"], courses:"Industrial design: product, mobility, spatial and interaction design",
+   next:"Early November (2025 show ran 3–8 Nov)", url:"https://www.designboom.com/design/hongik-university-industrial-design-graduation-exhibition-2025-seoul-12-16-2025/"},
+
+  // ---------- China and Taiwan ----------
+  {name:"CAFA Graduation Season", inst:"Central Academy of Fine Arts", type:"degree", country:"CN", city:"CAFA Art Museum, 8 Huajiadi Nan Jie, Chaoyang, Beijing",
+   start:null, end:null, dates:"Spring 2026, in phases to June", subjects:["fineart","graphics","product","media"], courses:"Master's, doctoral and undergraduate shows in turn",
+   next:"April to June, in several phases", url:"https://www.chinadaily.com.cn/a/202605/08/WS69fd13a8a310d6866eb475f1_3.html"},
+  {name:"Taipei Tech ID Graduation Exhibition", inst:"National Taipei University of Technology", type:"degree", country:"TW", city:"Arts & Cultural Center, Taipei Tech, Taipei",
+   start:"2026-05-08", end:"2026-05-15", subjects:["product","interiors","graphics"], courses:"Product, interaction, spatial and visual design",
+   next:"Early to mid May", url:"https://acc.ntut.edu.tw/p/16-1030-153765.php?Lang=en"},
+
+  // ---------- India ----------
+  {name:"NID Graduate Show", inst:"National Institute of Design", type:"degree", country:"IN", city:"NID Gandhinagar Campus, Gandhinagar",
+   start:null, end:null, dates:"January 2026, at convocation", subjects:["product","graphics","fashion","media","craft","interiors"], courses:"Industrial, Communication, Textile and Apparel, Interaction and Animation design",
+   next:"Around convocation in January", url:"https://www.nid.edu/getNewsevents/the-45th-convocation-national-institute-of-design-ahmedabad-22-january-2026"},
+
+  // ---------- South Africa ----------
+  {name:"Michaelis Grad Show", inst:"Michaelis School of Fine Art, University of Cape Town", type:"degree", country:"ZA", city:"Hiddingh Campus, Orange Street, Cape Town",
+   start:"2026-12-04", end:"2026-12-12", subjects:["fineart","media"], courses:"BFA and postgraduate Fine Art: painting, sculpture, new media, print and photography",
+   next:"Early to mid December", url:"https://humanities.uct.ac.za/michaelis/events/michaelis-grad-show-2026"},
+  {name:"Stellenbosch GradEx", inst:"Stellenbosch University Visual Arts Department", type:"degree", country:"ZA", city:"Victoria Street, Stellenbosch",
+   start:null, end:null, dates:"Dates TBC", subjects:["fineart","graphics","craft"], courses:"Fine Arts, Visual Communication Design, Jewellery and Metal Design",
+   next:"Early December (2025 show ran 3–10 Dec)", url:"https://klimt02.net/events/exhibitions/gradex-stellenbosch-visual-arts-department-degree-show-2025"},
+  {name:"Wits Newwork Graduate Exhibition", inst:"Wits School of Arts, University of the Witwatersrand", type:"degree", country:"ZA", city:"Wits Art Museum, Jorissen and Bertha Street, Johannesburg",
+   start:"2025-12-04", end:"2026-02-07", subjects:["fineart"], courses:"BA Fine Art final year, 56 artists",
+   next:"December into February", url:"https://whatsoninjoburg.com/event/newwork25-graduate-exhibition/"},
 
   // ---------- Israel ----------
   {name:"Bezalel Graduate Exhibition", inst:"Bezalel Academy of Arts and Design", type:"degree", country:"IL", city:"Mandel Campus, 1 Zmora Street, Jerusalem",

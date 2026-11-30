@@ -3105,6 +3105,466 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:yale-school-of-art-mfa-thesis-exhibitions-2026-01-17@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260520
+SUMMARY:Yale School of Art MFA Thesis Exhibitions
+DESCRIPTION:Yale School of Art\n\nCourses: MFA Painting/Printmaking\, Scul
+ pture\, Graphic Design and Photography\, each with its own show\n\nOffici
+ al page: https://www.e-flux.com/announcements/6785417/2026-mfa-thesis-exh
+ ibitions\n\nCheck the official page before you travel. Listed on Posterda
+ y: https://posterday.com/
+LOCATION:Green Hall Gallery\, 1156 Chapel Street\, New Haven\, CT
+URL:https://www.e-flux.com/announcements/6785417/2026-mfa-thesis-exhibitio
+ ns
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yale School of Art MFA Thesis Exhibitions opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cooper-union-end-of-year-show-2026-05-27@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260615
+SUMMARY:Cooper Union End of Year Show
+DESCRIPTION:The Cooper Union\n\nCourses: Art\, Architecture and Engineerin
+ g\, across the whole campus\n\nOfficial page: https://cooper.edu/gallery/
+ 2026-end-year-show-photos-opening-night\n\nCheck the official page before
+  you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Foundation Building\, 7 East 7th Street\, Manhattan\, New York
+URL:https://cooper.edu/gallery/2026-end-year-show-photos-opening-night
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cooper Union End of Year Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:concordia-artefacts-2026-04-15@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260418
+SUMMARY:Concordia Artefacts
+DESCRIPTION:Concordia University\, Faculty of Fine Arts\n\nCourses: Design
+  and Computation Arts undergraduate show\, with MDes\, ceramics\, fibres 
+ and film shows through April and May\n\nOfficial page: https://www.concor
+ dia.ca/finearts/events/spring-shows-2026.html\n\nCheck the official page 
+ before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:EV Building\, 1515 Ste-Catherine Street West\, Montreal\, QC
+URL:https://www.concordia.ca/finearts/events/spring-shows-2026.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Concordia Artefacts opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nscad-graduation-exhibition-2026-05-01@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260512
+SUMMARY:NSCAD Graduation Exhibition
+DESCRIPTION:NSCAD University\n\nCourses: 60+ graduating artists\, designer
+ s and craftspeople\n\nOfficial page: https://theanna.nscad.ca/exhibitions
+ /2026-nscad-graduation-exhibition-here-after\n\nCheck the official page b
+ efore you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Anna Leonowens Gallery\, 1891 Granville Street\, Halifax\, NS
+URL:https://theanna.nscad.ca/exhibitions/2026-nscad-graduation-exhibition-
+ here-after
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NSCAD Graduation Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:crawford-graduate-exhibition-2026-06-05@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260612
+SUMMARY:Crawford Graduate Exhibition
+DESCRIPTION:MTU Crawford College of Art & Design\n\nCourses: Fine Art and 
+ Contemporary Applied Art (ceramics\, glass\, textiles)\n\nOfficial page: 
+ https://crawford.mtu.ie/news/second-hand-smoke-fine-art---contemporary-ap
+ plied-art-graduate-exhibition-2026-june-5th-to--11th-june-2026/\n\nCheck 
+ the official page before you travel. Listed on Posterday: https://posterd
+ ay.com/
+LOCATION:Sharman Crawford Street Campus\, Cork
+URL:https://crawford.mtu.ie/news/second-hand-smoke-fine-art---contemporary
+ -applied-art-graduate-exhibition-2026-june-5th-to--11th-june-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Crawford Graduate Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kunstakademie-mu-nster-rundgang-2026-01-28@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260128
+DTEND;VALUE=DATE:20260202
+SUMMARY:Kunstakademie Münster Rundgang
+DESCRIPTION:Kunstakademie Münster\n\nCourses: Painting\, Sculpture\, Film
+ \, Performance\, Photography\, Printmaking. 13 classes\n\nOfficial page: 
+ https://www.kunstakademie-muenster.de/fileadmin/media/Website_2018/Verwal
+ tung/SPKM/Rundgang/26_Rundgang/Programmheft_Rundgang_2026_web.pdf\n\nChec
+ k the official page before you travel. Listed on Posterday: https://poste
+ rday.com/
+LOCATION:Leonardo-Campus\, Münster
+URL:https://www.kunstakademie-muenster.de/fileadmin/media/Website_2018/Ver
+ waltung/SPKM/Rundgang/26_Rundgang/Programmheft_Rundgang_2026_web.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kunstakademie Münster Rundgang opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:abk-stuttgart-rundgang-2026-07-17@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260720
+SUMMARY:ABK Stuttgart Rundgang
+DESCRIPTION:Stuttgart State Academy of Art and Design\n\nCourses: Industri
+ al Design\, Communication Design\, Textile Design\, Fine Art\, Architectu
+ re\n\nOfficial page: https://www.e-flux.com/announcements/6787665/rundgan
+ g-2026\n\nCheck the official page before you travel. Listed on Posterday:
+  https://posterday.com/
+LOCATION:Campus Weißenhof\, Am Weißenhof 1\, Stuttgart
+URL:https://www.e-flux.com/announcements/6787665/rundgang-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABK Stuttgart Rundgang opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aut-art-and-design-student-exhibition-2026-11-05@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:AUT Art and Design Student Exhibition
+DESCRIPTION:Auckland University of Technology\n\nCourses: Graduating Art a
+ nd Design students\n\nOfficial page: https://www.aut.ac.nz/events/art-and
+ -design-student-exhibition\n\nCheck the official page before you travel. 
+ Listed on Posterday: https://posterday.com/
+LOCATION:AUT City Campus\, WM and WE Buildings\, Auckland
+URL:https://www.aut.ac.nz/events/art-and-design-student-exhibition
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AUT Art and Design Student Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ied-madrid-graduation-shows-2026-06-25@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260627
+SUMMARY:IED Madrid Graduation Shows
+DESCRIPTION:IED Istituto Europeo di Design Madrid\n\nCourses: Product\, In
+ terior\, Graphic and Fashion Design\n\nOfficial page: https://www.ied.edu
+ /news/times-new-ied-madrid-s-2026-graduation-shows-explore-new-ways-of-de
+ signing-the-future\n\nCheck the official page before you travel. Listed o
+ n Posterday: https://posterday.com/
+LOCATION:IED Madrid Design District and Gran Vía\, Madrid
+URL:https://www.ied.edu/news/times-new-ied-madrid-s-2026-graduation-shows-
+ explore-new-ways-of-designing-the-future
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IED Madrid Graduation Shows opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ied-kunsthal-bilbao-degree-show-2026-07-02@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260703
+SUMMARY:IED Kunsthal Bilbao Degree Show
+DESCRIPTION:IED Kunsthal Bilbao\n\nCourses: Fashion\, Product\, Interior a
+ nd Graphic Design\n\nOfficial page: https://www.ied.edu/events/degree-sho
+ w-2026-ied-kunsthal-bilbao\n\nCheck the official page before you travel. 
+ Listed on Posterday: https://posterday.com/
+LOCATION:Edificio Papelera\, Ribera de Deusto 17\, Zorrozaurre\, Bilbao
+URL:https://www.ied.edu/events/degree-show-2026-ied-kunsthal-bilbao
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IED Kunsthal Bilbao Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:naba-fashion-graduate-italia-2026-10-27@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261030
+SUMMARY:NABA Fashion Graduate Italia
+DESCRIPTION:NABA\, Nuova Accademia di Belle Arti\n\nCourses: MA Fashion De
+ sign and Textile Design collections\n\nOfficial page: https://fashionunit
+ ed.com/education/news/naba-highlights-technical-craft-and-manufacturing-l
+ inks-at-fashion-graduate-italia-2026/2026110375535\n\nCheck the official 
+ page before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:BASE Milano\, Milan
+URL:https://fashionunited.com/education/news/naba-highlights-technical-cra
+ ft-and-manufacturing-links-at-fashion-graduate-italia-2026/2026110375535
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NABA Fashion Graduate Italia opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:angewandte-festival-2026-07-01@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260705
+SUMMARY:Angewandte Festival
+DESCRIPTION:University of Applied Arts Vienna\n\nCourses: Graduation proje
+ cts from every department: design\, fashion\, architecture\, fine art\, a
+ nimation\, film\n\nOfficial page: https://www.e-flux.com/announcements/67
+ 84375/angewandte-festival-2026\n\nCheck the official page before you trav
+ el. Listed on Posterday: https://posterday.com/
+LOCATION:Oskar-Kokoschka-Platz 2 and other sites\, Vienna
+URL:https://www.e-flux.com/announcements/6784375/angewandte-festival-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Angewandte Festival opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:umprum-diplomas-and-bachelor-s-works-2026-06-24@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260701
+SUMMARY:UMPRUM Diplomas and Bachelor's Works
+DESCRIPTION:UMPRUM Academy of Arts\, Architecture and Design in Prague\n\n
+ Courses: 120+ works: Design\, Graphic Design\, Applied Arts\, Fine Arts\,
+  Architecture\n\nOfficial page: https://www.umprum.cz/en/web/diplomas-and
+ -bachelor-s-works-2026\n\nCheck the official page before you travel. List
+ ed on Posterday: https://posterday.com/
+LOCATION:Mikulandská 134/5 and Kasárna Karlín\, Prague
+URL:https://www.umprum.cz/en/web/diplomas-and-bachelor-s-works-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UMPRUM Diplomas and Bachelor's Works opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mome-diploma-exhibition-2026-06-13@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260621
+SUMMARY:MOME Diploma Exhibition
+DESCRIPTION:Moholy-Nagy University of Art and Design (MOME)\n\nCourses: Tw
+ elve MA programmes: design\, fashion\, media and visual communication\n\n
+ Official page: https://mome.hu/en/diploma\n\nCheck the official page befo
+ re you travel. Listed on Posterday: https://posterday.com/
+LOCATION:MOME Campus\, Zugligeti út 9\, Budapest
+URL:https://mome.hu/en/diploma
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MOME Diploma Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:khio-mfa-degree-show-2026-06-05@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260803
+SUMMARY:KHiO MFA Degree Show
+DESCRIPTION:Oslo National Academy of the Arts (KHiO)\n\nCourses: MFA Fine 
+ Art\n\nOfficial page: https://kunstnerneshus.no/en/program/exhibitions/mf
+ a-degree-show-2026\n\nCheck the official page before you travel. Listed o
+ n Posterday: https://posterday.com/
+LOCATION:Kunstnernes Hus\, Wergelandsveien 17\, Oslo
+URL:https://kunstnerneshus.no/en/program/exhibitions/mfa-degree-show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KHiO MFA Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eka-grad-show-tase-2026-05-28@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260620
+SUMMARY:EKA Grad Show TASE
+DESCRIPTION:Estonian Academy of Arts\n\nCourses: Design\, Architecture\, A
+ rt Culture and Fine Arts\n\nOfficial page: https://www.artun.ee/en/calend
+ ar/eka-grad-show-tase-26/\n\nCheck the official page before you travel. L
+ isted on Posterday: https://posterday.com/
+LOCATION:Põhja puiestee 7\, Kalamaja\, Tallinn
+URL:https://www.artun.ee/en/calendar/eka-grad-show-tase-26/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EKA Grad Show TASE opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:art-academy-of-latvia-graduate-exhibition-2026-06-13@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260629
+SUMMARY:Art Academy of Latvia Graduate Exhibition
+DESCRIPTION:Art Academy of Latvia\n\nCourses: Artists\, designers and audi
+ ovisual artists\, plus Design Days with 40+ design projects\n\nOfficial p
+ age: https://www.liveriga.com/en/14700-art-academy-of-latvia-graduate-exh
+ ibition-definition\n\nCheck the official page before you travel. Listed o
+ n Posterday: https://posterday.com/
+LOCATION:Kalpaka bulvāris 13\, Riga
+URL:https://www.liveriga.com/en/14700-art-academy-of-latvia-graduate-exhib
+ ition-definition
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Art Academy of Latvia Graduate Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vda-graduation-show-2026-06-02@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260602
+DTEND;VALUE=DATE:20260614
+SUMMARY:VDA Graduation Show
+DESCRIPTION:Vilnius Academy of Arts\n\nCourses: 400+ graduates: design\, a
+ rchitecture\, textile and fashion\, jewellery\, graphic art\, painting\, 
+ scenography\n\nOfficial page: https://www.vda.lt/en/news/graduation-show-
+ 2026-june-2-13\n\nCheck the official page before you travel. Listed on Po
+ sterday: https://posterday.com/
+LOCATION:Titanikas and venues across Vilnius
+URL:https://www.vda.lt/en/news/graduation-show-2026-june-2-13
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VDA Graduation Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:polyu-design-show-2026-06-05@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260808
+SUMMARY:PolyU Design Show
+DESCRIPTION:The Hong Kong Polytechnic University School of Design\n\nCours
+ es: Product\, Interior\, Environment\, Interaction\, Advertising\, Inform
+ ation and Social Design\, Digital Media\n\nOfficial page: https://2026.po
+ lyudesignshow.com/\n\nCheck the official page before you travel. Listed o
+ n Posterday: https://posterday.com/
+LOCATION:Jockey Club Innovation Tower\, Hung Hom\, Kowloon\, Hong Kong
+URL:https://2026.polyudesignshow.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PolyU Design Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-lasalle-show-2026-05-22@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260604
+SUMMARY:The LASALLE Show
+DESCRIPTION:LASALLE College of the Arts\n\nCourses: 600+ works from diplom
+ a\, BA and MA design\, fine art\, fashion\, film and animation\n\nOfficia
+ l page: https://www.lasalle.edu.sg/events/the-lasalle-show-exhibition-202
+ 6/\n\nCheck the official page before you travel. Listed on Posterday: htt
+ ps://posterday.com/
+LOCATION:LASALLE McNally Campus\, Singapore
+URL:https://www.lasalle.edu.sg/events/the-lasalle-show-exhibition-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The LASALLE Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taipei-tech-id-graduation-exhibition-2026-05-08@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260516
+SUMMARY:Taipei Tech ID Graduation Exhibition
+DESCRIPTION:National Taipei University of Technology\n\nCourses: Product\,
+  interaction\, spatial and visual design\n\nOfficial page: https://acc.nt
+ ut.edu.tw/p/16-1030-153765.php?Lang=en\n\nCheck the official page before 
+ you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Arts & Cultural Center\, Taipei Tech\, Taipei
+URL:https://acc.ntut.edu.tw/p/16-1030-153765.php?Lang=en
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Taipei Tech ID Graduation Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:michaelis-grad-show-2026-12-04@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261213
+SUMMARY:Michaelis Grad Show
+DESCRIPTION:Michaelis School of Fine Art\, University of Cape Town\n\nCour
+ ses: BFA and postgraduate Fine Art: painting\, sculpture\, new media\, pr
+ int and photography\n\nOfficial page: https://humanities.uct.ac.za/michae
+ lis/events/michaelis-grad-show-2026\n\nCheck the official page before you
+  travel. Listed on Posterday: https://posterday.com/
+LOCATION:Hiddingh Campus\, Orange Street\, Cape Town
+URL:https://humanities.uct.ac.za/michaelis/events/michaelis-grad-show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Michaelis Grad Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wits-newwork-graduate-exhibition-2025-12-04@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20251204
+DTEND;VALUE=DATE:20260208
+SUMMARY:Wits Newwork Graduate Exhibition
+DESCRIPTION:Wits School of Arts\, University of the Witwatersrand\n\nCours
+ es: BA Fine Art final year\, 56 artists\n\nOfficial page: https://whatson
+ injoburg.com/event/newwork25-graduate-exhibition/\n\nCheck the official p
+ age before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Wits Art Museum\, Jorissen and Bertha Street\, Johannesburg
+URL:https://whatsoninjoburg.com/event/newwork25-graduate-exhibition/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wits Newwork Graduate Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:bezalel-graduate-exhibition-2026-07-24@posterday.com
 DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20260724

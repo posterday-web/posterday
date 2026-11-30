@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Latvia
+X-WR-CALDESC:Art and design degree shows in Latvia from https://posterday.
+ com/
+X-WR-TIMEZONE:Europe/Riga
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:art-academy-of-latvia-graduate-exhibition-2026-06-13@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260629
+SUMMARY:Art Academy of Latvia Graduate Exhibition
+DESCRIPTION:Art Academy of Latvia\n\nCourses: Artists\, designers and audi
+ ovisual artists\, plus Design Days with 40+ design projects\n\nOfficial p
+ age: https://www.liveriga.com/en/14700-art-academy-of-latvia-graduate-exh
+ ibition-definition\n\nCheck the official page before you travel. Listed o
+ n Posterday: https://posterday.com/
+LOCATION:Kalpaka bulvāris 13\, Riga
+URL:https://www.liveriga.com/en/14700-art-academy-of-latvia-graduate-exhib
+ ition-definition
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Art Academy of Latvia Graduate Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

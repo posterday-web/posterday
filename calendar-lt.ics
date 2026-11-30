@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Lithuania
+X-WR-CALDESC:Art and design degree shows in Lithuania from https://posterd
+ ay.com/
+X-WR-TIMEZONE:Europe/Vilnius
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vda-graduation-show-2026-06-02@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260602
+DTEND;VALUE=DATE:20260614
+SUMMARY:VDA Graduation Show
+DESCRIPTION:Vilnius Academy of Arts\n\nCourses: 400+ graduates: design\, a
+ rchitecture\, textile and fashion\, jewellery\, graphic art\, painting\, 
+ scenography\n\nOfficial page: https://www.vda.lt/en/news/graduation-show-
+ 2026-june-2-13\n\nCheck the official page before you travel. Listed on Po
+ sterday: https://posterday.com/
+LOCATION:Titanikas and venues across Vilnius
+URL:https://www.vda.lt/en/news/graduation-show-2026-june-2-13
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VDA Graduation Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

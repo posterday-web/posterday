@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Singapore
+X-WR-CALDESC:Art and design degree shows in Singapore from https://posterd
+ ay.com/
+X-WR-TIMEZONE:Asia/Singapore
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:the-lasalle-show-2026-05-22@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260604
+SUMMARY:The LASALLE Show
+DESCRIPTION:LASALLE College of the Arts\n\nCourses: 600+ works from diplom
+ a\, BA and MA design\, fine art\, fashion\, film and animation\n\nOfficia
+ l page: https://www.lasalle.edu.sg/events/the-lasalle-show-exhibition-202
+ 6/\n\nCheck the official page before you travel. Listed on Posterday: htt
+ ps://posterday.com/
+LOCATION:LASALLE McNally Campus\, Singapore
+URL:https://www.lasalle.edu.sg/events/the-lasalle-show-exhibition-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The LASALLE Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

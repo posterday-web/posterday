@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Taiwan
+X-WR-CALDESC:Art and design degree shows in Taiwan from https://posterday.
+ com/
+X-WR-TIMEZONE:Asia/Taipei
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:taipei-tech-id-graduation-exhibition-2026-05-08@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260516
+SUMMARY:Taipei Tech ID Graduation Exhibition
+DESCRIPTION:National Taipei University of Technology\n\nCourses: Product\,
+  interaction\, spatial and visual design\n\nOfficial page: https://acc.nt
+ ut.edu.tw/p/16-1030-153765.php?Lang=en\n\nCheck the official page before 
+ you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Arts & Cultural Center\, Taipei Tech\, Taipei
+URL:https://acc.ntut.edu.tw/p/16-1030-153765.php?Lang=en
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Taipei Tech ID Graduation Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

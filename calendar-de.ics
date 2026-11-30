@@ -71,4 +71,46 @@ DESCRIPTION:Burg Jahresausstellung opens tomorrow
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:kunstakademie-mu-nster-rundgang-2026-01-28@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260128
+DTEND;VALUE=DATE:20260202
+SUMMARY:Kunstakademie Münster Rundgang
+DESCRIPTION:Kunstakademie Münster\n\nCourses: Painting\, Sculpture\, Film
+ \, Performance\, Photography\, Printmaking. 13 classes\n\nOfficial page: 
+ https://www.kunstakademie-muenster.de/fileadmin/media/Website_2018/Verwal
+ tung/SPKM/Rundgang/26_Rundgang/Programmheft_Rundgang_2026_web.pdf\n\nChec
+ k the official page before you travel. Listed on Posterday: https://poste
+ rday.com/
+LOCATION:Leonardo-Campus\, Münster
+URL:https://www.kunstakademie-muenster.de/fileadmin/media/Website_2018/Ver
+ waltung/SPKM/Rundgang/26_Rundgang/Programmheft_Rundgang_2026_web.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kunstakademie Münster Rundgang opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:abk-stuttgart-rundgang-2026-07-17@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260720
+SUMMARY:ABK Stuttgart Rundgang
+DESCRIPTION:Stuttgart State Academy of Art and Design\n\nCourses: Industri
+ al Design\, Communication Design\, Textile Design\, Fine Art\, Architectu
+ re\n\nOfficial page: https://www.e-flux.com/announcements/6787665/rundgan
+ g-2026\n\nCheck the official page before you travel. Listed on Posterday:
+  https://posterday.com/
+LOCATION:Campus Weißenhof\, Am Weißenhof 1\, Stuttgart
+URL:https://www.e-flux.com/announcements/6787665/rundgang-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABK Stuttgart Rundgang opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

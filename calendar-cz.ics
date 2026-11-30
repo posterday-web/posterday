@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Czechia
+X-WR-CALDESC:Art and design degree shows in Czechia from https://posterday
+ .com/
+X-WR-TIMEZONE:Europe/Prague
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:umprum-diplomas-and-bachelor-s-works-2026-06-24@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260701
+SUMMARY:UMPRUM Diplomas and Bachelor's Works
+DESCRIPTION:UMPRUM Academy of Arts\, Architecture and Design in Prague\n\n
+ Courses: 120+ works: Design\, Graphic Design\, Applied Arts\, Fine Arts\,
+  Architecture\n\nOfficial page: https://www.umprum.cz/en/web/diplomas-and
+ -bachelor-s-works-2026\n\nCheck the official page before you travel. List
+ ed on Posterday: https://posterday.com/
+LOCATION:Mikulandská 134/5 and Kasárna Karlín\, Prague
+URL:https://www.umprum.cz/en/web/diplomas-and-bachelor-s-works-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UMPRUM Diplomas and Bachelor's Works opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

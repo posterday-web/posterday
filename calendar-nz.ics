@@ -29,4 +29,23 @@ DESCRIPTION:Exposure opens tomorrow
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:aut-art-and-design-student-exhibition-2026-11-05@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:AUT Art and Design Student Exhibition
+DESCRIPTION:Auckland University of Technology\n\nCourses: Graduating Art a
+ nd Design students\n\nOfficial page: https://www.aut.ac.nz/events/art-and
+ -design-student-exhibition\n\nCheck the official page before you travel. 
+ Listed on Posterday: https://posterday.com/
+LOCATION:AUT City Campus\, WM and WE Buildings\, Auckland
+URL:https://www.aut.ac.nz/events/art-and-design-student-exhibition
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AUT Art and Design Student Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Estonia
+X-WR-CALDESC:Art and design degree shows in Estonia from https://posterday
+ .com/
+X-WR-TIMEZONE:Europe/Tallinn
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:eka-grad-show-tase-2026-05-28@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260620
+SUMMARY:EKA Grad Show TASE
+DESCRIPTION:Estonian Academy of Arts\n\nCourses: Design\, Architecture\, A
+ rt Culture and Fine Arts\n\nOfficial page: https://www.artun.ee/en/calend
+ ar/eka-grad-show-tase-26/\n\nCheck the official page before you travel. L
+ isted on Posterday: https://posterday.com/
+LOCATION:Põhja puiestee 7\, Kalamaja\, Tallinn
+URL:https://www.artun.ee/en/calendar/eka-grad-show-tase-26/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EKA Grad Show TASE opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

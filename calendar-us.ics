@@ -220,4 +220,44 @@ DESCRIPTION:CCA All-Campus Graduation Exhibition opens tomorrow
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:yale-school-of-art-mfa-thesis-exhibitions-2026-01-17@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260520
+SUMMARY:Yale School of Art MFA Thesis Exhibitions
+DESCRIPTION:Yale School of Art\n\nCourses: MFA Painting/Printmaking\, Scul
+ pture\, Graphic Design and Photography\, each with its own show\n\nOffici
+ al page: https://www.e-flux.com/announcements/6785417/2026-mfa-thesis-exh
+ ibitions\n\nCheck the official page before you travel. Listed on Posterda
+ y: https://posterday.com/
+LOCATION:Green Hall Gallery\, 1156 Chapel Street\, New Haven\, CT
+URL:https://www.e-flux.com/announcements/6785417/2026-mfa-thesis-exhibitio
+ ns
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yale School of Art MFA Thesis Exhibitions opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cooper-union-end-of-year-show-2026-05-27@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260615
+SUMMARY:Cooper Union End of Year Show
+DESCRIPTION:The Cooper Union\n\nCourses: Art\, Architecture and Engineerin
+ g\, across the whole campus\n\nOfficial page: https://cooper.edu/gallery/
+ 2026-end-year-show-photos-opening-night\n\nCheck the official page before
+  you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Foundation Building\, 7 East 7th Street\, Manhattan\, New York
+URL:https://cooper.edu/gallery/2026-end-year-show-photos-opening-night
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cooper Union End of Year Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

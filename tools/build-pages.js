@@ -273,8 +273,8 @@ function showPage(s) {
   // "Add to calendar" and "Remind me" come from /remind.js, the same code the home page uses.
   const data = {name: s.name, inst: s.inst, city: s.city, courses: s.courses, url: s.url, start: s.start, end: s.end, country: s.country};
   const scripts = `<script>window.SHOWS = [${JSON.stringify(data).replace(/</g, "\\u003c")}];</script>
-<script src="/calendar.js?v=2"></script>
-<script src="/remind.js?v=2"></script>
+<script src="/calendar.js?v=3"></script>
+<script src="/remind.js?v=3"></script>
 <script>if (window.setCalendarCountry) window.setCalendarCountry(${JSON.stringify(s.country)});</script>`;
   return page({title, description, canonical: s.path, body, ogType: "article", jsonld: [eventJson(s), crumbLd].filter(Boolean), scripts});
 }
