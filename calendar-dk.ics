@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Denmark
+X-WR-CALDESC:Art and design degree shows in Denmark from https://posterday
+ .com/
+X-WR-TIMEZONE:Europe/Copenhagen
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:royal-danish-academy-graduate-exhibition-2026-06-10@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260613
+SUMMARY:Royal Danish Academy Graduate Exhibition
+DESCRIPTION:Royal Danish Academy\, Architecture and Design\n\nCourses: 250
+ + projects in furniture\, product\, fashion\, textile\, games and archite
+ cture\n\nOfficial page: https://www.3daysofdesign.dk/event/royal-danish-a
+ cademy-graduate-exhibition-76702\n\nCheck the official page before you tr
+ avel. Listed on Posterday: https://posterday.com/
+LOCATION:Danneskiold-Samsøes Allé 51\, Holmen\, Copenhagen
+URL:https://www.3daysofdesign.dk/event/royal-danish-academy-graduate-exhib
+ ition-76702
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Royal Danish Academy Graduate Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:afgang-mfa-degree-show-2026-05-29@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260810
+SUMMARY:Afgang MFA Degree Show
+DESCRIPTION:Royal Danish Academy of Fine Arts\n\nCourses: MFA: painting\, 
+ sculpture\, photography\, video\, sound and performance\n\nOfficial page:
+  https://kunsthalcharlottenborg.dk/en/exhibitions/afgang-2026/\n\nCheck t
+ he official page before you travel. Listed on Posterday: https://posterda
+ y.com/
+LOCATION:Kunsthal Charlottenborg\, Nyhavn 2\, Copenhagen
+URL:https://kunsthalcharlottenborg.dk/en/exhibitions/afgang-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Afgang MFA Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

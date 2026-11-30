@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Builds the pages Google can find: one page per show, one per region and one per subject,
+// Builds the pages Google can find: one page per show, one per UK region, one per other country
+// and one per subject,
 // plus sitemap.xml. Everything is made from shows.js, so edit the shows there and run:
 //   node tools/build-pages.js
 // A GitHub Action runs this automatically whenever shows.js changes, and once a week.
@@ -13,7 +14,10 @@ const OG_IMAGE = SITE + "/img/og-image.png";
 
 global.window = {};
 require(path.join(ROOT, "shows.js"));
-const SHOWS = window.SHOWS, UPDATED = window.UPDATED;
+const SHOWS = window.SHOWS, UPDATED = window.UPDATED, COUNTRIES = window.COUNTRIES;
+const isUK = s => s.country === "GB";
+// Where a show is, for "Where" lines: its venue text, plus the country when it isn't in the UK.
+const whereText = s => s.city + (isUK(s) ? "" : ", " + COUNTRIES[s.country].name);
 
 const TYPES = {degree:"Degree show", project:"Project show", national:"National showcase", london:"London / LDF show"};
 const TYPE_COL = {degree:"var(--c1)", project:"var(--c3)", national:"var(--c2)", london:"var(--c4)"};
@@ -67,9 +71,14 @@ for (const s of SHOWS) {
   s.slug = slug;
   s.path = "/shows/" + slug + "/";
 }
-const regionPath = r => "/region/" + slugify(r) + "/";
+// UK regions live under /region/; countries outside the UK use their name as their region
+// and live under /country/.
+const COUNTRY_OF = Object.fromEntries(SHOWS.filter(s => !isUK(s)).map(s => [s.region, s.country]));
+const regionPath = r => (COUNTRY_OF[r] ? "/country/" : "/region/") + slugify(r) + "/";
 const subjectPath = k => "/subject/" + slugify(SUBJECTS[k]) + "/";
 const REGIONS = [...new Set(SHOWS.map(s => s.region))].sort();
+const UK_REGIONS = REGIONS.filter(r => !COUNTRY_OF[r]);
+const OTHER_COUNTRIES = REGIONS.filter(r => COUNTRY_OF[r]);
 const byDate = (a, b) => (a.start || "9999").localeCompare(b.start || "9999") || a.name.localeCompare(b.name);
 
 // ---------- Shared page shell ----------
@@ -91,7 +100,7 @@ function page({title, description, canonical, body, jsonld, ogType = "website", 
 <meta property="og:image" content="${OG_IMAGE}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Posterday: UK art and design degree shows">
+<meta property="og:image:alt" content="Posterday: art and design degree shows, UK and worldwide">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
@@ -100,8 +109,8 @@ function page({title, description, canonical, body, jsonld, ogType = "website", 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/site.css?v=5">
-<link rel="stylesheet" href="/pages.css?v=1">
+<link rel="stylesheet" href="/site.css?v=6">
+<link rel="stylesheet" href="/pages.css?v=2">
 ${ld}
 <!-- Private view analytics (GoatCounter). The dashboard is at https://posterday.goatcounter.com and needs a login. -->
 <script data-goatcounter="https://posterday.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -111,7 +120,7 @@ ${ld}
   <div class="wrap">
     <a class="brand" href="/"><img src="/img/logo.svg" alt="Posterday" width="138" height="40"></a>
     <span class="divider"></span>
-    <span class="tagline">UK art and design degree shows and project shows</span>
+    <span class="tagline">Art and design degree shows, UK and worldwide</span>
     <nav><a href="/#shows">All shows</a><a href="${scripts ? "#remind" : "/#remind"}">Get reminders</a><a href="/advertise.html">Advertise</a></nav>
   </div>
 </header>
@@ -135,9 +144,10 @@ ${scripts}
 
 function browseFooter() {
   return `<footer class="wrap browse">
-  <div><h3>Shows by region</h3><ul>${REGIONS.map(r => `<li><a href="${regionPath(r)}">${esc(r)}</a></li>`).join("")}</ul></div>
+  <div><h3>UK shows by region</h3><ul>${UK_REGIONS.map(r => `<li><a href="${regionPath(r)}">${esc(r)}</a></li>`).join("")}</ul></div>
+  <div><h3>Shows by country</h3><ul>${OTHER_COUNTRIES.map(r => `<li><a href="${regionPath(r)}">${esc(r)}</a></li>`).join("")}</ul></div>
   <div><h3>Shows by subject</h3><ul>${Object.keys(SUBJECTS).map(k => `<li><a href="${subjectPath(k)}">${esc(SUBJECTS[k])}</a></li>`).join("")}</ul></div>
-  <div><h3>Posterday</h3><ul><li><a href="/">All UK degree shows</a></li><li><a href="/advertise.html">Advertise your show</a></li></ul>
+  <div><h3>Posterday</h3><ul><li><a href="/">All degree shows</a></li><li><a href="/advertise.html">Advertise your show</a></li></ul>
   <p>Dates come from each university's or organiser's own pages. Always check the official link before you travel. Updated ${esc(UPDATED)}.</p></div>
 </footer>`;
 }
@@ -156,7 +166,7 @@ function miniCard(s) {
     <div class="head"><div><h4><a class="title" href="${s.path}">${esc(s.label)}</a></h4><div class="inst">${esc(s.inst)}</div></div>
       <span class="tag"><i style="background:${TYPE_COL[s.type]}"></i>${TYPES[s.type]}</span></div>
     <div class="dates">${esc(dateText(s))}</div>
-    <dl><dt>Where</dt><dd>${esc(s.city)}</dd></dl>
+    <dl><dt>Where</dt><dd>${esc(whereText(s))}</dd></dl>
     <a class="link" href="${s.path}">Dates, venue and courses →</a>
   </article>`;
 }
@@ -202,7 +212,7 @@ function eventJson(s) {
     "location": {
       "@type": "Place",
       "name": s.city.split(",")[0],
-      "address": {"@type": "PostalAddress", "streetAddress": s.city, "addressRegion": s.region, "addressCountry": "GB"}
+      "address": {"@type": "PostalAddress", "streetAddress": s.city, ...(isUK(s) ? {"addressRegion": s.region} : {}), "addressCountry": s.country}
     },
     "organizer": {"@type": "Organization", "name": s.inst.split(",").slice(-1)[0].trim() || s.inst, ...(s.url ? {"url": s.url} : {})},
     "image": [OG_IMAGE],
@@ -237,8 +247,8 @@ function showPage(s) {
     <div class="card">
       <div class="dates">${esc(dateText(s))}</div>
       <dl>
-        <dt>Where</dt><dd>${esc(s.city)}</dd>
-        <dt>Region</dt><dd><a href="${regionPath(s.region)}">${esc(s.region)}</a></dd>
+        <dt>Where</dt><dd>${esc(whereText(s))}</dd>
+        <dt>${isUK(s) ? "Region" : "Country"}</dt><dd><a href="${regionPath(s.region)}">${esc(s.region)}</a></dd>
         <dt>Type</dt><dd><span class="tag"><i style="background:${TYPE_COL[s.type]}"></i>${TYPES[s.type]}</span></dd>
         <dt>Courses</dt><dd>${esc(s.courses)}</dd>
       </dl>
@@ -261,10 +271,11 @@ function showPage(s) {
   <p class="more"><a href="${regionPath(s.region)}">All ${SHOWS.filter(o => o.region === s.region).length} shows in ${esc(s.region)} →</a></p>` : ""}
 </section>`;
   // "Add to calendar" and "Remind me" come from /remind.js, the same code the home page uses.
-  const data = {name: s.name, inst: s.inst, city: s.city, courses: s.courses, url: s.url, start: s.start, end: s.end};
+  const data = {name: s.name, inst: s.inst, city: s.city, courses: s.courses, url: s.url, start: s.start, end: s.end, country: s.country};
   const scripts = `<script>window.SHOWS = [${JSON.stringify(data).replace(/</g, "\\u003c")}];</script>
 <script src="/calendar.js"></script>
-<script src="/remind.js"></script>`;
+<script src="/remind.js"></script>
+<script>if (window.setCalendarCountry) window.setCalendarCountry(${JSON.stringify(s.country)});</script>`;
   return page({title, description, canonical: s.path, body, ogType: "article", jsonld: [eventJson(s), crumbLd].filter(Boolean), scripts});
 }
 
@@ -288,7 +299,7 @@ function listPage({h1, title, description, canonical, lede, shows, crumbName}) {
 
 function regionPage(r) {
   const shows = SHOWS.filter(s => s.region === r);
-  const where = r === "North" ? "the North of England" : r === "East" ? "the East of England" : r === "Midlands" ? "the Midlands" : /^South/.test(r) ? "the " + r : r;
+  const where = COUNTRY_OF[r] ? COUNTRIES[COUNTRY_OF[r]].where : r === "North" ? "the North of England" : r === "East" ? "the East of England" : r === "Midlands" ? "the Midlands" : /^South/.test(r) ? "the " + r : r;
   const cities = [...new Set(shows.map(s => s.city.split(",").slice(-1)[0].trim().replace(/\s+[A-Z]{1,2}\d.*$/, "")))].slice(0, 5);
   return listPage({
     h1: `Degree shows in ${where}`,
@@ -306,10 +317,10 @@ function subjectPage(k) {
   const cap = phrase.charAt(0).toUpperCase() + phrase.slice(1);
   return listPage({
     h1: `${cap} degree shows`,
-    title: `${cap} degree shows in the UK · Posterday`,
-    description: clip(`${shows.length} UK degree shows and graduate showcases with ${phrase}. Dates, venues and courses for each show, all in one place.`, 158),
+    title: `${cap} degree shows in the UK and worldwide · Posterday`,
+    description: clip(`${shows.length} degree shows and graduate showcases in the UK and worldwide with ${phrase}. Dates, venues and courses for each show, all in one place.`, 158),
     canonical: subjectPath(k),
-    lede: `UK degree shows, project shows and graduate showcases where you can see ${phrase}. Big multi-subject shows are included when they have ${phrase} on display.`,
+    lede: `Degree shows, project shows and graduate showcases in the UK and at major art and design schools worldwide where you can see ${phrase}. Big multi-subject shows are included when they have ${phrase} on display.`,
     shows, crumbName: SUBJECTS[k]
   });
 }
@@ -321,7 +332,7 @@ function write(rel, html) {
   fs.writeFileSync(file, html);
 }
 // Start clean so renamed or removed shows don't leave old pages behind.
-for (const dir of ["shows", "region", "subject"]) fs.rmSync(path.join(ROOT, dir), {recursive: true, force: true});
+for (const dir of ["shows", "region", "country", "subject"]) fs.rmSync(path.join(ROOT, dir), {recursive: true, force: true});
 
 const urls = [{loc: "/", priority: "1.0"}, {loc: "/advertise.html", priority: "0.3"}];
 for (const s of SHOWS) { write(s.path + "index.html", showPage(s)); urls.push({loc: s.path, priority: "0.8"}); }
@@ -340,4 +351,4 @@ ${urls.map(u => `  <url><loc>${SITE}${u.loc}</loc><priority>${u.priority}</prior
 // Lets the home page link each card to its show page.
 write("show-pages.js", "// Made by tools/build-pages.js from shows.js. Do not edit by hand.\nwindow.SHOW_PAGES = " + JSON.stringify(Object.fromEntries(SHOWS.map(s => [s.name, s.path])), null, 0).replace(/\",\"/g, "\",\n  \"") + ";\n");
 
-console.log(`Built ${SHOWS.length} show pages, ${REGIONS.length} region pages, subject pages and sitemap.xml (${urls.length} URLs).`);
+console.log(`Built ${SHOWS.length} show pages, ${UK_REGIONS.length} region pages, ${OTHER_COUNTRIES.length} country pages, subject pages and sitemap.xml (${urls.length} URLs).`);

@@ -1,4 +1,4 @@
-# Rebuilds the show, region and subject pages and sitemap.xml from shows.js,
+# Rebuilds the show, region, country and subject pages and sitemap.xml from shows.js,
 # so Google always sees up-to-date pages. Runs when shows.js changes, once a week
 # (so "2026" pages switch to "2027" wording as shows finish), or by hand from the Actions tab.
 name: Build show pages
@@ -29,7 +29,7 @@ jobs:
       - run: node tools/build-pages.js
       - name: Commit any changes
         run: |
-          git add -A shows region subject sitemap.xml show-pages.js
+          git add -A shows region country subject sitemap.xml show-pages.js
           if git diff --cached --quiet; then
             echo "Pages already up to date."
           else

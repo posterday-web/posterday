@@ -1,4 +1,5 @@
-# Keeps calendar.ics (the calendar people subscribe to) in step with shows.js.
+# Keeps the calendars people subscribe to (calendar.ics for the UK, calendar-xx.ics per country,
+# calendar-all.ics) in step with shows.js.
 # When shows.js changes on main, this rebuilds the calendar and commits it.
 name: Update calendar
 on:
@@ -20,13 +21,13 @@ jobs:
         with:
           node-version: 22
       - run: node tools/build-calendar.js
-      - name: Commit calendar.ics if it changed
+      - name: Commit the calendars if they changed
         run: |
-          if git diff --quiet -- calendar.ics; then echo "No change"; exit 0; fi
+          git add calendar*.ics
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add calendar.ics
-          git commit -m "Update calendar.ics from shows.js"
+          git commit -m "Update calendars from shows.js"
           # Other workflows (e.g. the show pages) may have pushed meanwhile.
           git pull --rebase
           git push

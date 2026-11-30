@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Australia
+X-WR-CALDESC:Art and design degree shows in Australia from https://posterd
+ ay.com/
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:vca-art-grad-show-2026-11-27@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261204
+SUMMARY:VCA Art Grad Show
+DESCRIPTION:Victorian College of the Arts\, University of Melbourne\n\nCou
+ rses: Painting\, Sculpture\, Photography\, Drawing and Printmaking\, Hono
+ urs\, Master of Contemporary Art\n\nOfficial page: https://events.humanit
+ ix.com/2026-vca-art-grad-show-opening\n\nCheck the official page before y
+ ou travel. Listed on Posterday: https://posterday.com/
+LOCATION:VCA Southbank campus\, Melbourne
+URL:https://events.humanitix.com/2026-vca-art-grad-show-opening
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VCA Art Grad Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mada-now-2026-11-19@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261204
+SUMMARY:MADA Now
+DESCRIPTION:Monash Art\, Design and Architecture\, Monash University\n\nCo
+ urses: 800+ graduates in design\, fine art and architecture\n\nOfficial p
+ age: https://www.monash.edu/about/events/mada-now-2026\n\nCheck the offic
+ ial page before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Caulfield campus\, Melbourne
+URL:https://www.monash.edu/about/events/mada-now-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MADA Now opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rmit-design-graduate-exhibitions-2026-11-12@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261120
+SUMMARY:RMIT Design Graduate Exhibitions
+DESCRIPTION:RMIT University School of Design\n\nCourses: Industrial Design
+ \, Graphic Design\, Communication Design\, Digital Design\, Animation\, G
+ ames\n\nOfficial page: https://www.rmit.edu.au/events/graduate-exhibition
+ s/design-exhibitions\n\nCheck the official page before you travel. Listed
+  on Posterday: https://posterday.com/
+LOCATION:RMIT City campus\, 124 La Trobe Street\, Melbourne
+URL:https://www.rmit.edu.au/events/graduate-exhibitions/design-exhibitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RMIT Design Graduate Exhibitions opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-annual-2026-12-07@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261214
+SUMMARY:The Annual
+DESCRIPTION:UNSW School of Art & Design\n\nCourses: 160 graduates: object 
+ and furniture design\, fashion\, textiles\, jewellery\, ceramics\, graphi
+ cs\, animation\, game art\, painting\, sculpture\, photography\n\nOfficia
+ l page: https://annual.artdesign.unsw.edu.au/\n\nCheck the official page 
+ before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:UNSW Paddington campus\, Sydney
+URL:https://annual.artdesign.unsw.edu.au/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Annual opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:national-art-school-grad-show-2026-12-04@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261214
+SUMMARY:National Art School Grad Show
+DESCRIPTION:National Art School\n\nCourses: BFA: ceramics\, drawing\, pain
+ ting\, photomedia\, printmaking and sculpture\n\nOfficial page: https://n
+ as.edu.au/current-and-forthcoming-program/\n\nCheck the official page bef
+ ore you travel. Listed on Posterday: https://posterday.com/
+LOCATION:NAS Gallery\, Forbes Street\, Darlinghurst\, Sydney
+URL:https://nas.edu.au/current-and-forthcoming-program/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:National Art School Grad Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

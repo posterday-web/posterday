@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Israel
+X-WR-CALDESC:Art and design degree shows in Israel from https://posterday.
+ com/
+X-WR-TIMEZONE:Asia/Jerusalem
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bezalel-graduate-exhibition-2026-07-24@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260807
+SUMMARY:Bezalel Graduate Exhibition
+DESCRIPTION:Bezalel Academy of Arts and Design\n\nCourses: 500+ graduates:
+  Industrial Design\, Jewellery and Fashion\, Visual Communication\, Ceram
+ ics and Glass\, Fine Arts\, Photography\, Animation\, Architecture\n\nOff
+ icial page: https://bezalel.ac.il/en/events/664929\n\nCheck the official 
+ page before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Mandel Campus\, 1 Zmora Street\, Jerusalem
+URL:https://bezalel.ac.il/en/events/664929
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bezalel Graduate Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

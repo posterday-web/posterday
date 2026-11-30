@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Germany
+X-WR-CALDESC:Art and design degree shows in Germany from https://posterday
+ .com/
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:udk-rundgang-2026-07-17@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260720
+SUMMARY:UdK Rundgang
+DESCRIPTION:Berlin University of the Arts (UdK)\n\nCourses: Product and Fa
+ shion Design\, Visual Communication\, Fine Art\, Architecture\, Media\, P
+ erforming Arts\n\nOfficial page: https://www.udk-berlin.de/en/rundgang/\n
+ \nCheck the official page before you travel. Listed on Posterday: https:/
+ /posterday.com/
+LOCATION:Hardenbergstraße 33\, Berlin
+URL:https://www.udk-berlin.de/en/rundgang/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UdK Rundgang opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wei-ensee-rundgang-2026-07-11@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260713
+SUMMARY:Weißensee Rundgang
+DESCRIPTION:weißensee kunsthochschule berlin\n\nCourses: Product Design\,
+  Fashion Design\, Textile and Material Design\, Visual Communication\, Pa
+ inting\, Sculpture\, Stage and Costume Design\n\nOfficial page: https://k
+ h-berlin.de/rundgang\n\nCheck the official page before you travel. Listed
+  on Posterday: https://posterday.com/
+LOCATION:Bühringstraße 20\, Berlin
+URL:https://kh-berlin.de/rundgang
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Weißensee Rundgang opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:burg-jahresausstellung-2026-07-18@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260720
+SUMMARY:Burg Jahresausstellung
+DESCRIPTION:Burg Giebichenstein University of Art and Design Halle\n\nCour
+ ses: Industrial Design\, Interior Architecture\, Communication Design\, F
+ ashion\, Textiles\, Ceramics and Glass\, Jewellery\, Painting\, Sculpture
+ \n\nOfficial page: https://www.burg-halle.de/en/university/hochschulkultu
+ r/annual-exhibition\n\nCheck the official page before you travel. Listed 
+ on Posterday: https://posterday.com/
+LOCATION:Campus Design\, Neuwerk 7\, Halle (Saale)
+URL:https://www.burg-halle.de/en/university/hochschulkultur/annual-exhibit
+ ion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Burg Jahresausstellung opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

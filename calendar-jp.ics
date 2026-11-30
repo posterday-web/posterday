@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Japan
+X-WR-CALDESC:Art and design degree shows in Japan from https://posterday.c
+ om/
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:geidai-graduation-works-exhibition-2026-01-28@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260128
+DTEND;VALUE=DATE:20260202
+SUMMARY:Geidai Graduation Works Exhibition
+DESCRIPTION:Tokyo University of the Arts\n\nCourses: Every fine arts depar
+ tment: Design\, Crafts\, Painting\, Nihonga\, Sculpture\, Architecture\, 
+ Intermedia Art\n\nOfficial page: https://museum.geidai.ac.jp/en/exhibit/2
+ 026/01/sotsuten25.html\n\nCheck the official page before you travel. List
+ ed on Posterday: https://posterday.com/
+LOCATION:University Art Museum\, 12-8 Ueno Park\, Tokyo
+URL:https://museum.geidai.ac.jp/en/exhibit/2026/01/sotsuten25.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Geidai Graduation Works Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:musabi-degree-show-2026-01-15@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260119
+SUMMARY:Musabi Degree Show
+DESCRIPTION:Musashino Art University\n\nCourses: Industrial\, Interior and
+  Craft Design\, Visual Communication\, Textiles\, Painting\, Sculpture\, 
+ Imaging Arts\n\nOfficial page: https://www.tokyoartbeat.com/en/events/-/M
+ usashino-Art-University-Degree-Show-2025/B043-D6-F7/2026-01-15\n\nCheck t
+ he official page before you travel. Listed on Posterday: https://posterda
+ y.com/
+LOCATION:Musashino Art University\, 1-736 Ogawacho\, Kodaira\, Tokyo
+URL:https://www.tokyoartbeat.com/en/events/-/Musashino-Art-University-Degr
+ ee-Show-2025/B043-D6-F7/2026-01-15
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Musabi Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:joint-graduation-exhibition-of-5-art-universities-2026-02-20@posterday
+ .com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260302
+SUMMARY:Joint Graduation Exhibition of 5 Art Universities
+DESCRIPTION:Five Tokyo art universities\n\nCourses: Painting\, sculpture\,
+  Nihonga\, prints\, craft\, photography and video\n\nOfficial page: https
+ ://www.tokyoartbeat.com/en/events/-/2025-49th-Joint-Graduation-Exhibition
+ -of-5-Art-Universities-in-Tokyo/62826-D7-D/2026-02-20\n\nCheck the offici
+ al page before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:The National Art Center\, 7-22-2 Roppongi\, Tokyo
+URL:https://www.tokyoartbeat.com/en/events/-/2025-49th-Joint-Graduation-Ex
+ hibition-of-5-Art-Universities-in-Tokyo/62826-D7-D/2026-02-20
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Joint Graduation Exhibition of 5 Art Universities opens tomorr
+ ow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

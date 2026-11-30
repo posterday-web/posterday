@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Switzerland
+X-WR-CALDESC:Art and design degree shows in Switzerland from https://poste
+ rday.com/
+X-WR-TIMEZONE:Europe/Zurich
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ecal-diplomas-2026-10-30@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261205
+SUMMARY:ECAL Diplomas
+DESCRIPTION:ECAL / École cantonale d'art de Lausanne\n\nCourses: Industri
+ al Design\, Graphic Design\, Media & Interaction Design\, Photography\, F
+ ine Arts\, Type Design\, Cinema\n\nOfficial page: https://ecal.ch/en/feed
+ /events/1915/exhibition-ecal-diplomas-2026/\n\nCheck the official page be
+ fore you travel. Listed on Posterday: https://posterday.com/
+LOCATION:ECAL\, Avenue du Temple 5\, Renens
+URL:https://ecal.ch/en/feed/events/1915/exhibition-ecal-diplomas-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ECAL Diplomas opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zhdk-diplomas-2026-06-12@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260627
+SUMMARY:ZHdK Diplomas
+DESCRIPTION:Zurich University of the Arts (ZHdK)\n\nCourses: Industrial De
+ sign\, Interaction Design\, Visual Communication\, Game Design\, Cast/Aud
+ iovisual Media\, BA and MA Fine Arts\n\nOfficial page: https://design.zhd
+ k.ch/en/diploma-2026/\n\nCheck the official page before you travel. Liste
+ d on Posterday: https://posterday.com/
+LOCATION:Toni-Areal\, Pfingstweidstrasse 96\, Zürich
+URL:https://design.zhdk.ch/en/diploma-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ZHdK Diplomas opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

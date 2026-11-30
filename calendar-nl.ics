@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in the Netherlands
+X-WR-CALDESC:Art and design degree shows in the Netherlands from https://p
+ osterday.com/
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:dae-graduation-show-2026-10-17@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261026
+SUMMARY:DAE Graduation Show
+DESCRIPTION:Design Academy Eindhoven\n\nCourses: 200+ BA and MA design gra
+ duation projects\n\nOfficial page: https://ddw.nl/en/programme/design-aca
+ demy-eindhoven-graduation-show-2026\n\nCheck the official page before you
+  travel. Listed on Posterday: https://posterday.com/
+LOCATION:Professor Doctor Dorgelolaan 2\, Eindhoven
+URL:https://ddw.nl/en/programme/design-academy-eindhoven-graduation-show-2
+ 026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DAE Graduation Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rietveld-graduation-show-2026-07-01@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260706
+SUMMARY:Rietveld Graduation Show
+DESCRIPTION:Gerrit Rietveld Academie\n\nCourses: Graphic Design\, Fashion\
+ , Jewellery\, Ceramics\, Textile\, Designlab\, Fine Arts\, Photography\, 
+ Film\n\nOfficial page: https://rietveldacademie.nl/en/page/36988/graduati
+ on-show-2026\n\nCheck the official page before you travel. Listed on Post
+ erday: https://posterday.com/
+LOCATION:Fred. Roeskestraat 96\, Amsterdam
+URL:https://rietveldacademie.nl/en/page/36988/graduation-show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rietveld Graduation Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sandberg-instituut-graduation-2026-06-10@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260615
+SUMMARY:Sandberg Instituut Graduation
+DESCRIPTION:Sandberg Instituut (Rietveld masters)\n\nCourses: MA Design\, 
+ Fine Arts\, Studio for Immediate Spaces\, Dirty Art Department\n\nOfficia
+ l page: https://dutchdesigndaily.com/stories/sandberg-instituut-graduatio
+ n-show-2026/\n\nCheck the official page before you travel. Listed on Post
+ erday: https://posterday.com/
+LOCATION:Venues across Amsterdam
+URL:https://dutchdesigndaily.com/stories/sandberg-instituut-graduation-sho
+ w-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sandberg Instituut Graduation opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kabk-graduation-show-2026-07-02@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260708
+SUMMARY:KABK Graduation Show
+DESCRIPTION:Royal Academy of Art\, The Hague\n\nCourses: Graphic Design\, 
+ Interior Architecture & Furniture\, Textile & Fashion\, Photography\, Fin
+ e Arts\, ArtScience\, MA Industrial Design\, MA Type and Media\n\nOfficia
+ l page: https://www.kabk.nl/en/events/graduation-show-2026\n\nCheck the o
+ fficial page before you travel. Listed on Posterday: https://posterday.co
+ m/
+LOCATION:Prinsessegracht 4\, The Hague
+URL:https://www.kabk.nl/en/events/graduation-show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KABK Graduation Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wdka-graduation-show-2026-06-19@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260713
+SUMMARY:WdKA Graduation Show
+DESCRIPTION:Willem de Kooning Academy and Piet Zwart Institute\n\nCourses:
+  Product\, Spatial\, Graphic and Fashion Design\, Illustration\, Animatio
+ n\, Fine Art & Photography\, and Piet Zwart masters\n\nOfficial page: htt
+ ps://www.wdka.nl/news-events/graduation-show-2026\n\nCheck the official p
+ age before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Venues across Rotterdam
+URL:https://www.wdka.nl/news-events/graduation-show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WdKA Graduation Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

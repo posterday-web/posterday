@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Sweden
+X-WR-CALDESC:Art and design degree shows in Sweden from https://posterday.
+ com/
+X-WR-TIMEZONE:Europe/Stockholm
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:konstfack-degree-exhibition-2026-05-13@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260525
+SUMMARY:Konstfack Degree Exhibition
+DESCRIPTION:Konstfack University of Arts\, Crafts and Design\n\nCourses: I
+ ndustrial Design\, Interior Architecture and Furniture\, Graphic Design a
+ nd Illustration\, Textiles\, Ceramics and Glass\, Jewellery\, Fine Art\n\
+ nOfficial page: https://konstfack2026.se/en/\n\nCheck the official page b
+ efore you travel. Listed on Posterday: https://posterday.com/
+LOCATION:LM Ericssons väg 14\, Stockholm
+URL:https://konstfack2026.se/en/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Konstfack Degree Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdk-valand-graduation-2026-05-16@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260601
+SUMMARY:HDK-Valand Graduation
+DESCRIPTION:HDK-Valand\, University of Gothenburg\n\nCourses: MFA Fine Art
+ \n\nOfficial page: https://www.gu.se/en/event/graduation-2026-a-temporary
+ -constellation\n\nCheck the official page before you travel. Listed on Po
+ sterday: https://posterday.com/
+LOCATION:Göteborgs konsthall\, Vasagatan 50\, Gothenburg
+URL:https://www.gu.se/en/event/graduation-2026-a-temporary-constellation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HDK-Valand Graduation opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

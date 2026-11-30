@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UK art and design degree shows 2027 · Posterday</title>
-<meta name="description" content="Every UK art and design degree show and graduate showcase in one place: dates, venues and courses for product, interiors, graphics, fashion, fine art, film, craft and more.">
+<title>Art and design degree shows 2027: UK and worldwide · Posterday</title>
+<meta name="description" content="Every UK art and design degree show, plus the big art and design school shows worldwide, in one place: dates, venues and courses for product, interiors, graphics, fashion, fine art, film, craft and more.">
 <link rel="canonical" href="https://posterday.com/">
 <meta property="og:site_name" content="Posterday">
 <meta property="og:type" content="website">
 <meta property="og:title" content="UK art and design degree shows · Posterday">
-<meta property="og:description" content="Every UK art and design degree show and graduate showcase in one place: dates, venues and courses for product, interiors, graphics, fashion, fine art, film, craft and more.">
+<meta property="og:description" content="Every UK art and design degree show, plus the big art and design school shows worldwide, in one place: dates, venues and courses for product, interiors, graphics, fashion, fine art, film, craft and more.">
 <meta property="og:url" content="https://posterday.com/">
 <meta property="og:image" content="https://posterday.com/img/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -21,13 +21,13 @@
 <link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[
-{"@type":"WebSite","@id":"https://posterday.com/#website","name":"Posterday","url":"https://posterday.com/","description":"UK art and design degree shows, all in one place","inLanguage":"en-GB","publisher":{"@id":"https://posterday.com/#org"}},
+{"@type":"WebSite","@id":"https://posterday.com/#website","name":"Posterday","url":"https://posterday.com/","description":"Art and design degree shows in the UK and worldwide, all in one place","inLanguage":"en-GB","publisher":{"@id":"https://posterday.com/#org"}},
 {"@type":"Organization","@id":"https://posterday.com/#org","name":"Posterday","url":"https://posterday.com/","logo":{"@type":"ImageObject","url":"https://posterday.com/img/logo.png","width":512,"height":512}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=5">
-<link rel="stylesheet" href="pages.css?v=1">
+<link rel="stylesheet" href="site.css?v=6">
+<link rel="stylesheet" href="pages.css?v=2">
 <!-- Private view analytics (GoatCounter). The dashboard is at https://posterday.goatcounter.com and needs a login. -->
 <script data-goatcounter="https://posterday.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -36,7 +36,7 @@
   <div class="wrap">
     <a class="brand" href="#top"><img src="/img/logo.svg" alt="Posterday" width="138" height="40"></a>
     <span class="divider"></span>
-    <span class="tagline">UK art and design degree shows and project shows</span>
+    <span class="tagline">Art and design degree shows, UK and worldwide</span>
     <nav><a href="#shows">All shows</a><a href="#remind">Get reminders</a><a href="advertise.html">Advertise</a></nav>
   </div>
 </header>
@@ -45,7 +45,7 @@
   <section class="wrap intro">
     <p class="meta" id="meta"></p>
     <h1>Find Poster days and creative degree shows</h1>
-    <p class="lede">When and where the UK's art and design students show their final-year work, from product and furniture to graphics, fashion, fine art, film and craft. Use it to plan graduate scouting, find new talent or catch the best student work of the year.</p>
+    <p class="lede">When and where art and design students show their final-year work, in the UK and at major art and design schools around the world, from product and furniture to graphics, fashion, fine art, film and craft. Use it to plan graduate scouting, find new talent or catch the best student work of the year.</p>
     <nav class="jump" id="jump"></nav>
     <div class="tiles" id="tiles"></div>
 
@@ -79,6 +79,7 @@
 
   <div class="controls" id="shows">
     <div class="wrap">
+      <select id="country" aria-label="Country"></select>
       <input type="search" id="q" placeholder="Search university, city, course…" aria-label="Search">
       <button class="onnow" id="onNow" type="button" aria-pressed="false"></button>
       <select id="subject" aria-label="Subject"></select>
@@ -132,10 +133,11 @@
   </section>
 
   <footer class="wrap">
-    <p>Dates come from each university's or organiser's own pages and from event listings published in 2026. Most 2027 dates are announced in spring, so each show carries a 2027 guide based on when it usually runs. Always check the official link before you travel.</p>
+    <p>Shows outside the UK are the major art and design schools in each country, not every course. Dates come from each university's or organiser's own pages and from event listings published in 2026. Most 2027 dates are announced in spring, so each show carries a 2027 guide based on when it usually runs. Always check the official link before you travel.</p>
     <p>Want more visitors at your show? <a href="advertise.html">Advertise with Posterday</a>.</p>
     <p>"Project show" means a final-year design or engineering project exhibition, usually with an industry night. Big multi-subject shows are tagged with every subject they include, so a filter shows any show where that subject is on display.</p>
     <p class="browse-links"><b>Browse by region:</b> <a href="/region/london/">London</a> · <a href="/region/south-east/">South East</a> · <a href="/region/south-west/">South West</a> · <a href="/region/east/">East</a> · <a href="/region/midlands/">Midlands</a> · <a href="/region/north/">North</a> · <a href="/region/scotland/">Scotland</a> · <a href="/region/wales/">Wales</a> · <a href="/region/northern-ireland/">Northern Ireland</a></p>
+    <p class="browse-links"><b>Browse by country:</b> <a href="/country/united-states/">United States</a> · <a href="/country/canada/">Canada</a> · <a href="/country/ireland/">Ireland</a> · <a href="/country/netherlands/">Netherlands</a> · <a href="/country/belgium/">Belgium</a> · <a href="/country/germany/">Germany</a> · <a href="/country/switzerland/">Switzerland</a> · <a href="/country/france/">France</a> · <a href="/country/denmark/">Denmark</a> · <a href="/country/sweden/">Sweden</a> · <a href="/country/finland/">Finland</a> · <a href="/country/australia/">Australia</a> · <a href="/country/new-zealand/">New Zealand</a> · <a href="/country/japan/">Japan</a> · <a href="/country/israel/">Israel</a></p>
     <p class="browse-links"><b>Browse by subject:</b> <a href="/subject/product-and-furniture/">Product &amp; Furniture</a> · <a href="/subject/interiors-and-architecture/">Interiors &amp; Architecture</a> · <a href="/subject/graphics-and-illustration/">Graphics &amp; Illustration</a> · <a href="/subject/fashion-and-textiles/">Fashion &amp; Textiles</a> · <a href="/subject/fine-art/">Fine Art</a> · <a href="/subject/photography-film-and-animation/">Photography, Film &amp; Animation</a> · <a href="/subject/jewellery-ceramics-and-craft/">Jewellery, Ceramics &amp; Craft</a> · <a href="/subject/theatre-and-performance-design/">Theatre &amp; Performance Design</a></p>
   </footer>
 </main>
@@ -165,7 +167,37 @@ const isUpcoming = s => s.start && (s.end||s.start) >= TODAY;
 const isOn = s => s.start && s.start <= TODAY && (s.end||s.start) >= TODAY;
 SHOWS.forEach(s=>{ s.pos = window.placeShow(s); });
 
-const FRESH = () => ({q:"", type:"all", region:"all", month:"all", subject:"all", onNow:false, radius:"all"});
+// ---------- Country ----------
+// The list opens on the visitor's own country, worked out on their device with no prompt:
+// ?country=xx in the link, else the country they picked last time, else their time zone,
+// else their language setting. Anyone in a country with no shows listed sees the UK.
+const COUNTRIES = window.COUNTRIES || {GB:{name:"United Kingdom", where:"the UK"}};
+const HAS = new Set(SHOWS.map(s=>s.country));
+const cName = c => c==="all" ? "all countries" : (COUNTRIES[c]||{}).name || c;
+const cWhere = c => c==="all" ? "the UK and worldwide" : (COUNTRIES[c]||{}).where || cName(c);
+const whereText = s => esc(s.city) + (s.country!=="GB" ? ", "+esc(cName(s.country)) : "");
+function homeCountry(){
+  const ok = c => c==="all" || HAS.has(c) ? c : null;
+  const norm = c => !c ? null : c.toLowerCase()==="all" ? "all" : c.toUpperCase().replace(/^UK$/,"GB");
+  const fromLink = ok(norm(new URLSearchParams(location.search).get("country")));
+  if(fromLink) return fromLink;
+  try{ const saved = ok(norm(localStorage.getItem("posterday-country"))); if(saved) return saved; }catch(e){}
+  try{
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+    for(const [c, d] of Object.entries(COUNTRIES)){
+      if(HAS.has(c) && (d.tz||"").split(" ").some(z => z && (z.endsWith("/") ? tz.startsWith(z) : tz===z || tz.startsWith(z+"/")))) return c;
+    }
+  }catch(e){}
+  for(const l of (navigator.languages || [navigator.language || ""])){
+    const m = /-([a-z]{2})$/i.exec(l||""); const c = m && ok(norm(m[1]));
+    if(c) return c;
+  }
+  return "GB";
+}
+const HOME = homeCountry();
+const inCountry = (c = state.country) => c==="all" ? SHOWS : SHOWS.filter(s=>s.country===c);
+
+const FRESH = (country = HOME) => ({country, q:"", type:"all", region:"all", month:"all", subject:"all", onNow:false, radius:"all"});
 let state = FRESH();
 let view = location.hash==="#map" ? "map" : "list";
 let near = null; // {lat, lng, label} once the visitor shares a location or types a postcode/town
@@ -198,21 +230,24 @@ function featured(){
     <a class="cta" href="${s.url}" target="_blank" rel="noopener" data-show="${esc(s.name)}" data-where="featured">${esc(s.cta||"Find out more")} →</a></div></article>`).join("") + (f.length===0 ? promo.replace('fcard promo','fcard promo wide') : f.length<3 ? promo : "");
 }
 function intro(){
-  document.getElementById("meta").textContent = `${SHOWS.length} shows, updated ${UPDATED}`;
-  document.getElementById("jump").innerHTML = MONTHS.map(m=>`<a href="#m-${m}">${MONTH_NAMES[m]}</a>`).join("") + `<a href="#shows">All shows</a><a href="#map">Map of shows</a>`;
-  const june = SHOWS.filter(s=>monthKey(s)==="Jun").length;
-  const insts = new Set(SHOWS.map(s=>s.inst.split(",")[0].replace(/ ×.*$/,""))).size;
-  const up = SHOWS.filter(isUpcoming).length;
-  const nOn = SHOWS.filter(isOn).length;
+  const base = inCountry();
+  document.getElementById("meta").textContent = state.country==="all"
+    ? `${SHOWS.length} shows in ${HAS.size} countries, updated ${UPDATED}`
+    : `${base.length} shows in ${cWhere(state.country)} · ${SHOWS.length} in ${HAS.size} countries, updated ${UPDATED}`;
+  document.getElementById("jump").innerHTML = MONTHS.filter(m=>base.some(s=>monthKey(s)===m)).map(m=>`<a href="#m-${m}">${MONTH_NAMES[m]}</a>`).join("") + `<a href="#shows">All shows</a><a href="#map">Map of shows</a>`;
+  const busiest = MONTHS.map(m=>[m, base.filter(s=>monthKey(s)===m).length]).sort((a,b)=>b[1]-a[1])[0] || ["Jun",0];
+  const insts = new Set(base.map(s=>s.inst.split(",")[0].replace(/ ×.*$/,""))).size;
+  const up = base.filter(isUpcoming).length;
+  const nOn = base.filter(isOn).length;
   const onTile = nOn
     ? `<a class="tile tile-link" href="#shows" id="onTile"><div class="n"><span class="live"></span>${nOn}</div><div class="l">on now · see what's on →</div></a>`
     : `<div class="tile"><div class="n">0</div><div class="l">on now</div></div>`;
   document.getElementById("tiles").innerHTML = onTile + [
-    [insts,"universities, schools and showcases"],[june,"open in June, the busiest month"],[up,"still to come this season"]
+    [insts,"universities, schools and showcases"],[busiest[1],`open in ${MONTH_NAMES[busiest[0]]}, the busiest month`],[up,"still to come this season"]
   ].map(([n,l])=>`<div class="tile"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("");
   const ot = document.getElementById("onTile");
   if(ot) ot.onclick = (e)=>{ e.preventDefault(); state.onNow = true; syncControls(); render(); document.getElementById("shows").scrollIntoView({behavior:"smooth"}); };
-  const upcoming = SHOWS.filter(isUpcoming).sort((a,b)=>a.start.localeCompare(b.start));
+  const upcoming = base.filter(isUpcoming).sort((a,b)=>a.start.localeCompare(b.start));
   const upText = upcoming.length
     ? `<b>${upcoming.some(isOn)?"On now and coming up":"Coming up"}:</b> ${upcoming.slice(0,3).map(s=>`${esc(s.name)} (${esc(dateText(s))})`).join("; ")}.`
     : `<b>The 2026 season is over.</b> 2027 shows start in late spring.`;
@@ -236,27 +271,49 @@ function build(){
   const seg = document.getElementById("typeSeg");
   seg.innerHTML = [["all","All"],...Object.entries(TYPES)].map(([k,v])=>`<button data-k="${k}" aria-pressed="${k==="all"}">${v}</button>`).join("");
   seg.querySelectorAll("button").forEach(b=>b.onclick=()=>{state.type=b.dataset.k; syncControls(); render();});
-  const rs = document.getElementById("region");
-  const regions = [...new Set(SHOWS.map(s=>s.region))].sort();
-  rs.innerHTML = `<option value="all">All regions</option>`+regions.map(r=>`<option value="${r}">${r}</option>`).join("");
-  rs.onchange = e=>{state.region=e.target.value; render();};
+  const cs = document.getElementById("country");
+  const counts = {}; SHOWS.forEach(s=>{counts[s.country]=(counts[s.country]||0)+1;});
+  const order = Object.keys(COUNTRIES).filter(c=>HAS.has(c)).sort((a,b)=>a==="GB"?-1:b==="GB"?1:cName(a).localeCompare(cName(b)));
+  cs.innerHTML = `<option value="all">All countries (${SHOWS.length})</option>`+order.map(c=>`<option value="${c}">${esc(cName(c))} (${counts[c]})</option>`).join("");
+  cs.onchange = e=>setCountry(e.target.value);
+  document.getElementById("region").onchange = e=>{state.region=e.target.value; render();};
   const ss = document.getElementById("subject");
   ss.innerHTML = `<option value="all">All subjects</option>`+Object.entries(SUBJECTS).map(([k,v])=>`<option value="${k}">${v}</option>`).join("");
   ss.onchange = e=>{state.subject=e.target.value; render();};
   document.getElementById("q").oninput = e=>{state.q=e.target.value.toLowerCase(); render();};
-  document.getElementById("clear").onclick = ()=>{state=FRESH(); document.getElementById("q").value=""; syncControls(); render();};
+  document.getElementById("clear").onclick = ()=>{state=FRESH(state.country); document.getElementById("q").value=""; syncControls(); render();};
   document.querySelectorAll("#viewSeg button").forEach(b=>b.onclick=()=>setView(b.dataset.v));
   buildNear();
   document.getElementById("subjectBars").classList.add("cols");
-  const on = document.getElementById("onNow"), nOn = SHOWS.filter(isOn).length;
-  on.innerHTML = `<i></i>On now <span>${nOn}</span>`;
-  if(!nOn){ on.disabled = true; on.title = "Nothing is on right now"; }
-  on.onclick = ()=>{state.onNow=!state.onNow; syncControls(); render();};
+  document.getElementById("onNow").onclick = ()=>{state.onNow=!state.onNow; syncControls(); render();};
+}
+
+// Switching country keeps the other filters, remembers the choice for next time and counts it.
+function setCountry(c){
+  if(c===state.country) return;
+  state.country = c; state.region = "all"; state.month = "all";
+  try{ localStorage.setItem("posterday-country", c); }catch(e){}
+  track("country/"+c, "Country: "+cName(c));
+  if(window.setCalendarCountry) window.setCalendarCountry(c);
+  intro(); syncControls(); render();
 }
 
 function syncControls(){
-  document.querySelectorAll("#typeSeg button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.k===state.type));
-  document.getElementById("region").value = state.region;
+  // Only offer show types this country has (London / LDF shows are UK only, for example).
+  const types = new Set(inCountry().map(s=>s.type));
+  if(state.type!=="all" && !types.has(state.type)) state.type = "all";
+  document.querySelectorAll("#typeSeg button").forEach(b=>{ b.hidden = b.dataset.k!=="all" && !types.has(b.dataset.k); b.setAttribute("aria-pressed", b.dataset.k===state.type); });
+  document.getElementById("country").value = state.country;
+  // Regions only mean something inside one country, and only the UK has them.
+  const rs = document.getElementById("region");
+  const regions = state.country==="all" ? [] : [...new Set(inCountry().map(s=>s.region))].sort();
+  rs.hidden = regions.length < 2;
+  rs.innerHTML = `<option value="all">All regions</option>`+regions.map(r=>`<option value="${esc(r)}">${esc(r)}</option>`).join("");
+  if(!regions.includes(state.region)) state.region = "all";
+  rs.value = state.region;
+  const on = document.getElementById("onNow"), nOn = inCountry().filter(isOn).length;
+  on.innerHTML = `<i></i>On now <span>${nOn}</span>`;
+  on.disabled = !nOn && !state.onNow; on.title = nOn ? "" : "Nothing is on right now";
   document.getElementById("subject").value = state.subject;
   document.getElementById("onNow").setAttribute("aria-pressed", state.onNow);
   document.getElementById("radius").value = state.radius;
@@ -343,7 +400,7 @@ function popup(group){
     <b>${showTitle(s)}${isOn(s)?'<span class="now">On now</span>':""}</b>
     <div class="inst">${esc(s.inst)}</div>
     <div class="pdate">${esc(s.start||s.dates ? dateText(s) : "Dates TBC")}</div>
-    <div class="pwhere">${esc(s.city)}${near && s.pos ? " · "+distText(dist(s)) : ""}</div>
+    <div class="pwhere">${whereText(s)}${near && s.pos ? " · "+distText(dist(s)) : ""}</div>
     ${PAGES[s.name]?`<a href="${PAGES[s.name]}">Dates, venue and courses →</a>`:s.url?`<a href="${s.url}" target="_blank" rel="noopener" data-show="${esc(s.name)}" data-where="map">Official page →</a>`:""}
   </div>`).join("")}</div>`;
 }
@@ -393,13 +450,14 @@ async function renderMap(items){
 
 function filtered(){
   return SHOWS.filter(s=>{
+    if(state.country!=="all" && s.country!==state.country) return false;
     if(state.type!=="all" && s.type!==state.type) return false;
     if(state.region!=="all" && s.region!==state.region) return false;
     if(state.subject!=="all" && !s.subjects.includes(state.subject)) return false;
     if(state.onNow && !isOn(s)) return false;
     if(state.month!=="all" && monthKey(s)!==state.month) return false;
     if(near && state.radius!=="all"){ const d = dist(s); if(d===null || d > +state.radius) return false; }
-    if(state.q){ const hay=(s.name+" "+s.inst+" "+s.city+" "+s.courses+" "+s.region+" "+s.subjects.map(k=>SUBJECTS[k]).join(" ")).toLowerCase(); if(!hay.includes(state.q)) return false; }
+    if(state.q){ const hay=(s.name+" "+s.inst+" "+s.city+" "+s.courses+" "+s.region+" "+cName(s.country)+" "+s.subjects.map(k=>SUBJECTS[k]).join(" ")).toLowerCase(); if(!hay.includes(state.q)) return false; }
     return true;
   });
 }
@@ -410,7 +468,7 @@ function card(s){
     <div class="head"><div><h4>${showTitle(s)}${isOn(s)?'<span class="now">On now</span>':""}</h4><div class="inst">${esc(s.inst)}</div></div>
       <span class="tag"><i style="background:${TYPE_COL[s.type]}"></i>${TYPES[s.type]}</span></div>
     <div class="dates">${esc(dateText(s))}</div>
-    <dl><dt>Where</dt><dd>${esc(s.city)}${whereExtra(s)}</dd><dt>Courses</dt><dd>${esc(s.courses)}</dd></dl>
+    <dl><dt>Where</dt><dd>${whereText(s)}${whereExtra(s)}</dd><dt>Courses</dt><dd>${esc(s.courses)}</dd></dl>
     <div class="subj">${s.subjects.map(k=>`<span class="${state.subject===k?"on":""}">${SUBJECTS[k]}</span>`).join("")}</div>
     <div class="next"><b>${isUpcoming(s)?"Usually":"2027 guide"}:</b> ${esc(s.next)}</div>
     <div class="actions">${s.url?`<a class="link" href="${s.url}" target="_blank" rel="noopener" data-show="${esc(s.name)}" data-where="list">Official page →</a>`:`<span class="none">Search "Free Range Truman Brewery" for this year's line-up</span>`}
@@ -427,7 +485,7 @@ function enhCard(s){
       <span class="tag"><i style="background:${TYPE_COL[s.type]}"></i>${TYPES[s.type]}</span></div>
     <div class="dates">${esc(dateText(s))}</div>
     <div class="blurb">${esc(s.blurb)}</div>
-    <dl><dt>Where</dt><dd>${esc(s.city)}${whereExtra(s)}</dd><dt>Courses</dt><dd>${esc(s.courses)}</dd></dl>
+    <dl><dt>Where</dt><dd>${whereText(s)}${whereExtra(s)}</dd><dt>Courses</dt><dd>${esc(s.courses)}</dd></dl>
     <div class="subj">${s.subjects.map(k=>`<span class="${state.subject===k?"on":""}">${SUBJECTS[k]}</span>`).join("")}</div>
     <div class="actions"><a class="link" href="${s.url}" target="_blank" rel="noopener" data-show="${esc(s.name)}" data-where="list">Official page →</a>
     ${remindBits(s, isUpcoming(s))}</div></div>
@@ -435,7 +493,7 @@ function enhCard(s){
 }
 const rank = s => s.tier==="featured"?0:s.tier==="enhanced"?1:2;
 function render(){
-  const base = SHOWS;
+  const base = inCountry();
   bars(document.getElementById("subjectBars"), Object.entries(SUBJECTS).map(([k,v])=>[k,base.filter(s=>s.subjects.includes(k)).length,v]).sort((a,b)=>b[1]-a[1]), "subject");
   bars(document.getElementById("monthBars"), MONTHS.map(m=>[m,base.filter(s=>monthKey(s)===m).length,MONTH_NAMES[m]]), "month");
   const regions=[...new Set(base.map(s=>s.region))].map(r=>[r,base.filter(s=>s.region===r).length,r]).sort((a,b)=>b[1]-a[1]);
@@ -446,11 +504,15 @@ function render(){
   const items = filtered().sort((a,b)=> mi(a)-mi(b) || (near ? dd(a)-dd(b) : 0) || rank(a)-rank(b) || (a.start||"9999").localeCompare(b.start||"9999"));
   const active = state.q||state.type!=="all"||state.region!=="all"||state.month!=="all"||state.subject!=="all"||state.onNow||state.radius!=="all";
   document.getElementById("clear").hidden = !active;
-  document.getElementById("count").textContent = `${items.length} of ${SHOWS.length} shows`;
+  document.getElementById("count").textContent = `${items.length} of ${base.length} shows`;
   const list = document.getElementById("list"), mv = document.getElementById("mapView");
   list.hidden = view==="map"; mv.hidden = view!=="map";
   if(view==="map"){ renderMap(items); return; }
-  if(!items.length){ list.innerHTML = `<div class="empty">No shows match. Try clearing a filter.</div>`; return; }
+  if(!items.length){
+    list.innerHTML = `<div class="empty">No shows match in ${esc(cWhere(state.country))}. Try clearing a filter${state.country!=="all"?` or <button type="button" class="linkish" id="tryAll">look in all countries</button>`:""}.</div>`;
+    const ta = document.getElementById("tryAll"); if(ta) ta.onclick = ()=>setCountry("all");
+    return;
+  }
   const groups = {};
   items.forEach(s=>{(groups[monthKey(s)] ||= []).push(s);});
   list.innerHTML = [...MONTHS,"TBC"].filter(m=>groups[m]).map(m=>
@@ -459,6 +521,7 @@ function render(){
 }
 
 intro(); featured(); build(); syncControls(); render();
+if(window.setCalendarCountry) window.setCalendarCountry(state.country);
 
 // "#map" links (for example from the month list at the top) open the map view.
 window.addEventListener("hashchange", () => {

@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in the United States
+X-WR-CALDESC:Art and design degree shows in the United States from https:/
+ /posterday.com/
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:risd-grad-show-2026-05-21@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260531
+SUMMARY:RISD Grad Show
+DESCRIPTION:Rhode Island School of Design\n\nCourses: All 19 graduate prog
+ rammes: Industrial Design\, Furniture\, Interior Architecture\, Graphic D
+ esign\, Illustration\, Painting\, Photography\, Sculpture\, Ceramics\, Gl
+ ass\, Jewelry + Metalsmithing\, Textiles\, Architecture\n\nOfficial page:
+  https://www.risd.edu/news/for-press/press-releases/risd-grad-show-2026-o
+ pen-rhode-island-convention-center-may-21\n\nCheck the official page befo
+ re you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Rhode Island Convention Center\, Halls C & D\, Providence\, RI
+URL:https://www.risd.edu/news/for-press/press-releases/risd-grad-show-2026
+ -open-rhode-island-convention-center-may-21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RISD Grad Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pratt-shows-2026-02-16@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260519
+SUMMARY:Pratt Shows
+DESCRIPTION:Pratt Institute\n\nCourses: 30+ fields: Industrial Design\, In
+ terior Design\, Communications Design\, Fashion\, Painting\, Sculpture\, 
+ Photography\, Jewelry\, Film\, Digital Arts and Animation\, Game Arts\n\n
+ Official page: https://www.pratt.edu/pratt-shows/pratt-shows-2026/\n\nChe
+ ck the official page before you travel. Listed on Posterday: https://post
+ erday.com/
+LOCATION:200 Willoughby Avenue\, Brooklyn\, NY
+URL:https://www.pratt.edu/pratt-shows/pratt-shows-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pratt Shows opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parsons-end-of-year-exhibition-2026-05-15@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260520
+SUMMARY:Parsons End of Year Exhibition
+DESCRIPTION:Parsons School of Design\, The New School\n\nCourses: Interior
+ \, product\, industrial\, lighting and architectural design (BFA\, MFA\, 
+ MArch)\n\nOfficial page: https://nycxdesign.org/events/parsons-end-of-yea
+ r-student-exhibition\n\nCheck the official page before you travel. Listed
+  on Posterday: https://posterday.com/
+LOCATION:25 East 13th Street\, Manhattan\, New York
+URL:https://nycxdesign.org/events/parsons-end-of-year-student-exhibition
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parsons End of Year Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sva-shows-2026-04-16@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260523
+SUMMARY:SVA Shows
+DESCRIPTION:School of Visual Arts\n\nCourses: MFA Fine Arts\, MFA Products
+  of Design\, MFA Illustration\, MFA Design for Social Innovation\, BFA De
+ sign\, Illustration\, Photography and Animation\n\nOfficial page: https:/
+ /www.e-flux.com/announcements/6784233/2026-sva-shows\n\nCheck the officia
+ l page before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:SVA Chelsea Gallery\, 601 West 26th Street\, Manhattan\, New York
+URL:https://www.e-flux.com/announcements/6784233/2026-sva-shows
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SVA Shows opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cranbrook-graduate-degree-exhibition-2026-04-12@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260511
+SUMMARY:Cranbrook Graduate Degree Exhibition
+DESCRIPTION:Cranbrook Academy of Art\n\nCourses: MFA and MArch: 3D Design\
+ , 2D Design\, Architecture\, Ceramics\, Fiber\, Metalsmithing\, Painting\
+ , Photography\, Print Media\, Sculpture\n\nOfficial page: https://cranbro
+ okartmuseum.org/exhibition/2026-graduate-degree-exhibition-of-cranbrook-a
+ cademy-of-art/\n\nCheck the official page before you travel. Listed on Po
+ sterday: https://posterday.com/
+LOCATION:Cranbrook Art Museum\, 39221 Woodward Avenue\, Bloomfield Hills\,
+  MI
+URL:https://cranbrookartmuseum.org/exhibition/2026-graduate-degree-exhibit
+ ion-of-cranbrook-academy-of-art/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cranbrook Graduate Degree Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:artcenter-spring-grad-show-2026-05-02@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260503
+SUMMARY:ArtCenter Spring Grad Show
+DESCRIPTION:ArtCenter College of Design\n\nCourses: Product\, Transportati
+ on\, Interaction\, Graphic and Spatial Experience Design\, Illustration\,
+  Film\, Photography\, Fine Art\, Game Design\, Furniture and Lighting\n\n
+ Official page: https://www.artcenter.edu/connect/events/sp26-grad-show.ht
+ ml\n\nCheck the official page before you travel. Listed on Posterday: htt
+ ps://posterday.com/
+LOCATION:Pasadena Convention Center\, 300 East Green Street\, Pasadena\, C
+ A
+URL:https://www.artcenter.edu/connect/events/sp26-grad-show.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ArtCenter Spring Grad Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saic-graduate-exhibition-2026-05-08@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260521
+SUMMARY:SAIC Graduate Exhibition
+DESCRIPTION:School of the Art Institute of Chicago\n\nCourses: MFA\, MDes 
+ and MArch: Designed Objects\, Fashion\, Visual Communication Design\, Int
+ erior Architecture\, Painting\, Sculpture\, Photography\, Ceramics\, Fibe
+ r\, Film and Animation\n\nOfficial page: https://web.saic.edu/gradshow202
+ 6/\n\nCheck the official page before you travel. Listed on Posterday: htt
+ ps://posterday.com/
+LOCATION:SAIC Galleries\, 33 East Washington Street\, Chicago\, IL
+URL:https://web.saic.edu/gradshow2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SAIC Graduate Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saic-undergraduate-exhibition-2026-04-03@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260412
+SUMMARY:SAIC Undergraduate Exhibition
+DESCRIPTION:School of the Art Institute of Chicago\n\nCourses: BFA work fr
+ om across the school\n\nOfficial page: https://web.saic.edu/shows/\n\nChe
+ ck the official page before you travel. Listed on Posterday: https://post
+ erday.com/
+LOCATION:SAIC Galleries\, 33 East Washington Street\, Chicago\, IL
+URL:https://web.saic.edu/shows/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SAIC Undergraduate Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mica-artwalk-commencement-exhibition-2026-05-15@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260519
+SUMMARY:MICA ArtWalk Commencement Exhibition
+DESCRIPTION:Maryland Institute College of Art\n\nCourses: The whole underg
+ raduate class: Graphic Design\, Illustration\, Product Design\, Painting\
+ , Sculpture\, Animation\, Film\, Fiber\, Ceramics\n\nOfficial page: https
+ ://www.mica.edu/events-exhibitions/past-exhibitions/details/2026-annual-a
+ rtwalk-commencement-exhibition/\n\nCheck the official page before you tra
+ vel. Listed on Posterday: https://posterday.com/
+LOCATION:MICA campus\, 1300 West Mount Royal Avenue\, Baltimore\, MD
+URL:https://www.mica.edu/events-exhibitions/past-exhibitions/details/2026-
+ annual-artwalk-commencement-exhibition/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MICA ArtWalk Commencement Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cca-all-campus-graduation-exhibition-2026-05-15@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:CCA All-Campus Graduation Exhibition
+DESCRIPTION:California College of the Arts\n\nCourses: Industrial\, Intera
+ ction\, Interior and Communication Design\, Fashion\, Illustration\, Arch
+ itecture\, MFA Design\n\nOfficial page: https://2026.cca.edu/thesis/all-c
+ ampus-graduation-exhibition/\n\nCheck the official page before you travel
+ . Listed on Posterday: https://posterday.com/
+LOCATION:CCA San Francisco campus\, 145 Hooper Street\, San Francisco\, CA
+URL:https://2026.cca.edu/thesis/all-campus-graduation-exhibition/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CCA All-Campus Graduation Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

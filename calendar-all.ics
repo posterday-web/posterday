@@ -1,0 +1,3127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows, UK and worldwide
+X-WR-CALDESC:Art and design degree shows in the UK and worldwide from http
+ s://posterday.com/
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:new-designers-2026-07-01@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260705
+SUMMARY:New Designers
+DESCRIPTION:National graduate showcase (200+ courses)\n\nCourses: Furnitur
+ e\, product\, interiors\, textiles\, ceramics\, jewellery\, illustration 
+ and more\n\nOfficial page: https://www.newdesigners.com/\n\nCheck the off
+ icial page before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Business Design Centre\, Islington\, London N1
+URL:https://www.newdesigners.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New Designers opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d-ad-new-blood-festival-2026-06-29@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260702
+SUMMARY:D&AD New Blood Festival
+DESCRIPTION:D&AD\, with 40+ exhibiting university courses\n\nCourses: Grap
+ hic design\, advertising\, illustration\, motion\, UX and portfolio revie
+ ws\n\nOfficial page: https://www.dandad.org/events/new-blood-festival-202
+ 6\n\nCheck the official page before you travel. Listed on Posterday: http
+ s://posterday.com/
+LOCATION:Protein Studios\, 31 New Inn Yard\, London EC2A
+URL:https://www.dandad.org/events/new-blood-festival-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:D&AD New Blood Festival opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:graduate-fashion-week-2026-06-15@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260619
+SUMMARY:Graduate Fashion Week
+DESCRIPTION:Graduate Fashion Foundation (30+ universities)\n\nCourses: Cat
+ walk shows\, exhibitions and showrooms from fashion\, textiles and fashio
+ n communication courses\n\nOfficial page: https://graduatefashionfoundati
+ on.com/\n\nCheck the official page before you travel. Listed on Posterday
+ : https://posterday.com/
+LOCATION:Truman Brewery\, Brick Lane\, London E1
+URL:https://graduatefashionfoundation.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Graduate Fashion Week opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:free-range-2026-07-01@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260801
+SUMMARY:Free Range
+DESCRIPTION:Graduate art & design shows\, Truman Brewery\n\nCourses: Mixed
+  art & design. Different universities each week\n\nCheck the official pag
+ e before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Truman Brewery\, Brick Lane\, London E1
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Free Range opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:made-in-brunel-through-glass-2026-06-11@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260614
+SUMMARY:Made in Brunel: Through Glass
+DESCRIPTION:Brunel University of London\n\nCourses: Product Design Enginee
+ ring\, Industrial Design\, Design\n\nOfficial page: https://madeinbrunel.
+ com/\n\nCheck the official page before you travel. Listed on Posterday: h
+ ttps://posterday.com/
+LOCATION:Michael Sterling Building\, Uxbridge
+URL:https://madeinbrunel.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Made in Brunel: Through Glass opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kingston-school-of-art-degree-show-2026-06-06@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260613
+SUMMARY:Kingston School of Art Degree Show
+DESCRIPTION:Kingston University\n\nCourses: Product & Furniture Design\, I
+ nterior Design\, Graphic Design\, Illustration\, Fashion\, Fine Art\, Arc
+ hitecture\n\nOfficial page: https://www.kingston.ac.uk/about/events/kings
+ ton-school-of-art-degree-show-2026\n\nCheck the official page before you 
+ travel. Listed on Posterday: https://posterday.com/
+LOCATION:Knights Park\, Kingston upon Thames
+URL:https://www.kingston.ac.uk/about/events/kingston-school-of-art-degree-
+ show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kingston School of Art Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cross-section-ldf-2026-09-14@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260921
+SUMMARY:Cross Section (LDF)
+DESCRIPTION:Kingston Product & Furniture Design graduates\n\nCourses: Prod
+ uct & Furniture Design\n\nOfficial page: https://www.dezeen.com/?p=236425
+ 8\n\nCheck the official page before you travel. Listed on Posterday: http
+ s://posterday.com/
+LOCATION:Indra Gallery\, 20 East Road\, London N1
+URL:https://www.dezeen.com/?p=2364258
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cross Section (LDF) opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:csm-ba-fashion-communication-show-2026-05-27@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260601
+SUMMARY:CSM BA Fashion Communication Show
+DESCRIPTION:Central Saint Martins\, UAL\n\nCourses: BA Fashion Communicati
+ on\, Graduate Diploma Fashion\n\nOfficial page: https://www.arts.ac.uk/co
+ lleges/central-saint-martins/whats-on/csm-shows\n\nCheck the official pag
+ e before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:1 Granary Square\, King's Cross\, London N1C
+URL:https://www.arts.ac.uk/colleges/central-saint-martins/whats-on/csm-sho
+ ws
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CSM BA Fashion Communication Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:csm-shows-2026-06-18@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260622
+SUMMARY:CSM Shows
+DESCRIPTION:Central Saint Martins\, UAL\n\nCourses: Product\, Ceramic & In
+ dustrial Design\, Graphic Communication\, Jewellery\, Textiles\, Fine Art
+ \, Performance\n\nOfficial page: https://www.arts.ac.uk/whats-on/csm-show
+ s-2026\n\nCheck the official page before you travel. Listed on Posterday:
+  https://posterday.com/
+LOCATION:1 Granary Square\, King's Cross\, London N1C
+URL:https://www.arts.ac.uk/whats-on/csm-shows-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CSM Shows opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:csm-postgraduate-art-show-2026-07-01@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260706
+SUMMARY:CSM Postgraduate Art Show
+DESCRIPTION:Central Saint Martins\, UAL\n\nCourses: MA Fine Art\, MA Photo
+ graphy\, moving image and exhibition studies\n\nOfficial page: https://ww
+ w.arts.ac.uk/whats-on/csm-shows-2026-postgraduate-art\n\nCheck the offici
+ al page before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:1 Granary Square\, King's Cross\, London N1C
+URL:https://www.arts.ac.uk/whats-on/csm-shows-2026-postgraduate-art
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CSM Postgraduate Art Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chelsea-undergraduate-show-2026-06-11@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260620
+SUMMARY:Chelsea Undergraduate Show
+DESCRIPTION:Chelsea College of Arts\, UAL\n\nCourses: Interior Design\, Pr
+ oduct & Furniture Design\, Graphic Design Communication\, Textiles\, Fine
+  Art\n\nOfficial page: https://www.arts.ac.uk/students/stories/ual-shows-
+ 2026\n\nCheck the official page before you travel. Listed on Posterday: h
+ ttps://posterday.com/
+LOCATION:16 John Islip Street\, London SW1P
+URL:https://www.arts.ac.uk/students/stories/ual-shows-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chelsea Undergraduate Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chelsea-ma-textile-design-show-2026-11-23@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261129
+SUMMARY:Chelsea MA Textile Design Show
+DESCRIPTION:Chelsea College of Arts\, UAL\n\nCourses: MA Textile Design\n\
+ nOfficial page: https://www.arts.ac.uk/students/ual-shows\n\nCheck the of
+ ficial page before you travel. Listed on Posterday: https://posterday.com
+ /
+LOCATION:16 John Islip Street\, London SW1P
+URL:https://www.arts.ac.uk/students/ual-shows
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chelsea MA Textile Design Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:camberwell-undergraduate-show-2026-06-12@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260618
+SUMMARY:Camberwell Undergraduate Show
+DESCRIPTION:Camberwell College of Arts\, UAL\n\nCourses: Illustration\, Gr
+ aphic Design\, Fine Art\, Photography\, 3D Design\n\nOfficial page: https
+ ://www.arts.ac.uk/students/stories/ual-shows-2026\n\nCheck the official p
+ age before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:45–65 Peckham Road\, London SE5
+URL:https://www.arts.ac.uk/students/stories/ual-shows-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camberwell Undergraduate Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:camberwell-chelsea-wimbledon-postgraduate-show-2026-06-29@posterday.co
+ m
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260705
+SUMMARY:Camberwell\, Chelsea & Wimbledon Postgraduate Show
+DESCRIPTION:UAL\n\nCourses: MA Illustration\, MA Graphic Design Communicat
+ ion\, MA Fine Art\, MA Interior & Spatial Design\, MA Designer Maker\n\nO
+ fficial page: https://artlyst.com/?p=196993\n\nCheck the official page be
+ fore you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Camberwell College of Arts\, 45–65 Peckham Road\, London SE5
+URL:https://artlyst.com/?p=196993
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camberwell\, Chelsea & Wimbledon Postgraduate Show opens tomor
+ row
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wimbledon-undergraduate-show-2026-06-13@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260621
+SUMMARY:Wimbledon Undergraduate Show
+DESCRIPTION:Wimbledon College of Arts\, UAL\n\nCourses: Theatre & Screen d
+ esign\, Costume\, Technical Arts\, Fine Art\n\nOfficial page: https://www
+ .arts.ac.uk/colleges/wimbledon-college-of-arts/whats-on/wimbledon-shows-2
+ 025\n\nCheck the official page before you travel. Listed on Posterday: ht
+ tps://posterday.com/
+LOCATION:Merton Hall Road\, London SW19
+URL:https://www.arts.ac.uk/colleges/wimbledon-college-of-arts/whats-on/wim
+ bledon-shows-2025
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wimbledon Undergraduate Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wimbledon-ma-theatre-performance-design-puppetry-2026-11-20@posterday.
+ com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261127
+SUMMARY:Wimbledon MA Theatre & Performance Design + Puppetry
+DESCRIPTION:Wimbledon College of Arts\, UAL\n\nCourses: MA Theatre and Per
+ formance Design\, MA Puppetry\n\nOfficial page: https://www.arts.ac.uk/co
+ lleges/wimbledon-college-of-arts/whats-on/wimbledon-shows\n\nCheck the of
+ ficial page before you travel. Listed on Posterday: https://posterday.com
+ /
+LOCATION:Merton Hall Road\, London SW19
+URL:https://www.arts.ac.uk/colleges/wimbledon-college-of-arts/whats-on/wim
+ bledon-shows
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wimbledon MA Theatre & Performance Design + Puppetry opens tom
+ orrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lcc-photography-show-2026-05-12@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260517
+SUMMARY:LCC Photography Show
+DESCRIPTION:London College of Communication\, UAL\n\nCourses: BA Photograp
+ hy courses\n\nOfficial page: https://www.arts.ac.uk/colleges/london-colle
+ ge-of-communication/whats-on/lcc-shows\n\nCheck the official page before 
+ you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Elephant and Castle\, London SE1
+URL:https://www.arts.ac.uk/colleges/london-college-of-communication/whats-
+ on/lcc-shows
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LCC Photography Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lcc-design-show-2026-06-03@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260603
+DTEND;VALUE=DATE:20260607
+SUMMARY:LCC Design Show
+DESCRIPTION:London College of Communication\, UAL\n\nCourses: Graphic Desi
+ gn\, Illustration\, Interaction\, Spatial Design\n\nOfficial page: https:
+ //www.arts.ac.uk/colleges/london-college-of-communication/whats-on/lcc-sh
+ ows\n\nCheck the official page before you travel. Listed on Posterday: ht
+ tps://posterday.com/
+LOCATION:Elephant and Castle\, London SE1
+URL:https://www.arts.ac.uk/colleges/london-college-of-communication/whats-
+ on/lcc-shows
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LCC Design Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lcc-screen-show-2026-06-17@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260621
+SUMMARY:LCC Screen Show
+DESCRIPTION:London College of Communication\, UAL\n\nCourses: Film\, Anima
+ tion\, Games\, Sound\n\nOfficial page: https://www.arts.ac.uk/whats-on/sh
+ ows-2026-screen-exhibition\n\nCheck the official page before you travel. 
+ Listed on Posterday: https://posterday.com/
+LOCATION:Elephant and Castle\, London SE1
+URL:https://www.arts.ac.uk/whats-on/shows-2026-screen-exhibition
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LCC Screen Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lcc-postgraduate-photography-show-2026-11-05@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261110
+SUMMARY:LCC Postgraduate Photography Show
+DESCRIPTION:London College of Communication\, UAL\n\nCourses: MA Photograp
+ hy\, MA Photojournalism & Documentary Photography\n\nOfficial page: https
+ ://www.arts.ac.uk/colleges/london-college-of-communication/whats-on/lcc-s
+ hows\n\nCheck the official page before you travel. Listed on Posterday: h
+ ttps://posterday.com/
+LOCATION:Elephant and Castle\, London SE1
+URL:https://www.arts.ac.uk/colleges/london-college-of-communication/whats-
+ on/lcc-shows
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LCC Postgraduate Photography Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lcc-postgraduate-design-show-2026-11-19@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261124
+SUMMARY:LCC Postgraduate Design Show
+DESCRIPTION:London College of Communication\, UAL\n\nCourses: MA Graphic D
+ esign\, MA Design for Art Direction and more\n\nOfficial page: https://ww
+ w.arts.ac.uk/colleges/london-college-of-communication/whats-on/lcc-shows\
+ n\nCheck the official page before you travel. Listed on Posterday: https:
+ //posterday.com/
+LOCATION:Elephant and Castle\, London SE1
+URL:https://www.arts.ac.uk/colleges/london-college-of-communication/whats-
+ on/lcc-shows
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LCC Postgraduate Design Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lcc-postgraduate-screen-show-2026-12-03@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261208
+SUMMARY:LCC Postgraduate Screen Show
+DESCRIPTION:London College of Communication\, UAL\n\nCourses: MA Documenta
+ ry Film\, MA Screenwriting\, MA Sound Arts\n\nOfficial page: https://www.
+ arts.ac.uk/colleges/london-college-of-communication/whats-on/lcc-shows\n\
+ nCheck the official page before you travel. Listed on Posterday: https://
+ posterday.com/
+LOCATION:Elephant and Castle\, London SE1
+URL:https://www.arts.ac.uk/colleges/london-college-of-communication/whats-
+ on/lcc-shows
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LCC Postgraduate Screen Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lcf-undergraduate-exhibition-2026-07-13@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260719
+SUMMARY:LCF Undergraduate Exhibition
+DESCRIPTION:London College of Fashion\, UAL\n\nCourses: Fashion Design\, T
+ extiles\, Styling\, Costume. Catwalks livestreamed 15–17 Jul\n\nOfficia
+ l page: https://www.flolondon.co.uk/all-posts/london-art-school-graduate-
+ degree-shows-2026\n\nCheck the official page before you travel. Listed on
+  Posterday: https://posterday.com/
+LOCATION:105 Carpenter's Road\, Stratford\, London E20
+URL:https://www.flolondon.co.uk/all-posts/london-art-school-graduate-degre
+ e-shows-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LCF Undergraduate Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rca2026-school-of-arts-humanities-2026-06-18@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260622
+SUMMARY:RCA2026: School of Arts & Humanities
+DESCRIPTION:Royal College of Art\n\nCourses: Painting\, Sculpture\, Photog
+ raphy\, Print\, Jewellery & Metal\, Ceramics & Glass\, Textiles\n\nOffici
+ al page: https://www.artrabbit.com/events/rca2026\n\nCheck the official p
+ age before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Battersea campus\, 1 Hester Road\, London SW11
+URL:https://www.artrabbit.com/events/rca2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RCA2026: School of Arts & Humanities opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rca2026-school-of-architecture-2026-07-03@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260706
+SUMMARY:RCA2026: School of Architecture
+DESCRIPTION:Royal College of Art\n\nCourses: Architecture\, Interior Desig
+ n\, City Design\, Environmental Architecture\n\nOfficial page: https://ww
+ w.stirworld.com/reflect-rca2026-school-of-architecture-show\n\nCheck the 
+ official page before you travel. Listed on Posterday: https://posterday.c
+ om/
+LOCATION:Kensington campus\, Kensington Gore\, London SW7
+URL:https://www.stirworld.com/reflect-rca2026-school-of-architecture-show
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RCA2026: School of Architecture opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rca2026-festival-of-communication-2026-07-03@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260713
+SUMMARY:RCA2026: Festival of Communication
+DESCRIPTION:Royal College of Art\n\nCourses: Visual Communication\, Animat
+ ion\, Digital Direction\, Information Experience Design\n\nOfficial page:
+  https://www.rca.ac.uk/news-and-events/news/announcing-rca2026-festival-o
+ f-communication/\n\nCheck the official page before you travel. Listed on 
+ Posterday: https://posterday.com/
+LOCATION:White City campus\, London W12
+URL:https://www.rca.ac.uk/news-and-events/news/announcing-rca2026-festival
+ -of-communication/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RCA2026: Festival of Communication opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rca2026-school-of-design-expo-2026-07-16@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260720
+SUMMARY:RCA2026: School of Design EXPO
+DESCRIPTION:Royal College of Art\n\nCourses: Design Products\, Innovation 
+ Design Engineering\, Intelligent Mobility\, Service Design\, Textiles\, F
+ ashion\n\nOfficial page: https://www.rca.ac.uk/news-and-events/news/royal
+ -college-of-art-announces-rca2026/\n\nCheck the official page before you 
+ travel. Listed on Posterday: https://posterday.com/
+LOCATION:Battersea campus\, 1 Hester Road\, London SW11
+URL:https://www.rca.ac.uk/news-and-events/news/royal-college-of-art-announ
+ ces-rca2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RCA2026: School of Design EXPO opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ide-summer-show-2026-07-07@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260712
+SUMMARY:IDE Summer Show
+DESCRIPTION:Imperial College London × RCA\n\nCourses: Innovation Design E
+ ngineering (MA/MSc)\n\nOfficial page: https://www.imperial.ac.uk/events/2
+ 09677/ide-summer-show-2026/\n\nCheck the official page before you travel.
+  Listed on Posterday: https://posterday.com/
+LOCATION:Main Entrance\, South Kensington Campus
+URL:https://www.imperial.ac.uk/events/209677/ide-summer-show-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IDE Summer Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:design-engineering-msc-show-2026-07-13@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260718
+SUMMARY:Design Engineering MSc Show
+DESCRIPTION:Imperial Dyson School of Design Engineering\n\nCourses: Contex
+ tual Design Engineering MSc\, Cleantech Innovation MSc\n\nOfficial page: 
+ https://www.imperial.ac.uk/engineering/departments/design-engineering/new
+ s-events/previous-events/\n\nCheck the official page before you travel. L
+ isted on Posterday: https://posterday.com/
+LOCATION:Main Entrance\, South Kensington Campus
+URL:https://www.imperial.ac.uk/engineering/departments/design-engineering/
+ news-events/previous-events/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Design Engineering MSc Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dyson-school-park-royal-design-district-2026-09-11@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260913
+SUMMARY:Dyson School @ Park Royal Design District
+DESCRIPTION:Imperial Dyson School of Design Engineering\n\nCourses: Design
+  Engineering tour and exhibition\n\nOfficial page: https://www.imperial.a
+ c.uk/engineering/departments/design-engineering/news-events/previous-even
+ ts/\n\nCheck the official page before you travel. Listed on Posterday: ht
+ tps://posterday.com/
+LOCATION:Base One\, 1 Portal Way\, London
+URL:https://www.imperial.ac.uk/engineering/departments/design-engineering/
+ news-events/previous-events/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dyson School @ Park Royal Design District opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:annual-student-showcase-2026-06-04@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260607
+SUMMARY:Annual Student Showcase
+DESCRIPTION:Ravensbourne University London\n\nCourses: Product Design\, In
+ terior Design\, Graphic Design\, Fashion\, Animation\, Film\n\nOfficial p
+ age: https://www.ravensbourne.ac.uk/people-and-stories/degree-show\n\nChe
+ ck the official page before you travel. Listed on Posterday: https://post
+ erday.com/
+LOCATION:Greenwich Peninsula\, London SE10
+URL:https://www.ravensbourne.ac.uk/people-and-stories/degree-show
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Annual Student Showcase opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:slade-ba-bfa-degree-show-2026-05-22@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260529
+SUMMARY:Slade BA/BFA Degree Show
+DESCRIPTION:Slade School of Fine Art\, UCL\n\nCourses: Painting\, Sculptur
+ e\, Fine Art Media. MA/MFA show follows in June\n\nOfficial page: https:/
+ /www.ucl.ac.uk/slade/events/degreeshows\n\nCheck the official page before
+  you travel. Listed on Posterday: https://posterday.com/
+LOCATION:UCL\, Gower Street\, London WC1
+URL:https://www.ucl.ac.uk/slade/events/degreeshows
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Slade BA/BFA Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:goldsmiths-undergraduate-art-degree-show-2026-06-18@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260623
+SUMMARY:Goldsmiths Undergraduate Art Degree Show
+DESCRIPTION:Goldsmiths\, University of London\n\nCourses: BA Fine Art and 
+ related courses\n\nOfficial page: https://londonhigher.ac.uk/?p=10286\n\n
+ Check the official page before you travel. Listed on Posterday: https://p
+ osterday.com/
+LOCATION:New Cross\, London SE14
+URL:https://londonhigher.ac.uk/?p=10286
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Goldsmiths Undergraduate Art Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:goldsmiths-ba-design-degree-show-2026-06-18@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
+SUMMARY:Goldsmiths BA Design Degree Show
+DESCRIPTION:Goldsmiths\, University of London\n\nCourses: BA Design\n\nOff
+ icial page: https://londonhigher.ac.uk/membereventtype/art-design/\n\nChe
+ ck the official page before you travel. Listed on Posterday: https://post
+ erday.com/
+LOCATION:New Cross\, London SE14
+URL:https://londonhigher.ac.uk/membereventtype/art-design/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Goldsmiths BA Design Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:goldsmiths-ba-media-degree-show-elapse-2026-06-18@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260623
+SUMMARY:Goldsmiths BA Media Degree Show (Elapse)
+DESCRIPTION:Goldsmiths\, University of London\n\nCourses: BA Media\, Commu
+ nications & Cultural Studies\n\nOfficial page: https://www.gold.ac.uk/cal
+ endar/?id=16060\n\nCheck the official page before you travel. Listed on P
+ osterday: https://posterday.com/
+LOCATION:Professor Stuart Hall Building\, New Cross\, London SE14
+URL:https://www.gold.ac.uk/calendar/?id=16060
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Goldsmiths BA Media Degree Show (Elapse) opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:goldsmiths-ma-children-s-book-illustration-2026-07-09@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20260713
+SUMMARY:Goldsmiths MA Children's Book Illustration
+DESCRIPTION:Goldsmiths\, University of London\n\nCourses: MA Children's Bo
+ ok Illustration\n\nOfficial page: https://www.gold.ac.uk/calendar/?id=161
+ 04\n\nCheck the official page before you travel. Listed on Posterday: htt
+ ps://posterday.com/
+LOCATION:Professor Stuart Hall Building\, New Cross\, London SE14
+URL:https://www.gold.ac.uk/calendar/?id=16104
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Goldsmiths MA Children's Book Illustration opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:goldsmiths-postgraduate-art-degree-show-2026-07-16@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260722
+SUMMARY:Goldsmiths Postgraduate Art Degree Show
+DESCRIPTION:Goldsmiths\, University of London\n\nCourses: MFA Fine Art\, M
+ A Artists' Film & Moving Image\, MA Art & Ecology\n\nOfficial page: https
+ ://londonhigher.ac.uk/?p=10286\n\nCheck the official page before you trav
+ el. Listed on Posterday: https://posterday.com/
+LOCATION:New Cross\, London SE14
+URL:https://londonhigher.ac.uk/?p=10286
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Goldsmiths Postgraduate Art Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:westminster-illustration-degree-show-2026-05-29@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260605
+SUMMARY:Westminster Illustration Degree Show
+DESCRIPTION:University of Westminster\n\nCourses: Illustration BA\n\nOffic
+ ial page: https://www.westminster.ac.uk/events/illustration-ba-hons-degre
+ e-show\n\nCheck the official page before you travel. Listed on Posterday:
+  https://posterday.com/
+LOCATION:London Gallery West\, Harrow Campus
+URL:https://www.westminster.ac.uk/events/illustration-ba-hons-degree-show
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Westminster Illustration Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:westminster-fine-art-mixed-media-show-2026-05-28@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260602
+SUMMARY:Westminster Fine Art Mixed Media Show
+DESCRIPTION:University of Westminster\n\nCourses: Fine Art Mixed Media BA\
+ n\nOfficial page: https://www.westminster.ac.uk/news/westminster-launches
+ -2026-degree-shows-celebrating-the-next-generation-of-creatives\n\nCheck 
+ the official page before you travel. Listed on Posterday: https://posterd
+ ay.com/
+LOCATION:Ambika P3\, Marylebone Road\, London NW1
+URL:https://www.westminster.ac.uk/news/westminster-launches-2026-degree-sh
+ ows-celebrating-the-next-generation-of-creatives
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Westminster Fine Art Mixed Media Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:westminster-creative-media-arts-show-2026-06-06@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260610
+SUMMARY:Westminster Creative Media Arts Show
+DESCRIPTION:University of Westminster\n\nCourses: Creative Media Arts BA\n
+ \nOfficial page: https://www.westminster.ac.uk/news/westminster-launches-
+ 2026-degree-shows-celebrating-the-next-generation-of-creatives\n\nCheck t
+ he official page before you travel. Listed on Posterday: https://posterda
+ y.com/
+LOCATION:Ambika P3\, Marylebone Road\, London NW1
+URL:https://www.westminster.ac.uk/news/westminster-launches-2026-degree-sh
+ ows-celebrating-the-next-generation-of-creatives
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Westminster Creative Media Arts Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:westminster-graphic-design-degree-show-2026-06-13@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260622
+SUMMARY:Westminster Graphic Design Degree Show
+DESCRIPTION:University of Westminster\n\nCourses: Graphic Design BA\n\nOff
+ icial page: https://www.westminster.ac.uk/events/graphic-design-ba-hons-d
+ egree-show\n\nCheck the official page before you travel. Listed on Poster
+ day: https://posterday.com/
+LOCATION:London Gallery West\, Harrow Campus
+URL:https://www.westminster.ac.uk/events/graphic-design-ba-hons-degree-sho
+ w
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Westminster Graphic Design Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:middlesex-ba-fine-art-degree-show-2026-05-07@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260515
+SUMMARY:Middlesex BA Fine Art Degree Show
+DESCRIPTION:Middlesex University\n\nCourses: BA Fine Art\n\nOfficial page:
+  https://www.artrabbit.com/organisations/middlesex-university?apage=2\n\n
+ Check the official page before you travel. Listed on Posterday: https://p
+ osterday.com/
+LOCATION:Hendon campus\, London NW4
+URL:https://www.artrabbit.com/organisations/middlesex-university?apage=2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Middlesex BA Fine Art Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:north-london-degree-show-2026-06-10@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260619
+SUMMARY:North London Degree Show
+DESCRIPTION:Middlesex University\n\nCourses: Graphic Design\, Illustration
+ \, Fashion\, Interiors\, Games\, Photography\, Film\, Product Design\n\nO
+ fficial page: https://www.mdx.ac.uk/study/the-degree-show/\n\nCheck the o
+ fficial page before you travel. Listed on Posterday: https://posterday.co
+ m/
+LOCATION:The Grove Building\, Hendon\, London NW4
+URL:https://www.mdx.ac.uk/study/the-degree-show/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:North London Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:school-of-art-architecture-design-summer-show-2026-06-24@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260630
+SUMMARY:School of Art\, Architecture & Design Summer Show
+DESCRIPTION:London Metropolitan University\n\nCourses: Furniture & Product
+  Design\, Interior Design\, Graphic Design\, Fine Art\, Fashion\, Jewelle
+ ry\n\nOfficial page: https://londonhigher.ac.uk/membereventtype/art-desig
+ n/\n\nCheck the official page before you travel. Listed on Posterday: htt
+ ps://posterday.com/
+LOCATION:Shoreditch Campus\, London E1
+URL:https://londonhigher.ac.uk/membereventtype/art-design/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:School of Art\, Architecture & Design Summer Show opens tomorr
+ ow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:uca-grad-show-farnham-2026-06-09@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260609
+DTEND;VALUE=DATE:20260625
+SUMMARY:UCA Grad Show – Farnham
+DESCRIPTION:University for the Creative Arts\n\nCourses: Graphic Design\, 
+ Illustration\, Fine Art\, Photography\, Animation\, Games\, Film\, Crafts
+ \, Product Design\n\nOfficial page: https://www.uca.ac.uk/events/gallerie
+ s/gradshow-2026-farnham/\n\nCheck the official page before you travel. Li
+ sted on Posterday: https://posterday.com/
+LOCATION:Falkner Road\, Farnham GU9
+URL:https://www.uca.ac.uk/events/galleries/gradshow-2026-farnham/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UCA Grad Show – Farnham opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:uca-grad-show-epsom-2026-06-10@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260625
+SUMMARY:UCA Grad Show – Epsom
+DESCRIPTION:University for the Creative Arts\n\nCourses: Fashion\, Fashion
+  Promotion\, Creative Business. Catwalk on opening night\n\nOfficial page
+ : https://ucreative.ac.uk/events/galleries/gradshow-2026-epsom/\n\nCheck 
+ the official page before you travel. Listed on Posterday: https://posterd
+ ay.com/
+LOCATION:Ashley Road\, Epsom KT18
+URL:https://ucreative.ac.uk/events/galleries/gradshow-2026-epsom/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UCA Grad Show – Epsom opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:uca-grad-show-canterbury-2026-06-11@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260625
+SUMMARY:UCA Grad Show – Canterbury
+DESCRIPTION:University for the Creative Arts\n\nCourses: Architecture\, In
+ terior Architecture\, Fine Art\, Graphic Design\n\nOfficial page: https:/
+ /ucreative.ac.uk/events/galleries/gradshow-2026-canterbury/\n\nCheck the 
+ official page before you travel. Listed on Posterday: https://posterday.c
+ om/
+LOCATION:New Dover Road\, Canterbury CT1
+URL:https://ucreative.ac.uk/events/galleries/gradshow-2026-canterbury/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UCA Grad Show – Canterbury opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:uca-postgrad-show-farnham-2026-09-03@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260915
+SUMMARY:UCA Postgrad Show – Farnham
+DESCRIPTION:University for the Creative Arts\n\nCourses: MA programmes acr
+ oss art\, design\, crafts and media\n\nOfficial page: https://www.amix.uc
+ a.ac.uk/events/galleries/pg-gradshow-2026-farnham/\n\nCheck the official 
+ page before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Falkner Road\, Farnham GU9
+URL:https://www.amix.uca.ac.uk/events/galleries/pg-gradshow-2026-farnham/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UCA Postgrad Show – Farnham opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:art-design-summer-show-2026-06-26@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260702
+SUMMARY:Art & Design Summer Show
+DESCRIPTION:Buckinghamshire New University\n\nCourses: Furniture Design\, 
+ Product & Furniture Design\, Fine Art\, Graphic Design\, Fashion\n\nOffic
+ ial page: https://www.bucks.ac.uk/news/emerging-creative-talent-showcased
+ -buckinghamshire-new-university-summer-show\n\nCheck the official page be
+ fore you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Brunel Engine Shed\, High Wycombe
+URL:https://www.bucks.ac.uk/news/emerging-creative-talent-showcased-buckin
+ ghamshire-new-university-summer-show
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Art & Design Summer Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:art-media-and-design-graduate-show-2026-05-30@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260608
+SUMMARY:Art\, Media and Design Graduate Show
+DESCRIPTION:University of Brighton\n\nCourses: Graphic Design\, Illustrati
+ on\, Fine Art\, Photography\, Fashion\, Textiles\, 3D Design & Craft\n\nO
+ fficial page: https://www.brighton.ac.uk/summer-shows/\n\nCheck the offic
+ ial page before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Grand Parade\, City campus\, Brighton
+URL:https://www.brighton.ac.uk/summer-shows/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Art\, Media and Design Graduate Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-ma-show-2026-07-05@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260713
+SUMMARY:Brighton MA Show
+DESCRIPTION:University of Brighton\n\nCourses: MA Fine Art\, Graphic Desig
+ n\, Photography\, Sequential Design/Illustration\n\nOfficial page: https:
+ //www.brighton.ac.uk/news/2026/postgraduate-artists-at-brighton-explore-m
+ emory-identity-and-healing-in-ma-show\n\nCheck the official page before y
+ ou travel. Listed on Posterday: https://posterday.com/
+LOCATION:Grand Parade\, City campus\, Brighton
+URL:https://www.brighton.ac.uk/news/2026/postgraduate-artists-at-brighton-
+ explore-memory-identity-and-healing-in-ma-show
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Brighton MA Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:winchester-school-of-art-ba-degree-show-2026-06-04@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260611
+SUMMARY:Winchester School of Art BA Degree Show
+DESCRIPTION:University of Southampton\n\nCourses: Fine Art\, Graphic Arts\
+ , Fashion & Textiles\, Games Design & Art\n\nOfficial page: https://www.s
+ outhampton.ac.uk/wsa/news/events/2026/03/winchester-school-of-art-ba-degr
+ ee-show-2026.page\n\nCheck the official page before you travel. Listed on
+  Posterday: https://posterday.com/
+LOCATION:Park Avenue\, Winchester
+URL:https://www.southampton.ac.uk/wsa/news/events/2026/03/winchester-schoo
+ l-of-art-ba-degree-show-2026.page
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Winchester School of Art BA Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:undergrad-festival-grad-fest-2026-06-12@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260626
+SUMMARY:Undergrad Festival (Grad Fest)
+DESCRIPTION:Norwich University of the Arts\n\nCourses: Graphic Design\, Il
+ lustration\, Fine Art\, Fashion\, Textiles\, Architecture\, Film\, Animat
+ ion\, Games\, Acting\n\nOfficial page: https://norwichuni.ac.uk/events/gr
+ ad-fest-2025/\n\nCheck the official page before you travel. Listed on Pos
+ terday: https://posterday.com/
+LOCATION:Campus buildings across central Norwich
+URL:https://norwichuni.ac.uk/events/grad-fest-2025/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Undergrad Festival (Grad Fest) opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cambridge-school-of-art-graduate-showcase-2026-06-04@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260614
+SUMMARY:Cambridge School of Art Graduate Showcase
+DESCRIPTION:Anglia Ruskin University\n\nCourses: Illustration\, Graphic De
+ sign\, Fine Art\, Fashion\, Photography\, Animation\n\nOfficial page: htt
+ ps://aru.ac.uk/arts-humanities-education-and-social-sciences/cambridge-sc
+ hool-of-art/degree-shows\n\nCheck the official page before you travel. Li
+ sted on Posterday: https://posterday.com/
+LOCATION:Ruskin Gallery and studios\, Cambridge
+URL:https://aru.ac.uk/arts-humanities-education-and-social-sciences/cambri
+ dge-school-of-art/degree-shows
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cambridge School of Art Graduate Showcase opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-cci-graduate-showcase-2026-06-12@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:Portsmouth CCI Graduate Showcase
+DESCRIPTION:University of Portsmouth\n\nCourses: Graphic Design\, Illustra
+ tion\, Photography\, Fashion\, Interior Design\, Animation\, Games\, Film
+ \n\nOfficial page: https://www.port.ac.uk/cci-graduate-show\n\nCheck the 
+ official page before you travel. Listed on Posterday: https://posterday.c
+ om/
+LOCATION:Eldon Building\, Portsmouth
+URL:https://www.port.ac.uk/cci-graduate-show
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Portsmouth CCI Graduate Showcase opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-art-design-show-2026-05-09@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260518
+SUMMARY:BA Art & Design Show
+DESCRIPTION:Oxford Brookes University\n\nCourses: Fine Art\, Graphic Desig
+ n\, Photography. Private view Fri 8 May\n\nOfficial page: https://www.bro
+ okes.ac.uk/about-brookes/events/2026/05/ba-art-design-show\n\nCheck the o
+ fficial page before you travel. Listed on Posterday: https://posterday.co
+ m/
+LOCATION:Headington\, Oxford
+URL:https://www.brookes.ac.uk/about-brookes/events/2026/05/ba-art-design-s
+ how
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:BA Art & Design Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-ruskin-degree-show-2026-06-19@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260625
+SUMMARY:The Ruskin Degree Show
+DESCRIPTION:Ruskin School of Art\, University of Oxford\n\nCourses: BFA an
+ d MFA Fine Art: painting\, sculpture\, installation\, photography\, print
+ making\, moving image\n\nOfficial page: https://www.rsa.ox.ac.uk/news/det
+ ail/the-ruskin-degree-show-2026\n\nCheck the official page before you tra
+ vel. Listed on Posterday: https://posterday.com/
+LOCATION:128 Bullingdon Road and 54 Marston Street\, Oxford OX4
+URL:https://www.rsa.ox.ac.uk/news/detail/the-ruskin-degree-show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Ruskin Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:falmouth-degree-shows-2026-05-23@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260531
+SUMMARY:Falmouth Degree Shows
+DESCRIPTION:Falmouth University\n\nCourses: Sustainable Product Design\, I
+ nteriors\, Architecture\, Graphic Design\, Illustration\, Fine Art\, Phot
+ ography\, Film\, Fashion & Textiles\n\nOfficial page: https://www.falmout
+ h.ac.uk/degree-shows\n\nCheck the official page before you travel. Listed
+  on Posterday: https://posterday.com/
+LOCATION:Penryn and Falmouth campuses\, Cornwall
+URL:https://www.falmouth.ac.uk/degree-shows
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falmouth Degree Shows opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:falmouth-games-expo-2026-05-21@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260524
+SUMMARY:Falmouth Games Expo
+DESCRIPTION:Falmouth University\n\nCourses: Games Academy courses\n\nOffic
+ ial page: https://www.falmouth.ac.uk/events/school-film-television-degree
+ -show-2026\n\nCheck the official page before you travel. Listed on Poster
+ day: https://posterday.com/
+LOCATION:Penryn Campus\, Cornwall
+URL:https://www.falmouth.ac.uk/events/school-film-television-degree-show-2
+ 026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Falmouth Games Expo opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:showcase-2026-2026-06-05@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260611
+SUMMARY:Showcase 2026
+DESCRIPTION:UWE Bristol\n\nCourses: Product Design\, Graphic Design\, Illu
+ stration\, Fine Art\, Fashion\, Animation\, Photography\, Filmmaking\, Pe
+ rformance\n\nOfficial page: https://www.uwe.ac.uk/events/degree-show\n\nC
+ heck the official page before you travel. Listed on Posterday: https://po
+ sterday.com/
+LOCATION:Bower Ashton\, Arnolfini\, Spike Island and Frenchay\, Bristol
+URL:https://www.uwe.ac.uk/events/degree-show
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Showcase 2026 opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:undergraduate-degree-show-2026-06-06@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260614
+SUMMARY:Undergraduate Degree Show
+DESCRIPTION:Bath Spa University\n\nCourses: Product Design\, Interior Desi
+ gn\, Graphic Communication\, Fashion\, Textiles\, Fine Art\, Photography\
+ , Film\n\nOfficial page: https://bathspa.ac.uk/news-and-events/events/deg
+ ree-shows\n\nCheck the official page before you travel. Listed on Posterd
+ ay: https://posterday.com/
+LOCATION:Locksbrook Campus\, Bath
+URL:https://bathspa.ac.uk/news-and-events/events/degree-shows
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Undergraduate Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:undergraduate-summer-shows-2026-07-03@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260712
+SUMMARY:Undergraduate Summer Shows
+DESCRIPTION:Arts University Bournemouth\n\nCourses: Graphic Design\, Illus
+ tration\, Fine Art\, Fashion\, Interior Architecture\, Modelmaking\, Anim
+ ation\, Film\, Costume\n\nOfficial page: https://aub.ac.uk/latest/undergr
+ aduate-summer-shows-2026\n\nCheck the official page before you travel. Li
+ sted on Posterday: https://posterday.com/
+LOCATION:Wallisdown\, Poole
+URL:https://aub.ac.uk/latest/undergraduate-summer-shows-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Undergraduate Summer Shows opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:undergraduate-graduate-shows-2026-06-19@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260625
+SUMMARY:Undergraduate Graduate Shows
+DESCRIPTION:Arts University Plymouth\n\nCourses: Illustration\, Graphic De
+ sign\, Fine Art\, Fashion\, Craft\, Photography\, Animation\, 3D Design\n
+ \nOfficial page: https://vasw.org.uk/whats-on/arts-university-plymouth-un
+ dergraduate-graduate-shows-2026\n\nCheck the official page before you tra
+ vel. Listed on Posterday: https://posterday.com/
+LOCATION:Tavistock Place\, Plymouth
+URL:https://vasw.org.uk/whats-on/arts-university-plymouth-undergraduate-gr
+ aduate-shows-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Undergraduate Graduate Shows opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:university-of-gloucestershire-degree-show-2026-2026-06-05@posterday.co
+ m
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260614
+SUMMARY:University of Gloucestershire Degree Show 2026
+DESCRIPTION:University of Gloucestershire\n\nCourses: School of Arts\, Cul
+ ture and Environment graduates\n\nOfficial page: https://www.glos.ac.uk/d
+ egree-show-2026/\n\nCheck the official page before you travel. Listed on 
+ Posterday: https://posterday.com/
+LOCATION:Park Campus\, Cheltenham
+URL:https://www.glos.ac.uk/degree-show-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Gloucestershire Degree Show 2026 opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sdca-degree-show-2026-06-06@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260611
+SUMMARY:SDCA Degree Show
+DESCRIPTION:Loughborough University\n\nCourses: Industrial Design\, Produc
+ t Design & Technology\, Graphic Design\, Fashion\, Textile Design\, Fine 
+ Art\n\nOfficial page: https://www.lboro.ac.uk/news-events/events/sdca-deg
+ ree-show-2026.html\n\nCheck the official page before you travel. Listed o
+ n Posterday: https://posterday.com/
+LOCATION:Design School\, Loughborough
+URL:https://www.lboro.ac.uk/news-events/events/sdca-degree-show-2026.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SDCA Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grad-fest-product-design-architecture-adbe-showcase-2026-05-29@posterd
+ ay.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260530
+SUMMARY:Grad Fest: Product Design & Architecture (ADBE Showcase)
+DESCRIPTION:Nottingham Trent University\n\nCourses: Product Design\, Furni
+ ture & Product Design\, Architecture\n\nOfficial page: https://www.ntu.ac
+ .uk/about-us/news/news-articles/2026/06/showcase-2026-celebrates-creativi
+ ty\,-skill-and-commitment-of-ntu-students\n\nCheck the official page befo
+ re you travel. Listed on Posterday: https://posterday.com/
+LOCATION:City Campus\, Nottingham
+URL:https://www.ntu.ac.uk/about-us/news/news-articles/2026/06/showcase-202
+ 6-celebrates-creativity,-skill-and-commitment-of-ntu-students
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Grad Fest: Product Design & Architecture (ADBE Showcase) opens
+  tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grad-fest-fashion-textiles-2026-05-16@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260523
+SUMMARY:Grad Fest: Fashion & Textiles
+DESCRIPTION:Nottingham Trent University\n\nCourses: Fashion\, Textile Desi
+ gn\, Knitwear\n\nOfficial page: https://www.ntu.ac.uk/about-us/events/eve
+ nts/2026/5/grad-fest-public-showcase-fashion\n\nCheck the official page b
+ efore you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Bonington Gallery\, Dryden Street\, Nottingham
+URL:https://www.ntu.ac.uk/about-us/events/events/2026/5/grad-fest-public-s
+ howcase-fashion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Grad Fest: Fashion & Textiles opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grad-fest-photography-2026-05-14@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260521
+SUMMARY:Grad Fest: Photography
+DESCRIPTION:Nottingham Trent University\n\nCourses: BA Photography\n\nOffi
+ cial page: https://www.ntu.ac.uk/about-us/events/events/2026/5/grad-fest-
+ public-exhibition-photography\n\nCheck the official page before you trave
+ l. Listed on Posterday: https://posterday.com/
+LOCATION:Surface Gallery\, Southwell Road\, Nottingham
+URL:https://www.ntu.ac.uk/about-us/events/events/2026/5/grad-fest-public-e
+ xhibition-photography
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Grad Fest: Photography opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grad-fest-animation-filmmaking-2026-05-11@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260516
+SUMMARY:Grad Fest: Animation & Filmmaking
+DESCRIPTION:Nottingham Trent University\n\nCourses: Animation\, Filmmaking
+ \, Games Art (games show 13 May)\n\nOfficial page: https://www.ntu.ac.uk/
+ about-us/events/events/2026/5/grad-fest-public-exhibition-animation\n\nCh
+ eck the official page before you travel. Listed on Posterday: https://pos
+ terday.com/
+LOCATION:Design & Digital Arts Building\, Shakespeare Street\, Nottingham
+URL:https://www.ntu.ac.uk/about-us/events/events/2026/5/grad-fest-public-e
+ xhibition-animation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Grad Fest: Animation & Filmmaking opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grad-fest-costume-theatre-design-2026-05-20@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:Grad Fest: Costume & Theatre Design
+DESCRIPTION:Nottingham Trent University\n\nCourses: Costume Design & Const
+ ruction\, Design for Theatre & Live Performance\n\nOfficial page: https:/
+ /www.ntu.ac.uk/about-us/events/events/2026/5/grad-fest-public-exhibition-
+ costume-design-and-construction-and-design-for-theatre-and-live-performan
+ ce\n\nCheck the official page before you travel. Listed on Posterday: htt
+ ps://posterday.com/
+LOCATION:Nottingham Playhouse\, Wellington Circus
+URL:https://www.ntu.ac.uk/about-us/events/events/2026/5/grad-fest-public-e
+ xhibition-costume-design-and-construction-and-design-for-theatre-and-live
+ -performance
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Grad Fest: Costume & Theatre Design opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dot-dot-dot-graduate-festival-2026-06-01@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:DOT DOT DOT Graduate Festival
+DESCRIPTION:Coventry University\n\nCourses: Product Design\, Automotive & 
+ Transport Design\, Graphic Design\, Illustration\, Fine Art\, Fashion\n\n
+ Official page: https://www.coventry.ac.uk/covshowcase/\n\nCheck the offic
+ ial page before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Delia Derbyshire Building\, Coventry
+URL:https://www.coventry.ac.uk/covshowcase/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DOT DOT DOT Graduate Festival opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dmu-degree-show-2026-06-24@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260628
+SUMMARY:DMU Degree Show
+DESCRIPTION:De Montfort University\n\nCourses: Product Design\, Furniture\
+ , Design Engineering\, Interior Design\, Graphic Design\, Fashion\, Texti
+ les\, Fine Art\n\nOfficial page: https://www.dmu.ac.uk/arts-design-humani
+ ties/foc/degree-show.aspx\n\nCheck the official page before you travel. L
+ isted on Posterday: https://posterday.com/
+LOCATION:Bede Island\, Leicester
+URL:https://www.dmu.ac.uk/arts-design-humanities/foc/degree-show.aspx
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DMU Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inspired-festival-2026-06-09@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260609
+DTEND;VALUE=DATE:20260628
+SUMMARY:Inspired Festival
+DESCRIPTION:Birmingham City University\n\nCourses: Product & Furniture\, I
+ nterior Design\, Visual Communication\, Fashion\, Textiles\, Fine Art\, J
+ ewellery\n\nOfficial page: https://www.bcu.ac.uk/arts/inspired-festival\n
+ \nCheck the official page before you travel. Listed on Posterday: https:/
+ /posterday.com/
+LOCATION:Parkside\, Margaret Street and School of Jewellery\, Birmingham
+URL:https://www.bcu.ac.uk/arts/inspired-festival
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Inspired Festival opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gradex-creative-industries-degree-show-2026-05-29@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260607
+SUMMARY:GradEx Creative Industries Degree Show
+DESCRIPTION:Staffordshire University\n\nCourses: Graphic Design\, Illustra
+ tion\, Cartoon & Comic Arts\, Fine Art\, Fashion\, Textiles\, Animation\,
+  Photography\n\nOfficial page: https://www.staffslondon.ac.uk/events/degr
+ ee-show\n\nCheck the official page before you travel. Listed on Posterday
+ : https://posterday.com/
+LOCATION:Stoke-on-Trent campus
+URL:https://www.staffslondon.ac.uk/events/degree-show
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GradEx Creative Industries Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-degree-show-2026-06-06@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260614
+SUMMARY:2026 Degree Show
+DESCRIPTION:Hereford College of Arts\n\nCourses: Graphic & Media Design\, 
+ Illustration\, Fine Art\, Contemporary Design Crafts\, Textiles\n\nOffici
+ al page: https://www.hca.ac.uk/events/2026-degree-show\n\nCheck the offic
+ ial page before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:College Road Campus\, Hereford
+URL:https://www.hca.ac.uk/events/2026-degree-show
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:2026 Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-degree-show-made-it-2026-06-06@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260613
+SUMMARY:The Degree Show: Made It
+DESCRIPTION:University of Derby\n\nCourses: Art & Design\, Fashion\, Inter
+ ior Architecture\, Photography\, Film\, Theatre\n\nOfficial page: https:/
+ /www.derby.ac.uk/departments/school-of-humanities-law-creative-arts/creat
+ ive-arts-exhibitions/degree-show-2026/\n\nCheck the official page before 
+ you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Britannia Mill and Markeaton Street\, Derby
+URL:https://www.derby.ac.uk/departments/school-of-humanities-law-creative-
+ arts/creative-arts-exhibitions/degree-show-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Degree Show: Made It opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:school-of-creative-industries-degree-show-2026-06-05@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260620
+SUMMARY:School of Creative Industries Degree Show
+DESCRIPTION:University of Wolverhampton\n\nCourses: Fine Art\, Graphic Des
+ ign\, Illustration\, Photography\, Animation\, Game Design\, Film & TV\n\
+ nOfficial page: https://www.wlv.ac.uk/schools-and-institutes/faculty-of-a
+ rts-business-and-social-sciences/school-of-creative-industries/degree-sho
+ w\n\nCheck the official page before you travel. Listed on Posterday: http
+ s://posterday.com/
+LOCATION:George Wallis Building\, Molineux Street\, Wolverhampton WV1
+URL:https://www.wlv.ac.uk/schools-and-institutes/faculty-of-arts-business-
+ and-social-sciences/school-of-creative-industries/degree-show
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:School of Creative Industries Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:school-of-arts-degree-show-2026-05-22@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260528
+SUMMARY:School of Arts Degree Show
+DESCRIPTION:University of Worcester\n\nCourses: Fine Art\, Graphic Design\
+ , Illustration\, Game Art\, MA Creative Media\n\nOfficial page: https://w
+ ww.worcester.ac.uk/events/school-of-arts-degree-show-2026\n\nCheck the of
+ ficial page before you travel. Listed on Posterday: https://posterday.com
+ /
+LOCATION:The Art House\, Worcester
+URL:https://www.worcester.ac.uk/events/school-of-arts-degree-show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:School of Arts Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:university-of-northampton-degree-show-2026-2026-06-18@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260624
+SUMMARY:University of Northampton Degree Show 2026
+DESCRIPTION:University of Northampton\n\nCourses: Product Design\, Interio
+ r Architecture\, Graphic Communication\, Illustration\, Fashion\, Footwea
+ r & Accessories\, Fine Art\, Photography. Launch and fashion show 18 Jun\
+ n\nOfficial page: https://www.northampton.ac.uk/undergraduate/final-year-
+ degree-show/\n\nCheck the official page before you travel. Listed on Post
+ erday: https://posterday.com/
+LOCATION:Waterside Campus\, University Drive\, Northampton NN1
+URL:https://www.northampton.ac.uk/undergraduate/final-year-degree-show/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Northampton Degree Show 2026 opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-school-of-art-degree-show-2026-06-06@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260620
+SUMMARY:Manchester School of Art Degree Show
+DESCRIPTION:Manchester Metropolitan University\n\nCourses: Product Design 
+ & Craft\, Interior Design\, Graphic Design\, Illustration\, Fashion\, Fin
+ e Art\, Digital Arts\, Architecture\n\nOfficial page: https://degreeshow.
+ mmu.ac.uk/\n\nCheck the official page before you travel. Listed on Poster
+ day: https://posterday.com/
+LOCATION:Oxford Road\, Manchester
+URL:https://degreeshow.mmu.ac.uk/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Manchester School of Art Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-school-of-art-postgraduate-show-2026-09-29@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20261005
+SUMMARY:Manchester School of Art Postgraduate Show
+DESCRIPTION:Manchester Metropolitan University\n\nCourses: MA and MFA prog
+ rammes across art and design\n\nOfficial page: https://www.art.mmu.ac.uk/
+ mashow/\n\nCheck the official page before you travel. Listed on Posterday
+ : https://posterday.com/
+LOCATION:Oxford Road\, Manchester
+URL:https://www.art.mmu.ac.uk/mashow/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Manchester School of Art Postgraduate Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:salford-degree-show-2026-05-28@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:Salford Degree Show
+DESCRIPTION:University of Salford\n\nCourses: Graphic Design\, Fine Art\, 
+ Fashion\, Interior Design\, Photography\, Animation\, Games\, Film\, TV &
+  Stage Design\n\nOfficial page: https://www.salford.ac.uk/salford-school-
+ of-arts-media-and-creative-technology/awards-and-celebrations/salford-deg
+ ree-show\n\nCheck the official page before you travel. Listed on Posterda
+ y: https://posterday.com/
+LOCATION:New Adelphi Building\, Salford
+URL:https://www.salford.ac.uk/salford-school-of-arts-media-and-creative-te
+ chnology/awards-and-celebrations/salford-degree-show
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Salford Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liverpool-school-of-art-and-creative-industries-degree-show-2026-05-21
+ @posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260606
+SUMMARY:Liverpool School of Art and Creative Industries Degree Show
+DESCRIPTION:Liverpool John Moores University\n\nCourses: Graphic Design & 
+ Illustration\, Fine Art\, Fashion\, Interior Architecture\, Film\n\nOffic
+ ial page: https://www.ljmu.ac.uk/about-us/events/2026/5/21/liverpool-scho
+ ol-of-art-and-creative-industries-degree-show-2026\n\nCheck the official 
+ page before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:John Lennon Art and Design Building\, Liverpool
+URL:https://www.ljmu.ac.uk/about-us/events/2026/5/21/liverpool-school-of-a
+ rt-and-creative-industries-degree-show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Liverpool School of Art and Creative Industries Degree Show op
+ ens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:product-design-show-summit-2026-05-12@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260516
+SUMMARY:Product Design Show & Summit
+DESCRIPTION:Liverpool John Moores University\n\nCourses: Product Design En
+ gineering. Industry summit on 14 May\n\nOfficial page: https://cd-prod.lj
+ mu.ac.uk/about-us/faculties/school-of-engineering/product-design-engineer
+ ing-student-projects\n\nCheck the official page before you travel. Listed
+  on Posterday: https://posterday.com/
+LOCATION:James Parsons Building\, Byrom Street\, Liverpool
+URL:https://cd-prod.ljmu.ac.uk/about-us/faculties/school-of-engineering/pr
+ oduct-design-engineering-student-projects
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Product Design Show & Summit opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:future-now-festival-of-creativity-2026-04-01@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260801
+SUMMARY:Future Now Festival of Creativity
+DESCRIPTION:Sheffield Hallam University\n\nCourses: Product Design\, Inter
+ ior Architecture\, Graphic Design\, Illustration\, Fashion\, Fine Art\, J
+ ewellery\, Animation\, Games\n\nOfficial page: https://gallery.shu.ac.uk/
+ event/future-now-2026/\n\nCheck the official page before you travel. List
+ ed on Posterday: https://posterday.com/
+LOCATION:Venues across Sheffield city centre
+URL:https://gallery.shu.ac.uk/event/future-now-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Future Now Festival of Creativity opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bish-bash-bosh-2026-06-15@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260621
+SUMMARY:Bish Bash Bosh
+DESCRIPTION:Leeds Arts University\n\nCourses: Graphic Design\, Illustratio
+ n\, Fine Art\, Fashion\, Textiles\, Photography\, Animation\, Comics\n\nO
+ fficial page: https://leedsinspired.co.uk/events/bish-bash-bosh-leeds-art
+ s-university-degree-show-2026\n\nCheck the official page before you trave
+ l. Listed on Posterday: https://posterday.com/
+LOCATION:Blenheim Walk\, Leeds
+URL:https://leedsinspired.co.uk/events/bish-bash-bosh-leeds-arts-universit
+ y-degree-show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bish Bash Bosh opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hold-ba-fine-art-degree-show-2026-06-12@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260622
+SUMMARY:HOLD – BA Fine Art Degree Show
+DESCRIPTION:University of Leeds\n\nCourses: BA Fine Art. MA show in early 
+ September\n\nOfficial page: https://hold.leeds.ac.uk/about/\n\nCheck the 
+ official page before you travel. Listed on Posterday: https://posterday.c
+ om/
+LOCATION:School of Fine Art\, University Road\, Leeds
+URL:https://hold.leeds.ac.uk/about/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HOLD – BA Fine Art Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:end-of-year-show-art-design-fashion-2026-06-05@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260615
+SUMMARY:End of Year Show: Art\, Design & Fashion
+DESCRIPTION:Leeds Beckett University\n\nCourses: Graphic Arts & Design\, F
+ ine Art\, Fashion\, Interior Architecture\n\nOfficial page: https://www.l
+ eedsbeckett.ac.uk/events/end-of-year-shows/art-design-fashion-2026-openin
+ g-night/\n\nCheck the official page before you travel. Listed on Posterda
+ y: https://posterday.com/
+LOCATION:Broadcasting Place\, Leeds
+URL:https://www.leedsbeckett.ac.uk/events/end-of-year-shows/art-design-fas
+ hion-2026-opening-night/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:End of Year Show: Art\, Design & Fashion opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:york-st-john-degree-show-2026-06-04@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260611
+SUMMARY:York St John Degree Show
+DESCRIPTION:York St John University\n\nCourses: Illustration\, Fine Art\, 
+ Photography\n\nOfficial page: https://aestheticamagazine.com/?p=600768\n\
+ nCheck the official page before you travel. Listed on Posterday: https://
+ posterday.com/
+LOCATION:Lord Mayor's Walk\, York
+URL:https://aestheticamagazine.com/?p=600768
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:York St John Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reveal-3d-design-furniture-product-2026-06-19@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260703
+SUMMARY:REVEAL: 3D Design (Furniture & Product)
+DESCRIPTION:Northumbria University\n\nCourses: 3D Design (Furniture & Prod
+ uct)\, Design for Industry\, Interior Design\n\nOfficial page: https://co
+ rp.northumbria.ac.uk/about-us/news-events/events/2026/06/reveal-3d-design
+ ---furniture-and-product/\n\nCheck the official page before you travel. L
+ isted on Posterday: https://posterday.com/
+LOCATION:City Campus East\, Newcastle
+URL:https://corp.northumbria.ac.uk/about-us/news-events/events/2026/06/rev
+ eal-3d-design---furniture-and-product/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:REVEAL: 3D Design (Furniture & Product) opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reveal-fashion-and-graphic-design-2026-06-25@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:REVEAL: Fashion and Graphic Design
+DESCRIPTION:Northumbria University\n\nCourses: Fashion\, Fashion Communica
+ tion\, Graphic Design\n\nOfficial page: https://www.northumbria.ac.uk/abo
+ ut-us/news-events/events/2026/06/reveal-fashion-exhibition/\n\nCheck the 
+ official page before you travel. Listed on Posterday: https://posterday.c
+ om/
+LOCATION:City Campus East and Squires Workshops\, Newcastle
+URL:https://www.northumbria.ac.uk/about-us/news-events/events/2026/06/reve
+ al-fashion-exhibition/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:REVEAL: Fashion and Graphic Design opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ba-fine-art-degree-show-2026-05-23@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260607
+SUMMARY:BA Fine Art Degree Show
+DESCRIPTION:Newcastle University\n\nCourses: BA Fine Art\n\nOfficial page:
+  https://www.artrabbit.com/people/celinechoon/contributor?page=72\n\nChec
+ k the official page before you travel. Listed on Posterday: https://poste
+ rday.com/
+LOCATION:Hatton Gallery\, Newcastle upon Tyne
+URL:https://www.artrabbit.com/people/celinechoon/contributor?page=72
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:BA Fine Art Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:art-design-degree-shows-2026-06-06@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260613
+SUMMARY:Art & Design Degree Shows
+DESCRIPTION:University of Sunderland\n\nCourses: Fine Art\, Fashion\, Grap
+ hic Design\, Illustration\, Animation & Games Art\, Photography\n\nOffici
+ al page: https://www.sunderland.ac.uk/news/2026/degree-shows-2026-how-thi
+ s-partially-sighted-sunderland-artist-is-painting-the-world-through-their
+ -perspective\n\nCheck the official page before you travel. Listed on Post
+ erday: https://posterday.com/
+LOCATION:Priestman Building and National Glass Centre\, Sunderland
+URL:https://www.sunderland.ac.uk/news/2026/degree-shows-2026-how-this-part
+ ially-sighted-sunderland-artist-is-painting-the-world-through-their-persp
+ ective
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Art & Design Degree Shows opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:university-of-lancashire-degree-show-2026-06-11@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260627
+SUMMARY:University of Lancashire Degree Show
+DESCRIPTION:University of Lancashire (formerly UCLan)\n\nCourses: Fine Art
+ \, Photography\, Graphic Design\, Illustration\, Fashion\, Textile Design
+ \, Interior Design\, Animation\, Games Design\, Architecture\n\nOfficial 
+ page: https://degreeshow.uclan.ac.uk/faqs\n\nCheck the official page befo
+ re you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Hanover and Victoria Buildings\, Preston PR1
+URL:https://degreeshow.uclan.ac.uk/faqs
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Lancashire Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:university-of-lancashire-ma-degree-show-2026-09-04@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260921
+SUMMARY:University of Lancashire MA Degree Show
+DESCRIPTION:University of Lancashire (formerly UCLan)\n\nCourses: MA Fine 
+ Art\, Graphic Design\, Ceramics\, Children's Book Illustration\, Surface 
+ Pattern & Textiles\, Animation\, Games Design\n\nOfficial page: https://w
+ ww.creativelancashire.org/event/university-of-lancashire-ma-degree-show-2
+ 026\n\nCheck the official page before you travel. Listed on Posterday: ht
+ tps://posterday.com/
+LOCATION:Hanover and Victoria Buildings\, Preston PR1
+URL:https://www.creativelancashire.org/event/university-of-lancashire-ma-d
+ egree-show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:University of Lancashire MA Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:made-in-carlisle-2026-06-01@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260607
+SUMMARY:Made in Carlisle
+DESCRIPTION:University of Cumbria\n\nCourses: Fine Art\, Graphic Design\, 
+ Illustration\, Photography\, Film & TV\, Games Design\, Wildlife Media\n\
+ nOfficial page: https://news.cumbria.ac.uk/news/made-in-carlisle-artists-
+ celebrated-at-university-degree-show\n\nCheck the official page before yo
+ u travel. Listed on Posterday: https://posterday.com/
+LOCATION:Brampton Road campus\, Carlisle
+URL:https://news.cumbria.ac.uk/news/made-in-carlisle-artists-celebrated-at
+ -university-degree-show
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Made in Carlisle opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:expotees-creative-2026-05-12@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260513
+SUMMARY:ExpoTees Creative
+DESCRIPTION:Teesside University\n\nCourses: Concept Art\, Games\, Animatio
+ n and Visual Effects\n\nOfficial page: https://www.tees.ac.uk/schools/sce
+ dt/expotees/\n\nCheck the official page before you travel. Listed on Post
+ erday: https://posterday.com/
+LOCATION:Digital Life Building\, Middlesbrough TS1
+URL:https://www.tees.ac.uk/schools/scedt/expotees/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ExpoTees Creative opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:visual-arts-degree-show-2026-05-29@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260608
+SUMMARY:Visual Arts Degree Show
+DESCRIPTION:Liverpool Hope University\n\nCourses: Fine Art\, Graphic Desig
+ n\, Photography\, Fashion\, Film\, TV\, Performing Arts\n\nOfficial page:
+  https://www.hope.ac.uk/degreeshow/\n\nCheck the official page before you
+  travel. Listed on Posterday: https://posterday.com/
+LOCATION:Creative Campus\, Shaw Street\, Liverpool L6
+URL:https://www.hope.ac.uk/degreeshow/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Visual Arts Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:djcad-undergraduate-degree-show-2026-05-23@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260601
+SUMMARY:DJCAD Undergraduate Degree Show
+DESCRIPTION:University of Dundee\n\nCourses: Product Design\, Interior & E
+ nvironmental Design\, Graphic Design\, Illustration\, Fine Art\, Jeweller
+ y\, Textiles\, Animation\n\nOfficial page: https://www.craftscotland.org/
+ journal/article/degree-shows-2026\n\nCheck the official page before you t
+ ravel. Listed on Posterday: https://posterday.com/
+LOCATION:Perth Road\, Dundee
+URL:https://www.craftscotland.org/journal/article/degree-shows-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DJCAD Undergraduate Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gsa-degree-show-2026-05-29@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260608
+SUMMARY:GSA Degree Show
+DESCRIPTION:The Glasgow School of Art\n\nCourses: Product Design\, Interio
+ r Design\, Communication Design\, Fashion\, Textiles\, Silversmithing & J
+ ewellery\, Fine Art\, Architecture\n\nOfficial page: https://gsamediacent
+ re.co.uk/the-glasgow-school-of-art-degree-show-2026-opens-launching-a-new
+ -generation-of-creative-talent-to-boost-glasgows-creative-community-and-e
+ conomy/\n\nCheck the official page before you travel. Listed on Posterday
+ : https://posterday.com/
+LOCATION:Reid & Stow Buildings\, Glasgow
+URL:https://gsamediacentre.co.uk/the-glasgow-school-of-art-degree-show-202
+ 6-opens-launching-a-new-generation-of-creative-talent-to-boost-glasgows-c
+ reative-community-and-economy/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GSA Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gsa-mfa-degree-show-2026-06-13@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260622
+SUMMARY:GSA MFA Degree Show
+DESCRIPTION:The Glasgow School of Art\n\nCourses: Master of Fine Art\n\nOf
+ ficial page: https://gsamediacentre.co.uk/the-glasgow-school-of-arts-pres
+ tigious-mfa-2026-opens-bold-new-works-from-fifty-one-international-artist
+ s-provide-glimpse-of-emerging-talents-of-the-future/\n\nCheck the officia
+ l page before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Stow Building\, Glasgow
+URL:https://gsamediacentre.co.uk/the-glasgow-school-of-arts-prestigious-mf
+ a-2026-opens-bold-new-works-from-fifty-one-international-artists-provide-
+ glimpse-of-emerging-talents-of-the-future/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GSA MFA Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eca-graduate-show-2026-05-29@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260606
+SUMMARY:ECA Graduate Show
+DESCRIPTION:Edinburgh College of Art\n\nCourses: Product Design\, Interior
+  Design\, Graphic Design\, Illustration\, Fashion\, Textiles\, Jewellery\
+ , Fine Art\, Performance Costume\n\nOfficial page: https://www.eca.ed.ac.
+ uk/event/eca-graduate-show-2026\n\nCheck the official page before you tra
+ vel. Listed on Posterday: https://posterday.com/
+LOCATION:Lauriston Place\, Edinburgh
+URL:https://www.eca.ed.ac.uk/event/eca-graduate-show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ECA Graduate Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gray-s-degree-show-2026-06-05@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260615
+SUMMARY:Gray's Degree Show
+DESCRIPTION:Gray's School of Art\, Robert Gordon University\n\nCourses: Pr
+ oduct\, Ceramics & Jewellery\, Communication Design\, Fashion & Textiles\
+ , Fine Art\n\nOfficial page: https://www.craftscotland.org/journal/articl
+ e/degree-shows-2026\n\nCheck the official page before you travel. Listed 
+ on Posterday: https://posterday.com/
+LOCATION:Garthdee\, Aberdeen
+URL:https://www.craftscotland.org/journal/article/degree-shows-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gray's Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:edinburgh-napier-degree-show-2026-05-29@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260606
+SUMMARY:Edinburgh Napier Degree Show
+DESCRIPTION:Edinburgh Napier University\n\nCourses: Design and visual arts
+ \, undergraduate and postgraduate\n\nOfficial page: https://www.napier.ac
+ .uk/about-us/our-schools/school-of-arts-and-creative-industries/degree-sh
+ ow\n\nCheck the official page before you travel. Listed on Posterday: htt
+ ps://posterday.com/
+LOCATION:Merchiston campus\, 10 Colinton Road\, Edinburgh
+URL:https://www.napier.ac.uk/about-us/our-schools/school-of-arts-and-creat
+ ive-industries/degree-show
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Edinburgh Napier Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:school-of-textiles-design-degree-show-2026-05-23@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260531
+SUMMARY:School of Textiles & Design Degree Show
+DESCRIPTION:Heriot-Watt University\n\nCourses: Fashion\, Design for Textil
+ es\, Fashion Technology\, Interior Architecture & Design\, Communication 
+ Design. Fashion shows on opening day\n\nOfficial page: https://hw.ac.uk/a
+ bout/our-schools/textiles-and-design/showcase\n\nCheck the official page 
+ before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:High Mill\, Scottish Borders Campus\, Galashiels
+URL:https://hw.ac.uk/about/our-schools/textiles-and-design/showcase
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:School of Textiles & Design Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:heriot-watt-masters-degree-show-2026-08-06@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260808
+SUMMARY:Heriot-Watt Masters Degree Show
+DESCRIPTION:Heriot-Watt University\n\nCourses: Postgraduate design\, fashi
+ on and textiles\n\nOfficial page: https://hw.ac.uk/about/our-schools/text
+ iles-and-design/showcase\n\nCheck the official page before you travel. Li
+ sted on Posterday: https://posterday.com/
+LOCATION:Scottish Borders Campus\, Galashiels
+URL:https://hw.ac.uk/about/our-schools/textiles-and-design/showcase
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Heriot-Watt Masters Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:abertay-digital-graduate-show-2026-05-14@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260517
+SUMMARY:Abertay Digital Graduate Show
+DESCRIPTION:Abertay University\n\nCourses: Game Design\, Computer Arts\, g
+ ames programming\, animation\, UI/UX\, VR/AR\n\nOfficial page: https://ww
+ w.abertay.ac.uk/news/2026/abertay-digital-graduate-show-marks-20-years-wi
+ th-biggest-ever-event/\n\nCheck the official page before you travel. List
+ ed on Posterday: https://posterday.com/
+LOCATION:Kydd Building\, Bell Street\, Dundee
+URL:https://www.abertay.ac.uk/news/2026/abertay-digital-graduate-show-mark
+ s-20-years-with-biggest-ever-event/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abertay Digital Graduate Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:moray-school-of-art-degree-show-2026-06-05@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260613
+SUMMARY:Moray School of Art Degree Show
+DESCRIPTION:UHI Moray\n\nCourses: Fine Art: painting\, sculpture\, photogr
+ aphy\, textiles\, animation\, installation. Opening 4 Jun\n\nOfficial pag
+ e: https://www.moray.uhi.ac.uk/events/degree-show-and-student-exhibition.
+ html\n\nCheck the official page before you travel. Listed on Posterday: h
+ ttps://posterday.com/
+LOCATION:Moray Street Campus\, Elgin IV30
+URL:https://www.moray.uhi.ac.uk/events/degree-show-and-student-exhibition.
+ html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Moray School of Art Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:djcad-masters-show-2026-08-22@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260831
+SUMMARY:DJCAD Masters Show
+DESCRIPTION:University of Dundee\n\nCourses: Product Design\, Communicatio
+ n Design\, Fine Art\, Animation & VFX\, Medical Art\, Design for Business
+ \, Curatorial Practice\n\nOfficial page: https://www.dundee.ac.uk/masters
+ -showcase/2026\n\nCheck the official page before you travel. Listed on Po
+ sterday: https://posterday.com/
+LOCATION:13 Perth Road\, Dundee
+URL:https://www.dundee.ac.uk/masters-showcase/2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DJCAD Masters Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-college-of-art-summer-degree-shows-2026-05-16@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260606
+SUMMARY:Swansea College of Art Summer Degree Shows
+DESCRIPTION:University of Wales Trinity Saint David\n\nCourses: Graphic De
+ sign\, Illustration\, Fine Art\, Photography\, Film\, Design Crafts\, Sur
+ face Pattern & Textiles\, Automotive Design\n\nOfficial page: https://www
+ .uwtsd.ac.uk/events/swansea-college-art-summer-degree-shows-2026\n\nCheck
+  the official page before you travel. Listed on Posterday: https://poster
+ day.com/
+LOCATION:Swansea College of Art\, De La Beche Street\, Swansea
+URL:https://www.uwtsd.ac.uk/events/swansea-college-art-summer-degree-shows
+ -2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Swansea College of Art Summer Degree Shows opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:belfast-school-of-art-graduate-showcase-2026-06-06@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260622
+SUMMARY:Belfast School of Art Graduate Showcase
+DESCRIPTION:Ulster University\n\nCourses: Product Design\, Ceramics\, Silv
+ ersmithing & Jewellery\, Graphic Design\, Fine Art\, Textiles & Fashion\,
+  Photography\n\nOfficial page: https://www.ulster.ac.uk/news/2026/june/be
+ lfast-school-of-art-graduate-showcase-2026\n\nCheck the official page bef
+ ore you travel. Listed on Posterday: https://posterday.com/
+LOCATION:York Street\, Belfast
+URL:https://www.ulster.ac.uk/news/2026/june/belfast-school-of-art-graduate
+ -showcase-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Belfast School of Art Graduate Showcase opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prologue-interim-mfa-exhibition-2026-01-09@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260109
+DTEND;VALUE=DATE:20260129
+SUMMARY:Prologue: Interim MFA Exhibition
+DESCRIPTION:Belfast School of Art\, Ulster University\n\nCourses: MFA Fine
+  Art\, shown in two parts\n\nOfficial page: https://www.ulster.ac.uk/ulst
+ erpresents/whats-on/2025-26/prologue-interim-mfa-exhibition\n\nCheck the 
+ official page before you travel. Listed on Posterday: https://posterday.c
+ om/
+LOCATION:Art Gallery\, Belfast campus\, York Street\, Belfast
+URL:https://www.ulster.ac.uk/ulsterpresents/whats-on/2025-26/prologue-inte
+ rim-mfa-exhibition
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prologue: Interim MFA Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beneath-the-surface-mfa-photography-2026-06-04@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260724
+SUMMARY:Beneath The Surface: MFA Photography
+DESCRIPTION:Belfast School of Art\, Ulster University\n\nCourses: MFA Phot
+ ography. Part of Belfast Photo Festival\n\nOfficial page: https://www.bel
+ fastphotofestival.com/beneath-the-surface-ulster-university-mfa-photograp
+ hy-2026\n\nCheck the official page before you travel. Listed on Posterday
+ : https://posterday.com/
+LOCATION:Belfast Exposed\, 23 Donegall Street\, Belfast
+URL:https://www.belfastphotofestival.com/beneath-the-surface-ulster-univer
+ sity-mfa-photography-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Beneath The Surface: MFA Photography opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:risd-grad-show-2026-05-21@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260531
+SUMMARY:RISD Grad Show
+DESCRIPTION:Rhode Island School of Design\n\nCourses: All 19 graduate prog
+ rammes: Industrial Design\, Furniture\, Interior Architecture\, Graphic D
+ esign\, Illustration\, Painting\, Photography\, Sculpture\, Ceramics\, Gl
+ ass\, Jewelry + Metalsmithing\, Textiles\, Architecture\n\nOfficial page:
+  https://www.risd.edu/news/for-press/press-releases/risd-grad-show-2026-o
+ pen-rhode-island-convention-center-may-21\n\nCheck the official page befo
+ re you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Rhode Island Convention Center\, Halls C & D\, Providence\, RI
+URL:https://www.risd.edu/news/for-press/press-releases/risd-grad-show-2026
+ -open-rhode-island-convention-center-may-21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RISD Grad Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pratt-shows-2026-02-16@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260519
+SUMMARY:Pratt Shows
+DESCRIPTION:Pratt Institute\n\nCourses: 30+ fields: Industrial Design\, In
+ terior Design\, Communications Design\, Fashion\, Painting\, Sculpture\, 
+ Photography\, Jewelry\, Film\, Digital Arts and Animation\, Game Arts\n\n
+ Official page: https://www.pratt.edu/pratt-shows/pratt-shows-2026/\n\nChe
+ ck the official page before you travel. Listed on Posterday: https://post
+ erday.com/
+LOCATION:200 Willoughby Avenue\, Brooklyn\, NY
+URL:https://www.pratt.edu/pratt-shows/pratt-shows-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pratt Shows opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parsons-end-of-year-exhibition-2026-05-15@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260520
+SUMMARY:Parsons End of Year Exhibition
+DESCRIPTION:Parsons School of Design\, The New School\n\nCourses: Interior
+ \, product\, industrial\, lighting and architectural design (BFA\, MFA\, 
+ MArch)\n\nOfficial page: https://nycxdesign.org/events/parsons-end-of-yea
+ r-student-exhibition\n\nCheck the official page before you travel. Listed
+  on Posterday: https://posterday.com/
+LOCATION:25 East 13th Street\, Manhattan\, New York
+URL:https://nycxdesign.org/events/parsons-end-of-year-student-exhibition
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parsons End of Year Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sva-shows-2026-04-16@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260523
+SUMMARY:SVA Shows
+DESCRIPTION:School of Visual Arts\n\nCourses: MFA Fine Arts\, MFA Products
+  of Design\, MFA Illustration\, MFA Design for Social Innovation\, BFA De
+ sign\, Illustration\, Photography and Animation\n\nOfficial page: https:/
+ /www.e-flux.com/announcements/6784233/2026-sva-shows\n\nCheck the officia
+ l page before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:SVA Chelsea Gallery\, 601 West 26th Street\, Manhattan\, New York
+URL:https://www.e-flux.com/announcements/6784233/2026-sva-shows
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SVA Shows opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cranbrook-graduate-degree-exhibition-2026-04-12@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260511
+SUMMARY:Cranbrook Graduate Degree Exhibition
+DESCRIPTION:Cranbrook Academy of Art\n\nCourses: MFA and MArch: 3D Design\
+ , 2D Design\, Architecture\, Ceramics\, Fiber\, Metalsmithing\, Painting\
+ , Photography\, Print Media\, Sculpture\n\nOfficial page: https://cranbro
+ okartmuseum.org/exhibition/2026-graduate-degree-exhibition-of-cranbrook-a
+ cademy-of-art/\n\nCheck the official page before you travel. Listed on Po
+ sterday: https://posterday.com/
+LOCATION:Cranbrook Art Museum\, 39221 Woodward Avenue\, Bloomfield Hills\,
+  MI
+URL:https://cranbrookartmuseum.org/exhibition/2026-graduate-degree-exhibit
+ ion-of-cranbrook-academy-of-art/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cranbrook Graduate Degree Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:artcenter-spring-grad-show-2026-05-02@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260503
+SUMMARY:ArtCenter Spring Grad Show
+DESCRIPTION:ArtCenter College of Design\n\nCourses: Product\, Transportati
+ on\, Interaction\, Graphic and Spatial Experience Design\, Illustration\,
+  Film\, Photography\, Fine Art\, Game Design\, Furniture and Lighting\n\n
+ Official page: https://www.artcenter.edu/connect/events/sp26-grad-show.ht
+ ml\n\nCheck the official page before you travel. Listed on Posterday: htt
+ ps://posterday.com/
+LOCATION:Pasadena Convention Center\, 300 East Green Street\, Pasadena\, C
+ A
+URL:https://www.artcenter.edu/connect/events/sp26-grad-show.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ArtCenter Spring Grad Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saic-graduate-exhibition-2026-05-08@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260521
+SUMMARY:SAIC Graduate Exhibition
+DESCRIPTION:School of the Art Institute of Chicago\n\nCourses: MFA\, MDes 
+ and MArch: Designed Objects\, Fashion\, Visual Communication Design\, Int
+ erior Architecture\, Painting\, Sculpture\, Photography\, Ceramics\, Fibe
+ r\, Film and Animation\n\nOfficial page: https://web.saic.edu/gradshow202
+ 6/\n\nCheck the official page before you travel. Listed on Posterday: htt
+ ps://posterday.com/
+LOCATION:SAIC Galleries\, 33 East Washington Street\, Chicago\, IL
+URL:https://web.saic.edu/gradshow2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SAIC Graduate Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saic-undergraduate-exhibition-2026-04-03@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260412
+SUMMARY:SAIC Undergraduate Exhibition
+DESCRIPTION:School of the Art Institute of Chicago\n\nCourses: BFA work fr
+ om across the school\n\nOfficial page: https://web.saic.edu/shows/\n\nChe
+ ck the official page before you travel. Listed on Posterday: https://post
+ erday.com/
+LOCATION:SAIC Galleries\, 33 East Washington Street\, Chicago\, IL
+URL:https://web.saic.edu/shows/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SAIC Undergraduate Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mica-artwalk-commencement-exhibition-2026-05-15@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260519
+SUMMARY:MICA ArtWalk Commencement Exhibition
+DESCRIPTION:Maryland Institute College of Art\n\nCourses: The whole underg
+ raduate class: Graphic Design\, Illustration\, Product Design\, Painting\
+ , Sculpture\, Animation\, Film\, Fiber\, Ceramics\n\nOfficial page: https
+ ://www.mica.edu/events-exhibitions/past-exhibitions/details/2026-annual-a
+ rtwalk-commencement-exhibition/\n\nCheck the official page before you tra
+ vel. Listed on Posterday: https://posterday.com/
+LOCATION:MICA campus\, 1300 West Mount Royal Avenue\, Baltimore\, MD
+URL:https://www.mica.edu/events-exhibitions/past-exhibitions/details/2026-
+ annual-artwalk-commencement-exhibition/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MICA ArtWalk Commencement Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cca-all-campus-graduation-exhibition-2026-05-15@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:CCA All-Campus Graduation Exhibition
+DESCRIPTION:California College of the Arts\n\nCourses: Industrial\, Intera
+ ction\, Interior and Communication Design\, Fashion\, Illustration\, Arch
+ itecture\, MFA Design\n\nOfficial page: https://2026.cca.edu/thesis/all-c
+ ampus-graduation-exhibition/\n\nCheck the official page before you travel
+ . Listed on Posterday: https://posterday.com/
+LOCATION:CCA San Francisco campus\, 145 Hooper Street\, San Francisco\, CA
+URL:https://2026.cca.edu/thesis/all-campus-graduation-exhibition/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CCA All-Campus Graduation Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gradex-2026-05-06@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260511
+SUMMARY:GradEx
+DESCRIPTION:OCAD University\n\nCourses: Every undergraduate programme: Ind
+ ustrial Design\, Graphic Design\, Illustration\, Environmental Design\, P
+ ainting\, Sculpture\, Photography\, Game Design\n\nOfficial page: https:/
+ /www.ocadu.ca/events-and-exhibitions/gradex-111\n\nCheck the official pag
+ e before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:100 McCaul Street\, Toronto\, ON
+URL:https://www.ocadu.ca/events-and-exhibitions/gradex-111
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GradEx opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-show-2026-05-13@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260528
+SUMMARY:The Show
+DESCRIPTION:Emily Carr University of Art + Design\n\nCourses: Fine Arts\, 
+ Media Arts and Design: industrial and interaction design\, communication 
+ design\, animation\, film\, painting\, sculpture\n\nOfficial page: https:
+ //ecuad.ca/ecu-event/the-show-2026/\n\nCheck the official page before you
+  travel. Listed on Posterday: https://posterday.com/
+LOCATION:Emily Carr University campus\, Great Northern Way\, Vancouver\, B
+ C
+URL:https://ecuad.ca/ecu-event/the-show-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gradx-2026-05-29@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260605
+SUMMARY:GradX
+DESCRIPTION:TU Dublin\n\nCourses: Product Design\, Interior and Furniture 
+ Design\, Visual Communication\, Fine Art\, Photography\, Film\, Game Desi
+ gn\n\nOfficial page: https://www.tudublin.ie/explore/news/tu-dublin-celeb
+ rates-emerging-creative-talent-at-gradx-2026.php\n\nCheck the official pa
+ ge before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:East Quad\, TU Dublin Grangegorman\, Dublin 7
+URL:https://www.tudublin.ie/explore/news/tu-dublin-celebrates-emerging-cre
+ ative-talent-at-gradx-2026.php
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GradX opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dae-graduation-show-2026-10-17@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261026
+SUMMARY:DAE Graduation Show
+DESCRIPTION:Design Academy Eindhoven\n\nCourses: 200+ BA and MA design gra
+ duation projects\n\nOfficial page: https://ddw.nl/en/programme/design-aca
+ demy-eindhoven-graduation-show-2026\n\nCheck the official page before you
+  travel. Listed on Posterday: https://posterday.com/
+LOCATION:Professor Doctor Dorgelolaan 2\, Eindhoven
+URL:https://ddw.nl/en/programme/design-academy-eindhoven-graduation-show-2
+ 026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DAE Graduation Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rietveld-graduation-show-2026-07-01@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260706
+SUMMARY:Rietveld Graduation Show
+DESCRIPTION:Gerrit Rietveld Academie\n\nCourses: Graphic Design\, Fashion\
+ , Jewellery\, Ceramics\, Textile\, Designlab\, Fine Arts\, Photography\, 
+ Film\n\nOfficial page: https://rietveldacademie.nl/en/page/36988/graduati
+ on-show-2026\n\nCheck the official page before you travel. Listed on Post
+ erday: https://posterday.com/
+LOCATION:Fred. Roeskestraat 96\, Amsterdam
+URL:https://rietveldacademie.nl/en/page/36988/graduation-show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rietveld Graduation Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sandberg-instituut-graduation-2026-06-10@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260615
+SUMMARY:Sandberg Instituut Graduation
+DESCRIPTION:Sandberg Instituut (Rietveld masters)\n\nCourses: MA Design\, 
+ Fine Arts\, Studio for Immediate Spaces\, Dirty Art Department\n\nOfficia
+ l page: https://dutchdesigndaily.com/stories/sandberg-instituut-graduatio
+ n-show-2026/\n\nCheck the official page before you travel. Listed on Post
+ erday: https://posterday.com/
+LOCATION:Venues across Amsterdam
+URL:https://dutchdesigndaily.com/stories/sandberg-instituut-graduation-sho
+ w-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sandberg Instituut Graduation opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kabk-graduation-show-2026-07-02@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260708
+SUMMARY:KABK Graduation Show
+DESCRIPTION:Royal Academy of Art\, The Hague\n\nCourses: Graphic Design\, 
+ Interior Architecture & Furniture\, Textile & Fashion\, Photography\, Fin
+ e Arts\, ArtScience\, MA Industrial Design\, MA Type and Media\n\nOfficia
+ l page: https://www.kabk.nl/en/events/graduation-show-2026\n\nCheck the o
+ fficial page before you travel. Listed on Posterday: https://posterday.co
+ m/
+LOCATION:Prinsessegracht 4\, The Hague
+URL:https://www.kabk.nl/en/events/graduation-show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KABK Graduation Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wdka-graduation-show-2026-06-19@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260713
+SUMMARY:WdKA Graduation Show
+DESCRIPTION:Willem de Kooning Academy and Piet Zwart Institute\n\nCourses:
+  Product\, Spatial\, Graphic and Fashion Design\, Illustration\, Animatio
+ n\, Fine Art & Photography\, and Piet Zwart masters\n\nOfficial page: htt
+ ps://www.wdka.nl/news-events/graduation-show-2026\n\nCheck the official p
+ age before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Venues across Rotterdam
+URL:https://www.wdka.nl/news-events/graduation-show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:WdKA Graduation Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:antwerp-fashion-show-expo-2026-06-05@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260607
+SUMMARY:Antwerp Fashion SHOW + EXPO
+DESCRIPTION:Royal Academy of Fine Arts Antwerp\n\nCourses: Fashion\, all y
+ ears\, with the Master collections\n\nOfficial page: https://ap-arts.be/e
+ n/event/show-expo-2026\n\nCheck the official page before you travel. List
+ ed on Posterday: https://posterday.com/
+LOCATION:Waagnatie\, Rijnkaai 150\, Antwerp
+URL:https://ap-arts.be/en/event/show-expo-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Antwerp Fashion SHOW + EXPO opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:udk-rundgang-2026-07-17@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260720
+SUMMARY:UdK Rundgang
+DESCRIPTION:Berlin University of the Arts (UdK)\n\nCourses: Product and Fa
+ shion Design\, Visual Communication\, Fine Art\, Architecture\, Media\, P
+ erforming Arts\n\nOfficial page: https://www.udk-berlin.de/en/rundgang/\n
+ \nCheck the official page before you travel. Listed on Posterday: https:/
+ /posterday.com/
+LOCATION:Hardenbergstraße 33\, Berlin
+URL:https://www.udk-berlin.de/en/rundgang/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UdK Rundgang opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wei-ensee-rundgang-2026-07-11@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260713
+SUMMARY:Weißensee Rundgang
+DESCRIPTION:weißensee kunsthochschule berlin\n\nCourses: Product Design\,
+  Fashion Design\, Textile and Material Design\, Visual Communication\, Pa
+ inting\, Sculpture\, Stage and Costume Design\n\nOfficial page: https://k
+ h-berlin.de/rundgang\n\nCheck the official page before you travel. Listed
+  on Posterday: https://posterday.com/
+LOCATION:Bühringstraße 20\, Berlin
+URL:https://kh-berlin.de/rundgang
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Weißensee Rundgang opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:burg-jahresausstellung-2026-07-18@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260720
+SUMMARY:Burg Jahresausstellung
+DESCRIPTION:Burg Giebichenstein University of Art and Design Halle\n\nCour
+ ses: Industrial Design\, Interior Architecture\, Communication Design\, F
+ ashion\, Textiles\, Ceramics and Glass\, Jewellery\, Painting\, Sculpture
+ \n\nOfficial page: https://www.burg-halle.de/en/university/hochschulkultu
+ r/annual-exhibition\n\nCheck the official page before you travel. Listed 
+ on Posterday: https://posterday.com/
+LOCATION:Campus Design\, Neuwerk 7\, Halle (Saale)
+URL:https://www.burg-halle.de/en/university/hochschulkultur/annual-exhibit
+ ion
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Burg Jahresausstellung opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecal-diplomas-2026-10-30@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261205
+SUMMARY:ECAL Diplomas
+DESCRIPTION:ECAL / École cantonale d'art de Lausanne\n\nCourses: Industri
+ al Design\, Graphic Design\, Media & Interaction Design\, Photography\, F
+ ine Arts\, Type Design\, Cinema\n\nOfficial page: https://ecal.ch/en/feed
+ /events/1915/exhibition-ecal-diplomas-2026/\n\nCheck the official page be
+ fore you travel. Listed on Posterday: https://posterday.com/
+LOCATION:ECAL\, Avenue du Temple 5\, Renens
+URL:https://ecal.ch/en/feed/events/1915/exhibition-ecal-diplomas-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ECAL Diplomas opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zhdk-diplomas-2026-06-12@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260627
+SUMMARY:ZHdK Diplomas
+DESCRIPTION:Zurich University of the Arts (ZHdK)\n\nCourses: Industrial De
+ sign\, Interaction Design\, Visual Communication\, Game Design\, Cast/Aud
+ iovisual Media\, BA and MA Fine Arts\n\nOfficial page: https://design.zhd
+ k.ch/en/diploma-2026/\n\nCheck the official page before you travel. Liste
+ d on Posterday: https://posterday.com/
+LOCATION:Toni-Areal\, Pfingstweidstrasse 96\, Zürich
+URL:https://design.zhdk.ch/en/diploma-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ZHdK Diplomas opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beaux-arts-de-paris-graduates-2026-2026-12-16@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20270208
+SUMMARY:Beaux-Arts de Paris Graduates 2026
+DESCRIPTION:Beaux-Arts de Paris\n\nCourses: Painting\, sculpture\, drawing
+ \, installation\, video\, photography and performance by about 120 gradua
+ tes\n\nOfficial page: https://beauxartsparis.fr/sites/default/files/2026-
+ 06/20260624_CP_rdv_2026-2027_BA_def.pdf\n\nCheck the official page before
+  you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Palais des Beaux-Arts\, 13 quai Malaquais\, Paris
+URL:https://beauxartsparis.fr/sites/default/files/2026-06/20260624_CP_rdv_
+ 2026-2027_BA_def.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Beaux-Arts de Paris Graduates 2026 opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:royal-danish-academy-graduate-exhibition-2026-06-10@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260613
+SUMMARY:Royal Danish Academy Graduate Exhibition
+DESCRIPTION:Royal Danish Academy\, Architecture and Design\n\nCourses: 250
+ + projects in furniture\, product\, fashion\, textile\, games and archite
+ cture\n\nOfficial page: https://www.3daysofdesign.dk/event/royal-danish-a
+ cademy-graduate-exhibition-76702\n\nCheck the official page before you tr
+ avel. Listed on Posterday: https://posterday.com/
+LOCATION:Danneskiold-Samsøes Allé 51\, Holmen\, Copenhagen
+URL:https://www.3daysofdesign.dk/event/royal-danish-academy-graduate-exhib
+ ition-76702
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Royal Danish Academy Graduate Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:afgang-mfa-degree-show-2026-05-29@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260810
+SUMMARY:Afgang MFA Degree Show
+DESCRIPTION:Royal Danish Academy of Fine Arts\n\nCourses: MFA: painting\, 
+ sculpture\, photography\, video\, sound and performance\n\nOfficial page:
+  https://kunsthalcharlottenborg.dk/en/exhibitions/afgang-2026/\n\nCheck t
+ he official page before you travel. Listed on Posterday: https://posterda
+ y.com/
+LOCATION:Kunsthal Charlottenborg\, Nyhavn 2\, Copenhagen
+URL:https://kunsthalcharlottenborg.dk/en/exhibitions/afgang-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Afgang MFA Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:konstfack-degree-exhibition-2026-05-13@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260525
+SUMMARY:Konstfack Degree Exhibition
+DESCRIPTION:Konstfack University of Arts\, Crafts and Design\n\nCourses: I
+ ndustrial Design\, Interior Architecture and Furniture\, Graphic Design a
+ nd Illustration\, Textiles\, Ceramics and Glass\, Jewellery\, Fine Art\n\
+ nOfficial page: https://konstfack2026.se/en/\n\nCheck the official page b
+ efore you travel. Listed on Posterday: https://posterday.com/
+LOCATION:LM Ericssons väg 14\, Stockholm
+URL:https://konstfack2026.se/en/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Konstfack Degree Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdk-valand-graduation-2026-05-16@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260601
+SUMMARY:HDK-Valand Graduation
+DESCRIPTION:HDK-Valand\, University of Gothenburg\n\nCourses: MFA Fine Art
+ \n\nOfficial page: https://www.gu.se/en/event/graduation-2026-a-temporary
+ -constellation\n\nCheck the official page before you travel. Listed on Po
+ sterday: https://posterday.com/
+LOCATION:Göteborgs konsthall\, Vasagatan 50\, Gothenburg
+URL:https://www.gu.se/en/event/graduation-2026-a-temporary-constellation
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HDK-Valand Graduation opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aalto-arts-grad-show-2026-09-03@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20261008
+SUMMARY:Aalto ARTS Grad Show
+DESCRIPTION:Aalto University School of Arts\, Design and Architecture\n\nC
+ ourses: Collaborative and Industrial Design\, Fashion and Textiles\, Visu
+ al Communication\, Game Design\, Animation\, Costume Design\, Film\, Arch
+ itecture\n\nOfficial page: https://www.aalto.fi/en/aalto-arts-grad-show-2
+ 026\n\nCheck the official page before you travel. Listed on Posterday: ht
+ tps://posterday.com/
+LOCATION:Väre building\, Otaniementie 14\, Espoo
+URL:https://www.aalto.fi/en/aalto-arts-grad-show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aalto ARTS Grad Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vca-art-grad-show-2026-11-27@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261204
+SUMMARY:VCA Art Grad Show
+DESCRIPTION:Victorian College of the Arts\, University of Melbourne\n\nCou
+ rses: Painting\, Sculpture\, Photography\, Drawing and Printmaking\, Hono
+ urs\, Master of Contemporary Art\n\nOfficial page: https://events.humanit
+ ix.com/2026-vca-art-grad-show-opening\n\nCheck the official page before y
+ ou travel. Listed on Posterday: https://posterday.com/
+LOCATION:VCA Southbank campus\, Melbourne
+URL:https://events.humanitix.com/2026-vca-art-grad-show-opening
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VCA Art Grad Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mada-now-2026-11-19@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261204
+SUMMARY:MADA Now
+DESCRIPTION:Monash Art\, Design and Architecture\, Monash University\n\nCo
+ urses: 800+ graduates in design\, fine art and architecture\n\nOfficial p
+ age: https://www.monash.edu/about/events/mada-now-2026\n\nCheck the offic
+ ial page before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Caulfield campus\, Melbourne
+URL:https://www.monash.edu/about/events/mada-now-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MADA Now opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rmit-design-graduate-exhibitions-2026-11-12@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261120
+SUMMARY:RMIT Design Graduate Exhibitions
+DESCRIPTION:RMIT University School of Design\n\nCourses: Industrial Design
+ \, Graphic Design\, Communication Design\, Digital Design\, Animation\, G
+ ames\n\nOfficial page: https://www.rmit.edu.au/events/graduate-exhibition
+ s/design-exhibitions\n\nCheck the official page before you travel. Listed
+  on Posterday: https://posterday.com/
+LOCATION:RMIT City campus\, 124 La Trobe Street\, Melbourne
+URL:https://www.rmit.edu.au/events/graduate-exhibitions/design-exhibitions
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:RMIT Design Graduate Exhibitions opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-annual-2026-12-07@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261214
+SUMMARY:The Annual
+DESCRIPTION:UNSW School of Art & Design\n\nCourses: 160 graduates: object 
+ and furniture design\, fashion\, textiles\, jewellery\, ceramics\, graphi
+ cs\, animation\, game art\, painting\, sculpture\, photography\n\nOfficia
+ l page: https://annual.artdesign.unsw.edu.au/\n\nCheck the official page 
+ before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:UNSW Paddington campus\, Sydney
+URL:https://annual.artdesign.unsw.edu.au/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Annual opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:national-art-school-grad-show-2026-12-04@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261214
+SUMMARY:National Art School Grad Show
+DESCRIPTION:National Art School\n\nCourses: BFA: ceramics\, drawing\, pain
+ ting\, photomedia\, printmaking and sculpture\n\nOfficial page: https://n
+ as.edu.au/current-and-forthcoming-program/\n\nCheck the official page bef
+ ore you travel. Listed on Posterday: https://posterday.com/
+LOCATION:NAS Gallery\, Forbes Street\, Darlinghurst\, Sydney
+URL:https://nas.edu.au/current-and-forthcoming-program/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:National Art School Grad Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exposure-2026-11-07@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261121
+SUMMARY:Exposure
+DESCRIPTION:Massey University College of Creative Arts\n\nCourses: Industr
+ ial\, Fashion\, Textile\, Spatial and Visual Communication Design\, Photo
+ graphy\, Fine Arts\, Screen Arts\n\nOfficial page: https://exposure2026.m
+ assey.ac.nz/about/\n\nCheck the official page before you travel. Listed o
+ n Posterday: https://posterday.com/
+LOCATION:Massey University\, Old Buckle Street\, Wellington
+URL:https://exposure2026.massey.ac.nz/about/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Exposure opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:geidai-graduation-works-exhibition-2026-01-28@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260128
+DTEND;VALUE=DATE:20260202
+SUMMARY:Geidai Graduation Works Exhibition
+DESCRIPTION:Tokyo University of the Arts\n\nCourses: Every fine arts depar
+ tment: Design\, Crafts\, Painting\, Nihonga\, Sculpture\, Architecture\, 
+ Intermedia Art\n\nOfficial page: https://museum.geidai.ac.jp/en/exhibit/2
+ 026/01/sotsuten25.html\n\nCheck the official page before you travel. List
+ ed on Posterday: https://posterday.com/
+LOCATION:University Art Museum\, 12-8 Ueno Park\, Tokyo
+URL:https://museum.geidai.ac.jp/en/exhibit/2026/01/sotsuten25.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Geidai Graduation Works Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:musabi-degree-show-2026-01-15@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260119
+SUMMARY:Musabi Degree Show
+DESCRIPTION:Musashino Art University\n\nCourses: Industrial\, Interior and
+  Craft Design\, Visual Communication\, Textiles\, Painting\, Sculpture\, 
+ Imaging Arts\n\nOfficial page: https://www.tokyoartbeat.com/en/events/-/M
+ usashino-Art-University-Degree-Show-2025/B043-D6-F7/2026-01-15\n\nCheck t
+ he official page before you travel. Listed on Posterday: https://posterda
+ y.com/
+LOCATION:Musashino Art University\, 1-736 Ogawacho\, Kodaira\, Tokyo
+URL:https://www.tokyoartbeat.com/en/events/-/Musashino-Art-University-Degr
+ ee-Show-2025/B043-D6-F7/2026-01-15
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Musabi Degree Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:joint-graduation-exhibition-of-5-art-universities-2026-02-20@posterday
+ .com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260302
+SUMMARY:Joint Graduation Exhibition of 5 Art Universities
+DESCRIPTION:Five Tokyo art universities\n\nCourses: Painting\, sculpture\,
+  Nihonga\, prints\, craft\, photography and video\n\nOfficial page: https
+ ://www.tokyoartbeat.com/en/events/-/2025-49th-Joint-Graduation-Exhibition
+ -of-5-Art-Universities-in-Tokyo/62826-D7-D/2026-02-20\n\nCheck the offici
+ al page before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:The National Art Center\, 7-22-2 Roppongi\, Tokyo
+URL:https://www.tokyoartbeat.com/en/events/-/2025-49th-Joint-Graduation-Ex
+ hibition-of-5-Art-Universities-in-Tokyo/62826-D7-D/2026-02-20
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Joint Graduation Exhibition of 5 Art Universities opens tomorr
+ ow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bezalel-graduate-exhibition-2026-07-24@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260807
+SUMMARY:Bezalel Graduate Exhibition
+DESCRIPTION:Bezalel Academy of Arts and Design\n\nCourses: 500+ graduates:
+  Industrial Design\, Jewellery and Fashion\, Visual Communication\, Ceram
+ ics and Glass\, Fine Arts\, Photography\, Animation\, Architecture\n\nOff
+ icial page: https://bezalel.ac.il/en/events/664929\n\nCheck the official 
+ page before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Mandel Campus\, 1 Zmora Street\, Jerusalem
+URL:https://bezalel.ac.il/en/events/664929
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bezalel Graduate Exhibition opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Ireland
+X-WR-CALDESC:Art and design degree shows in Ireland from https://posterday
+ .com/
+X-WR-TIMEZONE:Europe/Dublin
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:gradx-2026-05-29@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260605
+SUMMARY:GradX
+DESCRIPTION:TU Dublin\n\nCourses: Product Design\, Interior and Furniture 
+ Design\, Visual Communication\, Fine Art\, Photography\, Film\, Game Desi
+ gn\n\nOfficial page: https://www.tudublin.ie/explore/news/tu-dublin-celeb
+ rates-emerging-creative-talent-at-gradx-2026.php\n\nCheck the official pa
+ ge before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:East Quad\, TU Dublin Grangegorman\, Dublin 7
+URL:https://www.tudublin.ie/explore/news/tu-dublin-celebrates-emerging-cre
+ ative-talent-at-gradx-2026.php
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GradX opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

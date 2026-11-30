@@ -83,9 +83,9 @@
       "METHOD:PUBLISH"
     ];
     if (opts.feed) head.push(
-      "X-WR-CALNAME:Posterday: UK degree shows",
-      "X-WR-CALDESC:UK art and design degree shows and project shows from " + SITE,
-      "X-WR-TIMEZONE:Europe/London",
+      "X-WR-CALNAME:Posterday: " + (opts.name || "UK degree shows"),
+      "X-WR-CALDESC:" + (opts.desc || "UK art and design degree shows and project shows") + " from " + SITE,
+      "X-WR-TIMEZONE:" + (opts.tz || "Europe/London"),
       "REFRESH-INTERVAL;VALUE=DURATION:P1D",
       "X-PUBLISHED-TTL:P1D"
     );
@@ -93,7 +93,11 @@
     return head.concat(body, ["END:VCALENDAR"]).map(fold).join("\r\n") + "\r\n";
   }
 
-  const api = { googleUrl, ics, slug, hasDates };
+  // The calendar file people subscribe to for a country: the UK keeps the original calendar.ics,
+  // other countries get calendar-us.ics and so on, and calendar-all.ics has every show.
+  const feedFile = c => !c || c === "GB" ? "calendar.ics" : "calendar-" + c.toLowerCase() + ".ics";
+
+  const api = { googleUrl, ics, slug, hasDates, feedFile };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.PosterdayCalendar = api;
 })(this);

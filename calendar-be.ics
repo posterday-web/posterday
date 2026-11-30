@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Belgium
+X-WR-CALDESC:Art and design degree shows in Belgium from https://posterday
+ .com/
+X-WR-TIMEZONE:Europe/Brussels
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:antwerp-fashion-show-expo-2026-06-05@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260607
+SUMMARY:Antwerp Fashion SHOW + EXPO
+DESCRIPTION:Royal Academy of Fine Arts Antwerp\n\nCourses: Fashion\, all y
+ ears\, with the Master collections\n\nOfficial page: https://ap-arts.be/e
+ n/event/show-expo-2026\n\nCheck the official page before you travel. List
+ ed on Posterday: https://posterday.com/
+LOCATION:Waagnatie\, Rijnkaai 150\, Antwerp
+URL:https://ap-arts.be/en/event/show-expo-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Antwerp Fashion SHOW + EXPO opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

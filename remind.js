@@ -9,7 +9,7 @@ const WEB3FORMS_KEY = "8aa5b675-4991-498a-a646-5b1167b2f08a";
 
 (function () {
   const Cal = window.PosterdayCalendar;
-  const FEED = "posterday.com/calendar.ics";
+  let FEED = "posterday.com/calendar.ics";
   const count = (path, title) => { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({path, title, event: true}); };
   const escAttr = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
@@ -75,8 +75,14 @@ const WEB3FORMS_KEY = "8aa5b675-4991-498a-a646-5b1167b2f08a";
   });
 
   // Calendar subscribe links. webcal:// opens Apple Calendar and Outlook; Google needs its own link.
-  document.getElementById("subApple").href = "webcal://" + FEED;
-  document.getElementById("subGoogle").href = "https://calendar.google.com/calendar/r?cid=" + encodeURIComponent("webcal://" + FEED);
+  // The home page calls setCalendarCountry so the links follow the country being viewed.
+  window.setCalendarCountry = function (c) {
+    FEED = "posterday.com/" + (c === "all" ? "calendar-all.ics" : Cal.feedFile(c));
+    document.getElementById("subApple").href = "webcal://" + FEED;
+    document.getElementById("subGoogle").href = "https://calendar.google.com/calendar/r?cid=" + encodeURIComponent("webcal://" + FEED);
+    document.getElementById("subCopy").textContent = "Copy calendar link";
+  };
+  window.setCalendarCountry("GB");
   document.getElementById("subCopy").onclick = async (e) => {
     const b = e.currentTarget;
     try { await navigator.clipboard.writeText("https://" + FEED); b.textContent = "Link copied"; }

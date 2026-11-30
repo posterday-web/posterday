@@ -3,7 +3,10 @@
 //
 // It compares shows.js with announced.json (the dates subscribers have already been told about).
 // Any show that is still to come and has new or changed dates goes into one email, sent to
-// everyone on the Kit list. Then announced.json is updated so the same dates are never sent twice.
+// everyone on the Kit list. Only UK shows are emailed: the list signed up for UK shows, and the
+// shows from other countries would otherwise swamp it. Shows elsewhere are still recorded in
+// announced.json, so that if they are ever added to the emails, old dates aren't sent all at once.
+// Then announced.json is updated so the same dates are never sent twice.
 //
 // A GitHub Action runs this every morning. It needs the Kit API key saved as the repository
 // secret KIT_API_KEY. Without the key it only updates announced.json and sends nothing.
@@ -69,6 +72,7 @@ if (!told) {
 }
 
 const fresh = SHOWS
+  .filter(s => (s.country || "GB") === "GB")
   .filter(s => s.start && (s.end || s.start) >= TODAY && told[s.name] !== key(s))
   .sort((a, b) => a.start.localeCompare(b.start));
 

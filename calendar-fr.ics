@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in France
+X-WR-CALDESC:Art and design degree shows in France from https://posterday.
+ com/
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:beaux-arts-de-paris-graduates-2026-2026-12-16@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20270208
+SUMMARY:Beaux-Arts de Paris Graduates 2026
+DESCRIPTION:Beaux-Arts de Paris\n\nCourses: Painting\, sculpture\, drawing
+ \, installation\, video\, photography and performance by about 120 gradua
+ tes\n\nOfficial page: https://beauxartsparis.fr/sites/default/files/2026-
+ 06/20260624_CP_rdv_2026-2027_BA_def.pdf\n\nCheck the official page before
+  you travel. Listed on Posterday: https://posterday.com/
+LOCATION:Palais des Beaux-Arts\, 13 quai Malaquais\, Paris
+URL:https://beauxartsparis.fr/sites/default/files/2026-06/20260624_CP_rdv_
+ 2026-2027_BA_def.pdf
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Beaux-Arts de Paris Graduates 2026 opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

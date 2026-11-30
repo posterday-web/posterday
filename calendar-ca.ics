@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Canada
+X-WR-CALDESC:Art and design degree shows in Canada from https://posterday.
+ com/
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:gradex-2026-05-06@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260511
+SUMMARY:GradEx
+DESCRIPTION:OCAD University\n\nCourses: Every undergraduate programme: Ind
+ ustrial Design\, Graphic Design\, Illustration\, Environmental Design\, P
+ ainting\, Sculpture\, Photography\, Game Design\n\nOfficial page: https:/
+ /www.ocadu.ca/events-and-exhibitions/gradex-111\n\nCheck the official pag
+ e before you travel. Listed on Posterday: https://posterday.com/
+LOCATION:100 McCaul Street\, Toronto\, ON
+URL:https://www.ocadu.ca/events-and-exhibitions/gradex-111
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GradEx opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-show-2026-05-13@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260528
+SUMMARY:The Show
+DESCRIPTION:Emily Carr University of Art + Design\n\nCourses: Fine Arts\, 
+ Media Arts and Design: industrial and interaction design\, communication 
+ design\, animation\, film\, painting\, sculpture\n\nOfficial page: https:
+ //ecuad.ca/ecu-event/the-show-2026/\n\nCheck the official page before you
+  travel. Listed on Posterday: https://posterday.com/
+LOCATION:Emily Carr University campus\, Great Northern Way\, Vancouver\, B
+ C
+URL:https://ecuad.ca/ecu-event/the-show-2026/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:The Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

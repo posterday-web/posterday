@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in Finland
+X-WR-CALDESC:Art and design degree shows in Finland from https://posterday
+ .com/
+X-WR-TIMEZONE:Europe/Helsinki
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aalto-arts-grad-show-2026-09-03@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20261008
+SUMMARY:Aalto ARTS Grad Show
+DESCRIPTION:Aalto University School of Arts\, Design and Architecture\n\nC
+ ourses: Collaborative and Industrial Design\, Fashion and Textiles\, Visu
+ al Communication\, Game Design\, Animation\, Costume Design\, Film\, Arch
+ itecture\n\nOfficial page: https://www.aalto.fi/en/aalto-arts-grad-show-2
+ 026\n\nCheck the official page before you travel. Listed on Posterday: ht
+ tps://posterday.com/
+LOCATION:Väre building\, Otaniementie 14\, Espoo
+URL:https://www.aalto.fi/en/aalto-arts-grad-show-2026
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aalto ARTS Grad Show opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

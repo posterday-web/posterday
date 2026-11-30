@@ -79,7 +79,9 @@ window.VENUES = [
   ["Garthdee", 57.1185, -2.1390],
   ["De La Beche Street", 51.6225, -3.9455],
   ["Llandaff", 51.4960, -3.2130],
-  ["York Street, Belfast", 54.6040, -5.9290]
+  ["York Street, Belfast", 54.6040, -5.9290],
+  // Outside the UK
+  ["Hardenbergstraße", 52.5090, 13.3270], ["Bühringstraße", 52.5530, 13.4440], ["Holmen", 55.6830, 12.6050], ["Nyhavn", 55.6800, 12.5880], ["Southbank", -37.8250, 144.9690], ["Ueno Park", 35.7190, 139.7740], ["Roppongi", 35.6650, 139.7260]
 ];
 
 // Town and city centres, for any show whose venue isn't listed above.
@@ -129,7 +131,21 @@ window.TOWNS = [
   ["Wrexham", 53.0462, -2.9930], ["Caerleon", 51.6100, -2.9560],
   // Northern Ireland
   ["Belfast", 54.5973, -5.9301], ["Derry", 54.9966, -7.3086], ["Londonderry", 54.9966, -7.3086],
-  ["Coleraine", 55.1326, -6.6646], ["Newry", 54.1751, -6.3402]
+  ["Coleraine", 55.1326, -6.6646], ["Newry", 54.1751, -6.3402],
+  // Outside the UK. Shows in New York use their own lat/lng, because "York" would match first.
+  ["Providence", 41.8240, -71.4128], ["Brooklyn", 40.6782, -73.9442], ["Bloomfield Hills", 42.5753, -83.2460],
+  ["Pasadena", 34.1478, -118.1445], ["Chicago", 41.8832, -87.6260], ["Baltimore", 39.3080, -76.6210],
+  ["San Francisco", 37.7670, -122.4010], ["Toronto", 43.6532, -79.3912], ["Vancouver", 49.2670, -123.0910],
+  ["Dublin", 53.3418, -6.2780], ["Dublin 7", 53.3550, -6.2790], ["Eindhoven", 51.4430, 5.4810],
+  ["Amsterdam", 52.3420, 4.8520], ["The Hague", 52.0800, 4.3180], ["Rotterdam", 51.9225, 4.4792],
+  ["Antwerp", 51.2270, 4.4010], ["Berlin", 52.5200, 13.4050],
+  ["Halle (Saale)", 51.4970, 11.9690], ["Renens", 46.5390, 6.5880],
+  ["Zürich", 47.3900, 8.5110], ["Paris", 48.8570, 2.3340], ["Copenhagen", 55.6761, 12.5683],
+  ["Stockholm", 59.3080, 18.0910],
+  ["Gothenburg", 57.6980, 11.9720], ["Espoo", 60.1860, 24.8270], ["Melbourne", -37.8136, 144.9631],
+  ["Sydney", -33.8688, 151.2093], ["Wellington", -41.2990, 174.7770],
+  ["Tokyo", 35.6762, 139.6503],
+  ["Jerusalem", 31.7760, 35.1970]
 ];
 
 // Returns [lat, lng] for a show, or null if it can't be placed.

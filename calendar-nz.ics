@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Posterday//UK degree shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posterday: degree shows in New Zealand
+X-WR-CALDESC:Art and design degree shows in New Zealand from https://poste
+ rday.com/
+X-WR-TIMEZONE:Pacific/Auckland
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:exposure-2026-11-07@posterday.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261121
+SUMMARY:Exposure
+DESCRIPTION:Massey University College of Creative Arts\n\nCourses: Industr
+ ial\, Fashion\, Textile\, Spatial and Visual Communication Design\, Photo
+ graphy\, Fine Arts\, Screen Arts\n\nOfficial page: https://exposure2026.m
+ assey.ac.nz/about/\n\nCheck the official page before you travel. Listed o
+ n Posterday: https://posterday.com/
+LOCATION:Massey University\, Old Buckle Street\, Wellington
+URL:https://exposure2026.massey.ac.nz/about/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Exposure opens tomorrow
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
