@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=7">
+<link rel="stylesheet" href="site.css?v=8">
 <link rel="stylesheet" href="pages.css?v=2">
 <!-- Private view analytics (GoatCounter). The dashboard is at https://posterday.goatcounter.com and needs a login. -->
 <script data-goatcounter="https://posterday.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -79,33 +79,41 @@
 
   <div class="controls" id="shows">
     <div class="wrap">
-      <select id="country" aria-label="Country"></select>
-      <input type="search" id="q" placeholder="Search university, city, course…" aria-label="Search">
-      <button class="onnow" id="onNow" type="button" aria-pressed="false"></button>
-      <select id="subject" aria-label="Subject"></select>
-      <div class="seg" id="typeSeg"></div>
-      <select id="region" aria-label="Region"></select>
-      <div class="near" id="near">
-        <button class="nearbtn" id="nearBtn" type="button" aria-expanded="false" aria-controls="nearPanel" aria-pressed="false">Shows near me</button>
-        <div class="nearpanel" id="nearPanel" hidden>
-          <button class="locate" id="locate" type="button">Use my location</button>
-          <form id="nearForm" class="nearform"><input id="nearQ" type="text" placeholder="or a postcode or town" aria-label="Postcode or town" autocomplete="postal-code"><button type="submit">Go</button></form>
-          <label class="radius">Within <select id="radius"><option value="all">any distance</option><option value="10">10 miles</option><option value="25">25 miles</option><option value="50">50 miles</option><option value="100">100 miles</option></select></label>
-          <p class="nearmsg" id="nearMsg" aria-live="polite"></p>
-          <button class="clear" id="nearClear" type="button" hidden>Stop sorting by distance</button>
+      <div class="crow">
+        <input type="search" id="q" placeholder="Search university, city, course…" aria-label="Search">
+        <button class="onnow" id="onNow" type="button" aria-pressed="false"></button>
+        <div class="near" id="near">
+          <button class="nearbtn" id="nearBtn" type="button" aria-expanded="false" aria-controls="nearPanel" aria-pressed="false">Shows near me</button>
+          <div class="nearpanel" id="nearPanel" hidden>
+            <button class="locate" id="locate" type="button">Use my location</button>
+            <form id="nearForm" class="nearform"><input id="nearQ" type="text" placeholder="or a postcode or town" aria-label="Postcode or town" autocomplete="postal-code"><button type="submit">Go</button></form>
+            <label class="radius">Within <select id="radius"><option value="all">any distance</option><option value="10">10 miles</option><option value="25">25 miles</option><option value="50">50 miles</option><option value="100">100 miles</option></select></label>
+            <p class="nearmsg" id="nearMsg" aria-live="polite"></p>
+            <button class="clear" id="nearClear" type="button" hidden>Stop sorting by distance</button>
+          </div>
         </div>
+        <button class="clear" id="clear" hidden>Clear filters</button>
+        <span class="count" id="count" aria-live="polite"></span>
       </div>
-      <div class="seg view" id="viewSeg"><button data-v="list" aria-pressed="true">List</button><button data-v="map" aria-pressed="false">Map</button></div>
-      <button class="clear" id="clear" hidden>Clear filters</button>
-      <span class="count" id="count"></span>
+      <div class="chips" id="countryChips" role="group" aria-label="Country"></div>
+      <div class="chips" id="filterChips" role="group" aria-label="Subject, type and region"></div>
     </div>
   </div>
 
-  <section class="wrap" id="list"></section>
-  <section class="wrap mapview" id="mapView" hidden>
-    <div id="map" role="region" aria-label="Map of shows"></div>
-    <p class="mapnote" id="mapNote"></p>
-  </section>
+  <!-- Airbnb-style: on a wide screen the list and the map sit side by side and moving the map
+       narrows the list to what's on screen. On a phone a floating button swaps between them. -->
+  <div class="wrap split" id="split">
+    <section class="listcol" id="listCol">
+      <div class="areabar" id="areaBar" hidden></div>
+      <div id="list"></div>
+    </section>
+    <section class="mapview" id="mapView">
+      <div id="map" role="region" aria-label="Map of shows"></div>
+      <label class="mapsearch"><input type="checkbox" id="mapSearch" checked> Update the list when I move the map</label>
+      <p class="mapnote" id="mapNote"></p>
+    </section>
+  </div>
+  <button class="maptoggle" id="mapToggle" type="button"></button>
 
   <section class="wrap">
     <div class="contact remind" id="remind">
@@ -268,24 +276,21 @@ function bars(el, rows, key){
 }
 
 function build(){
-  const seg = document.getElementById("typeSeg");
-  seg.innerHTML = [["all","All"],...Object.entries(TYPES)].map(([k,v])=>`<button data-k="${k}" aria-pressed="${k==="all"}">${v}</button>`).join("");
-  seg.querySelectorAll("button").forEach(b=>b.onclick=()=>{state.type=b.dataset.k; syncControls(); render();});
-  const cs = document.getElementById("country");
-  const counts = {}; SHOWS.forEach(s=>{counts[s.country]=(counts[s.country]||0)+1;});
-  const order = Object.keys(COUNTRIES).filter(c=>HAS.has(c)).sort((a,b)=>a==="GB"?-1:b==="GB"?1:cName(a).localeCompare(cName(b)));
-  cs.innerHTML = `<option value="all">All countries (${SHOWS.length})</option>`+order.map(c=>`<option value="${c}">${esc(cName(c))} (${counts[c]})</option>`).join("");
-  cs.onchange = e=>setCountry(e.target.value);
-  document.getElementById("region").onchange = e=>{state.region=e.target.value; render();};
-  const ss = document.getElementById("subject");
-  ss.innerHTML = `<option value="all">All subjects</option>`+Object.entries(SUBJECTS).map(([k,v])=>`<option value="${k}">${v}</option>`).join("");
-  ss.onchange = e=>{state.subject=e.target.value; render();};
   document.getElementById("q").oninput = e=>{state.q=e.target.value.toLowerCase(); render();};
   document.getElementById("clear").onclick = ()=>{state=FRESH(state.country); document.getElementById("q").value=""; syncControls(); render();};
-  document.querySelectorAll("#viewSeg button").forEach(b=>b.onclick=()=>setView(b.dataset.v));
   buildNear();
   document.getElementById("subjectBars").classList.add("cols");
   document.getElementById("onNow").onclick = ()=>{state.onNow=!state.onNow; syncControls(); render();};
+  // Chips: one tap turns a filter on, a second tap turns it off.
+  document.getElementById("countryChips").onclick = e=>{ const b = e.target.closest("button[data-c]"); if(b) setCountry(b.dataset.c); };
+  document.getElementById("filterChips").onclick = e=>{
+    const b = e.target.closest("button[data-f]"); if(!b) return;
+    const f = b.dataset.f, k = b.dataset.k;
+    state[f] = state[f]===k || k==="all" ? "all" : k;
+    syncControls(); render();
+  };
+  document.getElementById("mapToggle").onclick = ()=>{ setView(view==="map" ? "list" : "map"); document.getElementById("shows").scrollIntoView(); };
+  document.getElementById("mapSearch").onchange = e=>{ if(!e.target.checked){ area = null; render(); } };
 }
 
 // Switching country keeps the other filters, remembers the choice for next time and counts it.
@@ -298,26 +303,33 @@ function setCountry(c){
   intro(); syncControls(); render();
 }
 
+const chip = (attrs, on, label, n) => `<button type="button" class="chip" ${attrs} aria-pressed="${on}">${label}${n!=null?` <span>${n}</span>`:""}</button>`;
 function syncControls(){
-  // Only offer show types this country has (London / LDF shows are UK only, for example).
-  const types = new Set(inCountry().map(s=>s.type));
+  const base = inCountry();
+  // Country chips: the visitor's own country first, then the UK, then A to Z.
+  const counts = {}; SHOWS.forEach(s=>{counts[s.country]=(counts[s.country]||0)+1;});
+  const order = Object.keys(COUNTRIES).filter(c=>HAS.has(c)).sort((a,b)=>(b===HOME)-(a===HOME) || (b==="GB")-(a==="GB") || cName(a).localeCompare(cName(b)));
+  const cc = document.getElementById("countryChips"), keep = cc.scrollLeft;
+  cc.innerHTML = chip('data-c="all"', state.country==="all", "All countries", SHOWS.length) + order.map(c=>chip(`data-c="${c}"`, state.country===c, esc(cName(c)), counts[c])).join("");
+  cc.scrollLeft = keep;
+  // Subject, type and (UK only) region chips. Only offer what this country has.
+  const types = new Set(base.map(s=>s.type));
   if(state.type!=="all" && !types.has(state.type)) state.type = "all";
-  document.querySelectorAll("#typeSeg button").forEach(b=>{ b.hidden = b.dataset.k!=="all" && !types.has(b.dataset.k); b.setAttribute("aria-pressed", b.dataset.k===state.type); });
-  document.getElementById("country").value = state.country;
-  // Regions only mean something inside one country, and only the UK has them.
-  const rs = document.getElementById("region");
-  const regions = state.country==="all" ? [] : [...new Set(inCountry().map(s=>s.region))].sort();
-  rs.hidden = regions.length < 2;
-  rs.innerHTML = `<option value="all">All regions</option>`+regions.map(r=>`<option value="${esc(r)}">${esc(r)}</option>`).join("");
-  if(!regions.includes(state.region)) state.region = "all";
-  rs.value = state.region;
-  const on = document.getElementById("onNow"), nOn = inCountry().filter(isOn).length;
+  const regions = state.country==="all" ? [] : [...new Set(base.map(s=>s.region))].sort();
+  if(regions.length < 2 || !regions.includes(state.region)) state.region = "all";
+  const subs = Object.keys(SUBJECTS).filter(k=>base.some(s=>s.subjects.includes(k)));
+  if(state.subject!=="all" && !subs.includes(state.subject)) state.subject = "all";
+  const fc = document.getElementById("filterChips"), keepF = fc.scrollLeft;
+  fc.innerHTML = chip('data-f="subject" data-k="all"', state.subject==="all", "All subjects")
+    + subs.map(k=>chip(`data-f="subject" data-k="${k}"`, state.subject===k, SUBJECTS[k])).join("")
+    + (types.size>1 ? `<i class="sep"></i>` + Object.keys(TYPES).filter(k=>types.has(k)).map(k=>chip(`data-f="type" data-k="${k}"`, state.type===k, `<b style="background:${TYPE_COL[k]}"></b>${TYPES[k]}`)).join("") : "")
+    + (regions.length>1 ? `<i class="sep"></i>` + regions.map(r=>chip(`data-f="region" data-k="${esc(r)}"`, state.region===r, esc(r))).join("") : "");
+  fc.scrollLeft = keepF;
+  const on = document.getElementById("onNow"), nOn = base.filter(isOn).length;
   on.innerHTML = `<i></i>On now <span>${nOn}</span>`;
   on.disabled = !nOn && !state.onNow; on.title = nOn ? "" : "Nothing is on right now";
-  document.getElementById("subject").value = state.subject;
-  document.getElementById("onNow").setAttribute("aria-pressed", state.onNow);
+  on.setAttribute("aria-pressed", state.onNow);
   document.getElementById("radius").value = state.radius;
-  document.querySelectorAll("#viewSeg button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.v===view));
   const nb = document.getElementById("nearBtn");
   nb.textContent = near ? "Near "+near.label+(state.radius!=="all"?" · "+state.radius+" mi":"") : "Shows near me";
   nb.setAttribute("aria-pressed", !!near);
@@ -379,6 +391,9 @@ async function lookup(q){
 
 // ---------- Map ----------
 let leaflet = null, map = null, layer = null, lastFit = "";
+let area = null;      // the part of the map the visitor has moved to, once they move it
+let fitting = false;  // true while the page itself moves the map, so that doesn't count as the visitor's move
+let pins = {};        // show name -> its map pin, so hovering a card can light up the pin
 function loadLeaflet(){
   if(leaflet) return leaflet;
   leaflet = new Promise((ok, fail) => {
@@ -387,13 +402,17 @@ function loadLeaflet(){
   });
   return leaflet;
 }
+// Wide screens show the list and map together; phones show one at a time.
+const WIDE = window.matchMedia("(min-width: 1000px)");
+const mapShown = () => WIDE.matches || view==="map";
 function setView(v){
   if(v===view) return;
   view = v;
   history.replaceState(null, "", v==="map" ? "#map" : location.pathname+location.search);
   if(v==="map") track("map", "Opened the map");
-  syncControls(); render();
+  render();
 }
+WIDE.addEventListener ? WIDE.addEventListener("change", ()=>render()) : WIDE.addListener(()=>render());
 function popup(group){
   return `<div class="pop">${group.map(s=>`<div class="pshow">
     <span class="tag"><i style="background:${TYPE_COL[s.type]}"></i>${TYPES[s.type]}</span>
@@ -408,16 +427,21 @@ async function renderMap(items){
   const note = document.getElementById("mapNote");
   let L;
   try{ L = await loadLeaflet(); }catch(e){ note.textContent = "The map couldn't load. Check your connection and reload the page."; return; }
-  if(view!=="map") return;
+  if(!mapShown()) return;
   if(!map){
     map = L.map("map", {scrollWheelZoom:false, zoomSnap:.5}).setView([54.5, -3], 5.5);
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom:18, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
     map.on("focus", () => map.scrollWheelZoom.enable());
     map.on("blur", () => map.scrollWheelZoom.disable());
     layer = L.layerGroup().addTo(map);
+    // Moving or zooming the map narrows the list to the shows in view, like Airbnb.
+    map.on("moveend", () => {
+      if(fitting || !document.getElementById("mapSearch").checked) return;
+      area = map.getBounds(); renderList();
+    });
   }
-  map.invalidateSize();
-  layer.clearLayers();
+  fitting = true; map.invalidateSize({pan:false}); fitting = false;
+  layer.clearLayers(); pins = {};
   const groups = new Map();
   items.forEach(s => { if(!s.pos) return; const k = s.pos.join(","); if(!groups.has(k)) groups.set(k, []); groups.get(k).push(s); });
   const pts = [];
@@ -427,7 +451,8 @@ async function renderMap(items){
     const col = types.size===1 ? TYPE_COL[g[0].type] : "var(--ink)";
     const live = g.some(isOn);
     const icon = L.divIcon({className:"pin"+(live?" pin-live":""), html:`<span style="background:${col}">${g.length>1?g.length:""}</span>`, iconSize:[24,24], iconAnchor:[12,12], popupAnchor:[0,-10]});
-    L.marker(g[0].pos, {icon, title:g.map(s=>s.name).join(", "), keyboard:true}).bindPopup(popup(g), {maxWidth:300, maxHeight:320}).addTo(layer);
+    const m = L.marker(g[0].pos, {icon, title:g.map(s=>s.name).join(", "), keyboard:true}).bindPopup(popup(g), {maxWidth:300, maxHeight:320}).addTo(layer);
+    g.forEach(s => { pins[s.name] = m; });
     pts.push(g[0].pos);
   });
   if(near){
@@ -437,14 +462,17 @@ async function renderMap(items){
   }
   const key = pts.map(p=>p.join(",")).sort().join("|") + "|" + state.radius;
   if(key!==lastFit){
-    lastFit = key;
-    if(near && state.radius!=="all") map.fitBounds(L.latLng(near.lat, near.lng).toBounds(state.radius*1609.34*2), {padding:[20,20]});
-    else if(pts.length>1) map.fitBounds(pts, {padding:[30,30], maxZoom:13});
-    else if(pts.length===1) map.setView(pts[0], 12);
+    lastFit = key; area = null;
+    fitting = true;
+    if(near && state.radius!=="all") map.fitBounds(L.latLng(near.lat, near.lng).toBounds(state.radius*1609.34*2), {padding:[20,20], animate:false});
+    else if(pts.length>1) map.fitBounds(pts, {padding:[30,30], maxZoom:13, animate:false});
+    else if(pts.length===1) map.setView(pts[0], 12, {animate:false});
+    fitting = false;
+    renderList();
   }
   const off = items.filter(s=>!s.pos);
   const shown = items.length - off.length;
-  note.innerHTML = `${shown} show${shown===1?"":"s"} at ${groups.size} place${groups.size===1?"":"s"}. A number on a pin means several shows at the same venue. Click a pin for dates and links.`
+  note.innerHTML = `${shown} show${shown===1?"":"s"} at ${groups.size} place${groups.size===1?"":"s"}. A number on a pin means several shows at the same venue. Tap a pin for dates and links.`
     + (off.length ? ` Not on the map yet: ${off.map(s=>esc(s.name)).join(", ")}.` : "");
 }
 
@@ -464,7 +492,7 @@ function filtered(){
 
 function card(s){
   if(s.tier==="enhanced") return enhCard(s);
-  return `<article class="card${s.tier==="featured"?" feat-pin":""}">${s.tier==="featured"?'<span class="spons">Featured · Sponsored</span>':""}
+  return `<article class="card${s.tier==="featured"?" feat-pin":""}" data-name="${esc(s.name)}">${s.tier==="featured"?'<span class="spons">Featured · Sponsored</span>':""}
     <div class="head"><div><h4>${showTitle(s)}${isOn(s)?'<span class="now">On now</span>':""}</h4><div class="inst">${esc(s.inst)}</div></div>
       <span class="tag"><i style="background:${TYPE_COL[s.type]}"></i>${TYPES[s.type]}</span></div>
     <div class="dates">${esc(dateText(s))}</div>
@@ -478,7 +506,7 @@ function card(s){
 
 const whereExtra = s => { const d = dist(s); return d===null ? "" : `<span class="dist">${distText(d)}</span>`; };
 function enhCard(s){
-  return `<article class="card enh">
+  return `<article class="card enh" data-name="${esc(s.name)}">
     <div class="ehero" style="background:${heroBg(s.hue)}"><span class="mono">${esc(mono(s))}</span><span class="pill">Sponsored</span></div>
     <div class="inner">
     <div class="head"><div><h4>${showTitle(s)}${isOn(s)?'<span class="now">On now</span>':""}</h4><div class="inst">${esc(s.inst)}</div></div>
@@ -492,6 +520,7 @@ function enhCard(s){
   </article>`;
 }
 const rank = s => s.tier==="featured"?0:s.tier==="enhanced"?1:2;
+let items = [];
 function render(){
   const base = inCountry();
   bars(document.getElementById("subjectBars"), Object.entries(SUBJECTS).map(([k,v])=>[k,base.filter(s=>s.subjects.includes(k)).length,v]).sort((a,b)=>b[1]-a[1]), "subject");
@@ -501,31 +530,70 @@ function render(){
 
   const mi = s => s.start ? MK.indexOf(monthKey(s)) : 99;
   const dd = s => { const d = dist(s); return d===null ? 1e9 : d; };
-  const items = filtered().sort((a,b)=> mi(a)-mi(b) || (near ? dd(a)-dd(b) : 0) || rank(a)-rank(b) || (a.start||"9999").localeCompare(b.start||"9999"));
+  items = filtered().sort((a,b)=> mi(a)-mi(b) || (near ? dd(a)-dd(b) : 0) || rank(a)-rank(b) || (a.start||"9999").localeCompare(b.start||"9999"));
   const active = state.q||state.type!=="all"||state.region!=="all"||state.month!=="all"||state.subject!=="all"||state.onNow||state.radius!=="all";
   document.getElementById("clear").hidden = !active;
-  document.getElementById("count").textContent = `${items.length} of ${base.length} shows`;
-  const list = document.getElementById("list"), mv = document.getElementById("mapView");
-  list.hidden = view==="map"; mv.hidden = view!=="map";
-  if(view==="map"){ renderMap(items); return; }
-  if(!items.length){
-    list.innerHTML = `<div class="empty">No shows match in ${esc(cWhere(state.country))}. Try clearing a filter${state.country!=="all"?` or <button type="button" class="linkish" id="tryAll">look in all countries</button>`:""}.</div>`;
+  const split = document.getElementById("split");
+  split.classList.toggle("phone-map", !WIDE.matches && view==="map");
+  const tg = document.getElementById("mapToggle");
+  tg.innerHTML = view==="map" ? "☰ List" : "◉ Map";
+  if(mapShown()) renderMap(items);   // the map calls renderList itself once it has settled
+  renderList();
+}
+
+// The list: every show that matches the filters, or only those in view once the map has been moved.
+function renderList(){
+  const base = inCountry();
+  const inArea = s => !area || (s.pos && area.contains(s.pos));
+  const shown = mapShown() ? items.filter(inArea) : items;
+  const ab = document.getElementById("areaBar");
+  ab.hidden = !(area && mapShown());
+  if(!ab.hidden){
+    ab.innerHTML = `Showing ${shown.length} show${shown.length===1?"":"s"} in this part of the map. <button type="button" class="linkish" id="areaAll">Show all ${items.length}</button>`;
+    document.getElementById("areaAll").onclick = ()=>{ area = null; lastFit = ""; render(); };
+  }
+  document.getElementById("count").textContent = `${shown.length} of ${base.length} shows`;
+  const list = document.getElementById("list");
+  if(!shown.length){
+    list.innerHTML = area && items.length ? `<div class="empty">No shows in this part of the map. Zoom out or drag the map.</div>`
+      : `<div class="empty">No shows match in ${esc(cWhere(state.country))}. Try clearing a filter${state.country!=="all"?` or <button type="button" class="linkish" id="tryAll">look in all countries</button>`:""}.</div>`;
     const ta = document.getElementById("tryAll"); if(ta) ta.onclick = ()=>setCountry("all");
     return;
   }
   const groups = {};
-  items.forEach(s=>{(groups[monthKey(s)] ||= []).push(s);});
+  shown.forEach(s=>{(groups[monthKey(s)] ||= []).push(s);});
   list.innerHTML = [...MONTHS,"TBC"].filter(m=>groups[m]).map(m=>
     `<section class="month" id="m-${m}"><h2>${MONTH_NAMES[m]} <span>${groups[m].length} show${groups[m].length===1?"":"s"}</span></h2><div class="grid">${groups[m].map(card).join("")}</div></section>`
   ).join("");
 }
 
-intro(); featured(); build(); syncControls(); render();
+// Hovering a card lights up its pin on the map.
+let hot = null;
+document.getElementById("list").addEventListener("mouseover", e=>{
+  const c = e.target.closest("article[data-name]");
+  const m = c && pins[c.dataset.name];
+  if(m===hot) return;
+  if(hot && hot.getElement()) hot.getElement().classList.remove("pin-hot");
+  hot = m || null;
+  if(hot && hot.getElement()){ hot.getElement().classList.add("pin-hot"); hot.setZIndexOffset(1000); }
+});
+
+// Keep the sticky map just under the sticky filter bar, however tall that is.
+const setCtrlH = () => document.documentElement.style.setProperty("--ctrl-h", document.getElementById("shows").offsetHeight+"px");
+window.addEventListener("resize", setCtrlH);
+
+// On a phone the Map / List button floats while the show list is on screen.
+if("IntersectionObserver" in window){
+  new IntersectionObserver(es=>es.forEach(en=>document.getElementById("mapToggle").classList.toggle("show", en.isIntersecting)))
+    .observe(document.getElementById("split"));
+}
+
+intro(); featured(); build(); syncControls(); render(); setCtrlH();
 if(window.setCalendarCountry) window.setCalendarCountry(state.country);
 
 // "#map" links (for example from the month list at the top) open the map view.
 window.addEventListener("hashchange", () => {
-  if(location.hash==="#map"){ setView("map"); document.getElementById("shows").scrollIntoView(); }
+  if(location.hash==="#map"){ setView("map"); document.getElementById(WIDE.matches ? "split" : "shows").scrollIntoView(); }
   else if(location.hash.startsWith("#m-") && view==="map"){ setView("list"); const el = document.querySelector(location.hash); if(el) el.scrollIntoView(); }
 });
 if(view==="map") requestAnimationFrame(()=>document.getElementById("shows").scrollIntoView());
