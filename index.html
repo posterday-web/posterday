@@ -142,11 +142,11 @@
   </footer>
 </main>
 
-<script src="shows.js"></script>
-<script src="places.js"></script>
-<script src="calendar.js"></script>
-<script src="remind.js"></script>
-<script src="show-pages.js"></script>
+<script src="shows.js?v=2"></script>
+<script src="places.js?v=2"></script>
+<script src="calendar.js?v=2"></script>
+<script src="remind.js?v=2"></script>
+<script src="show-pages.js?v=2"></script>
 <script>
 const SHOWS = window.SHOWS, UPDATED = window.UPDATED;
 const PAGES = window.SHOW_PAGES || {};
@@ -165,7 +165,8 @@ const esc = t => String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&g
 const TODAY = new Date().toISOString().slice(0,10);
 const isUpcoming = s => s.start && (s.end||s.start) >= TODAY;
 const isOn = s => s.start && s.start <= TODAY && (s.end||s.start) >= TODAY;
-SHOWS.forEach(s=>{ s.pos = window.placeShow(s); });
+// A phone can hold on to an older shows.js for a while, so fill in what newer ones add.
+SHOWS.forEach(s=>{ s.country = s.country || "GB"; s.region = s.region || s.country; s.pos = window.placeShow(s); });
 
 // ---------- Country ----------
 // The list opens on the visitor's own country, worked out on their device with no prompt:
