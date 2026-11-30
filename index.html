@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=6">
+<link rel="stylesheet" href="site.css?v=7">
 <link rel="stylesheet" href="pages.css?v=2">
 <!-- Private view analytics (GoatCounter). The dashboard is at https://posterday.goatcounter.com and needs a login. -->
 <script data-goatcounter="https://posterday.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -238,13 +238,12 @@ function intro(){
   document.getElementById("jump").innerHTML = MONTHS.filter(m=>base.some(s=>monthKey(s)===m)).map(m=>`<a href="#m-${m}">${MONTH_NAMES[m]}</a>`).join("") + `<a href="#shows">All shows</a><a href="#map">Map of shows</a>`;
   const busiest = MONTHS.map(m=>[m, base.filter(s=>monthKey(s)===m).length]).sort((a,b)=>b[1]-a[1])[0] || ["Jun",0];
   const insts = new Set(base.map(s=>s.inst.split(",")[0].replace(/ ×.*$/,""))).size;
-  const up = base.filter(isUpcoming).length;
   const nOn = base.filter(isOn).length;
   const onTile = nOn
     ? `<a class="tile tile-link" href="#shows" id="onTile"><div class="n"><span class="live"></span>${nOn}</div><div class="l">on now · see what's on →</div></a>`
     : `<div class="tile"><div class="n">0</div><div class="l">on now</div></div>`;
   document.getElementById("tiles").innerHTML = onTile + [
-    [insts,"universities, schools and showcases"],[busiest[1],`open in ${MONTH_NAMES[busiest[0]]}, the busiest month`],[up,"still to come this season"]
+    [insts,"universities, schools and showcases"],[busiest[1],`open in ${MONTH_NAMES[busiest[0]]}, the busiest month`]
   ].map(([n,l])=>`<div class="tile"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("");
   const ot = document.getElementById("onTile");
   if(ot) ot.onclick = (e)=>{ e.preventDefault(); state.onNow = true; syncControls(); render(); document.getElementById("shows").scrollIntoView({behavior:"smooth"}); };
